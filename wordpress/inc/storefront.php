@@ -11,10 +11,13 @@ function active444_public_catalog() {
 }
 
 function active444_config() {
+    // Sin WooCommerce la portada debe seguir cargando, con la colección marcada como no disponible.
+    $available = function_exists('WC');
     return array(
         'apiBase' => rest_url('wc/store/v1/'),
         'home' => home_url('/'),
-        'states' => WC()->countries->get_states('CO'),
+        'available' => $available,
+        'states' => $available ? WC()->countries->get_states('CO') : array(),
     );
 }
 

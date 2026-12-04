@@ -6,7 +6,7 @@ import hashlib
 import json
 
 # Versión del tema. Cambiar junto con ACTIVE444_VERSION en wordpress/functions.php.
-VERSION = '1.2.0'
+VERSION = '1.2.1'
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'web'
@@ -66,7 +66,8 @@ def copy_sources():
     for name in ('functions.php', 'native.php', 'THIRD-PARTY-NOTICES.txt'):
         shutil.copy2(ROOT / 'wordpress' / name, DEST / name)
     shutil.copytree(ROOT / 'wordpress' / 'inc', DEST / 'inc')
-    (DEST / 'style.css').write_text(STYLE_HEADER, encoding='utf-8')
+    # Saltos LF también en Windows: write_theme_zip los necesita para renombrar el tema.
+    (DEST / 'style.css').write_text(STYLE_HEADER, encoding='utf-8', newline='\n')
 
 
 def build_templates():
@@ -158,8 +159,15 @@ def write_theme_zip(filename, folder, exclude=(), theme_name=None):
     return archive
 
 
+def remove_old_packages():
+    # Solo deben quedar los ZIP de esta versión. Las subcarpetas de dist/ no se tocan.
+    for path in DIST.glob('active444*.zip*'):
+        path.unlink()
+
+
 def main():
     copy_sources()
+    remove_old_packages()
     build_templates()
     part_count = split_media()
     without_media = ('assets/imagenes/', 'assets/videos/')

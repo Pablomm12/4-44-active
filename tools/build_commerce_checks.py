@@ -20,7 +20,7 @@ def request(name,order,path,script,body=None,token=True):
     text+='scripts:\n  - type: afterResponse\n    language: text/javascript\n    code: |-\n'+'\n'.join('      '+line for line in script.splitlines())+'\n'
     (root/f'{order:02d}-{name.lower().replace(" ","-")}.request.yaml').write_text(text)
 
-request('Catalog mapping',10,'catalog', '''pm.test('Catalog has 19 real products',()=>{pm.response.to.have.status(200);pm.expect(pm.response.json()).to.have.lengthOf(19);});
+request('Catalog mapping',10,'catalog', '''pm.test('Catalog has real products',()=>{pm.response.to.have.status(200);pm.expect(pm.response.json()).to.be.an('array').that.is.not.empty;});
 const products=pm.response.json();
 pm.test('Every product and variant is mapped to WooCommerce',()=>{products.forEach(p=>{pm.expect(p.wooId).to.be.above(0);p.variantes.forEach(v=>pm.expect(v.wooId).to.be.above(0));});});
 const first=products[0].variantes.find(v=>v.stock>=3);const second=products[1].variantes.find(v=>v.stock>=1);

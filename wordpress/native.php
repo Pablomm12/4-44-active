@@ -13,7 +13,7 @@
 <main class="native-content" style="max-width:1100px;margin:60px auto;padding:0 25px;min-height:65vh">
 <?php
 // Páginas propias de WooCommerce y de WordPress.
-if (is_woocommerce()) {
+if (function_exists('is_woocommerce') && is_woocommerce()) {
     woocommerce_content();
 } else {
     while (have_posts()) {

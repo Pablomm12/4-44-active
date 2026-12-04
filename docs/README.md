@@ -6,7 +6,8 @@ Esta es la entrada de documentación para el equipo y la dueña. El [README prin
 
 1. [Manual de mantenimiento](GUIA-MANTENIMIENTO.md): productos, fotos, stock, precios, portada y pedidos.
 2. [Plan de capacitación](PLAN-CAPACITACION.md): ocho videos cortos y ensayo práctico de entrega.
-3. Para reportar una dificultad: reunir acción, resultado esperado y mensaje de error; contactar al equipo por el canal privado acordado si incluye un pedido o datos personales.
+3. [Preguntas para la dueña](PREGUNTAS-PROPIETARIA.md): datos, políticas y descripciones que faltan.
+4. Para reportar una dificultad: reunir acción, resultado esperado y mensaje de error; contactar al equipo por el canal privado acordado si incluye un pedido o datos personales.
 
 ## Desarrollo y soporte técnico
 
