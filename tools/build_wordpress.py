@@ -6,7 +6,7 @@ import hashlib
 import json
 
 # Versión del tema. Cambiar junto con ACTIVE444_VERSION en wordpress/functions.php.
-VERSION = '1.1.0'
+VERSION = '1.2.0'
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'web'
