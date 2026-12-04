@@ -1,6 +1,8 @@
 <?php
+// Menú «Mi tienda 4.44»: textos, enlaces y medios que la dueña puede editar.
 if (!defined('ABSPATH')) exit;
 
+// clave => array(etiqueta, valor por defecto, tipo de campo)
 function active444_owner_fields() {
     return array(
         'announcement'=>array('Franja superior','ROPA DEPORTIVA DE BUCARAMANGA','text'),
@@ -20,6 +22,8 @@ function active444_owner_fields() {
         'video'=>array('Video de portada (MP4)',0,'video'),
     );
 }
+
+// Lectura de valores desde las plantillas.
 function active444_owner_value($key) {
     $settings = get_option('active444_owner', array());
     return $settings[$key] ?? active444_owner_fields()[$key][1];
@@ -29,6 +33,8 @@ function active444_owner_media($key, $fallback) {
     $id = (int)active444_owner_value($key);
     return ($id ? wp_get_attachment_url($id) : false) ?: get_template_directory_uri().'/assets/'.$fallback;
 }
+
+// Validación al guardar: un valor inválido conserva el anterior y avisa.
 function active444_owner_sanitize($input) {
     $clean = array();
     foreach (active444_owner_fields() as $key=>$field) {
@@ -58,6 +64,8 @@ function active444_owner_sanitize($input) {
     }
     return $clean;
 }
+
+// Registro del menú y de los ajustes.
 add_filter('option_page_capability_active444_owner', function(){return 'manage_woocommerce';});
 add_action('admin_init', function() {
     register_setting('active444_owner','active444_owner', array('sanitize_callback'=>'active444_owner_sanitize','type'=>'array'));
@@ -68,12 +76,20 @@ add_action('admin_menu', function() {
 add_action('admin_enqueue_scripts', function($hook) {
     if ($hook === 'toplevel_page_active444-owner') wp_enqueue_media();
 });
+
+// Pantalla: accesos rápidos, ayuda y formulario.
 function active444_owner_page() {
     if (!current_user_can('manage_woocommerce')) return;
+
     echo '<div class="wrap" style="max-width:900px"><h1>Mi tienda 4.44</h1><p>Elige tu tarea. No necesitas editar código.</p><p>';
-    foreach (array('edit.php?post_type=product'=>'Ver mis productos','post-new.php?post_type=product'=>'Crear una prenda','admin.php?page=wc-orders'=>'Ver pedidos') as $path=>$label) echo '<a class="button" href="'.esc_url(admin_url($path)).'">'.esc_html($label).'</a> ';
+    foreach (array(
+        'edit.php?post_type=product'=>'Ver mis productos',
+        'post-new.php?post_type=product'=>'Crear una prenda',
+        'admin.php?page=wc-orders'=>'Ver pedidos'
+    ) as $path=>$label) echo '<a class="button" href="'.esc_url(admin_url($path)).'">'.esc_html($label).'</a> ';
     echo '<a class="button" target="_blank" rel="noopener" href="'.esc_url(home_url('/')).'">Ver mi tienda ↗</a></p>';
     echo '<details><summary><strong>Ayuda rápida: publicar una prenda</strong></summary><ol><li>Crea o duplica un producto parecido. Revisa nombre, descripción, categoría y fotos.</li><li>En Datos del producto activa «Mostrar en 4.44 Active».</li><li>Revisa cada talla y color: precio, cantidad total disponible y foto. Usa combinaciones exactas.</li><li>Guarda las variaciones y pulsa Publicar o Actualizar.</li><li>Abre la tienda y comprueba la foto, el precio y una compra en el carrito. No necesitas pagar.</li></ol><p>Para retirar una prenda, cambia su estado a Borrador. Para una talla agotada escribe cantidad 0. No borres productos con pedidos.</p></details>';
+
     settings_errors('active444_owner');
     echo '<h2>Editar portada y contacto</h2><p>Estos campos conservan la distribución del sitio. Guardar publica los cambios. Antes de editar, copia el texto anterior para poder recuperarlo.</p><form method="post" action="options.php">';
     settings_fields('active444_owner');
@@ -83,7 +99,10 @@ function active444_owner_page() {
         echo '<tr><th scope="row"><label for="'.esc_attr($id).'">'.esc_html($field[0]).'</label></th><td>';
         $attrs = ' id="'.esc_attr($id).'" name="active444_owner['.esc_attr($key).']"';
         if (in_array($field[2],array('image','video'),true)) {
-            echo '<input type="hidden"'.$attrs.' value="'.esc_attr($value).'"><span id="'.esc_attr($id).'-name">'.esc_html($value ? get_the_title($value) : 'Original de la marca').'</span> <button type="button" class="button pick-media" data-target="'.esc_attr($id).'" data-type="'.esc_attr($field[2]).'">Elegir archivo</button> <button type="button" class="button reset-media" data-target="'.esc_attr($id).'">Usar original</button>';
+            echo '<input type="hidden"'.$attrs.' value="'.esc_attr($value).'">'
+                .'<span id="'.esc_attr($id).'-name">'.esc_html($value ? get_the_title($value) : 'Original de la marca').'</span> '
+                .'<button type="button" class="button pick-media" data-target="'.esc_attr($id).'" data-type="'.esc_attr($field[2]).'">Elegir archivo</button> '
+                .'<button type="button" class="button reset-media" data-target="'.esc_attr($id).'">Usar original</button>';
         } elseif ($field[2] === 'textarea') echo '<textarea class="large-text" rows="3"'.$attrs.'>'.esc_textarea($value).'</textarea>';
         else echo '<input class="regular-text" type="'.esc_attr($field[2]).'"'.$attrs.' value="'.esc_attr($value).'">';
         echo '</td></tr>';
@@ -93,11 +112,20 @@ function active444_owner_page() {
     echo '</form><p>Los pagos, las actualizaciones, los respaldos y los cambios de diseño los coordina el equipo técnico.</p></div>';
     ?>
     <script>
+    // Selector de Medios de WordPress para logo, imagen y video.
     document.querySelectorAll('.pick-media').forEach(button=>button.onclick=()=>{
       const frame=wp.media({title:'Elegir archivo de mi tienda',library:{type:button.dataset.type},multiple:false,button:{text:'Usar este archivo'}});
-      frame.on('select',()=>{const item=frame.state().get('selection').first().toJSON();document.getElementById(button.dataset.target).value=item.id;document.getElementById(button.dataset.target+'-name').textContent=item.title||item.filename;});frame.open();
+      frame.on('select',()=>{
+        const item=frame.state().get('selection').first().toJSON();
+        document.getElementById(button.dataset.target).value=item.id;
+        document.getElementById(button.dataset.target+'-name').textContent=item.title||item.filename;
+      });
+      frame.open();
     });
-    document.querySelectorAll('.reset-media').forEach(button=>button.onclick=()=>{document.getElementById(button.dataset.target).value=0;document.getElementById(button.dataset.target+'-name').textContent='Original de la marca';});
+    document.querySelectorAll('.reset-media').forEach(button=>button.onclick=()=>{
+      document.getElementById(button.dataset.target).value=0;
+      document.getElementById(button.dataset.target+'-name').textContent='Original de la marca';
+    });
     </script>
     <?php
 }

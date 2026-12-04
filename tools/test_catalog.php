@@ -33,7 +33,7 @@ class ProductFixture {
     function backorders_allowed(){return false;}
     function is_on_sale(){return (float)$this->data['price']<(float)$this->data['regular_price'];}
 }
-require __DIR__.'/../wordpress/catalog.php';
+require __DIR__.'/../wordpress/inc/catalog.php';
 function check($condition,$message) { if (!$condition) {fwrite(STDERR,'FAIL: '.$message.PHP_EOL);exit(1);} echo 'PASS: '.$message.PHP_EOL; }
 $GLOBALS['fixtures']=array(
   1=>new ProductFixture(1),

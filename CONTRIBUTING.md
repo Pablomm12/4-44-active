@@ -39,6 +39,16 @@ git pull --ff-only
 git branch -d docs/mejorar-guia-productos
 ```
 
+## Formato del código
+
+JavaScript y CSS se formatean con Prettier según `.prettierrc.json`. Antes del commit:
+
+```sh
+npx prettier@3.8.3 --write "web/js/**/*.js" "web/css/*.css"
+```
+
+PHP y Python se mantienen a mano: 4 espacios y una instrucción principal por línea. Separar en commits distintos los cambios de formato y los de comportamiento.
+
 ## Evitar pisarnos
 
 - Crear una Issue por tarea y comentar quién la toma antes de empezar. Si necesitan tocar el mismo archivo, coordinar qué cambio entra primero.

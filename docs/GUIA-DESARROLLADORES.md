@@ -14,13 +14,22 @@ La barrera anterior era la doble fuente WooCommerce + `web/productos.json`. Ahor
 
 | Archivo | Responsabilidad |
 | --- | --- |
-| `wordpress/catalog.php` | Adaptador WooCommerce al contrato ya consumido por el frontend; checkbox de pertenencia al catálogo. |
-| `wordpress/owner.php` | Menú y campos editoriales; Settings API con nonce, capacidad `manage_woocommerce`, saneamiento y selector de Medios. |
-| `wordpress/functions.php` | Carga de módulos, catálogo AJAX e inline, comercio y antiguo importador. |
+| `wordpress/functions.php` | Solo cargador: versión de assets, soporte del tema y carga de `inc/`. |
+| `wordpress/inc/catalog.php` | Adaptador WooCommerce al contrato ya consumido por el frontend; checkbox de pertenencia al catálogo. |
+| `wordpress/inc/owner.php` | Menú y campos editoriales; Settings API con nonce, capacidad `manage_woocommerce`, saneamiento y selector de Medios. |
+| `wordpress/inc/storefront.php` | Catálogo y configuración por AJAX; encola CSS y JS en orden. |
+| `wordpress/inc/shipping.php` | Omite el cálculo de envío en carritos solo de 4.44. |
+| `wordpress/inc/setup-page.php`, `importer.php`, `asset-uploader.php` | Pantalla de preparación, importador histórico y subida de medios por partes. |
+| `wordpress/inc/media-migration.php` | Migración de fotos a Medios desde el administrador. |
 | `tools/build_wordpress.py` | Compila plantilla y vincula campos de texto/medios; genera ZIP completo 1.1.0 y ligero. |
 | `tools/migrate_media.php` | Migración WP-CLI repetible de fotos del tema a Medios por producto. |
-| `web/preview.js` | Categorías dinámicas, descripción por producto y orden por datos WooCommerce. |
+| `web/js/core/utils.js` | Utilidades compartidas: escape de HTML, moneda, diálogos y mensajes. |
+| `web/js/store/` | Portada, datos y orden del catálogo, ficha de producto y menú. |
+| `web/js/commerce/` | `api.js` (Store API y pago pendiente), `cart.js` (carrito) y `checkout.js` (pedido). |
+| `web/css/` | Estilos; se cargan en el orden `preview`, `preview-ui`, `commerce`. |
 | `docs/CATALOG-CONTRACT.md` | Contrato público y exclusiones. |
+
+Los scripts son clásicos (sin empaquetador) y comparten el espacio `window.A444`; cada archivo publica solo lo que otros usan. Al añadir, quitar o reordenar uno, cambiar las dos listas: `web/index.html` y `wordpress/inc/storefront.php`.
 
 El storefront conserva la estructura visual. `web/index.html` sigue siendo la referencia estática; el build sustituye campos concretos por helpers escapados. Si cambia el texto fuente, actualizar el mapa del build; sus aserciones detectan campos ausentes. `native.php` comparte logo y frase. Las opciones se guardan en base de datos, fuera del ZIP, por lo que sobreviven a reconstruir el tema.
 
@@ -34,7 +43,7 @@ El panel no cambia maquetación, checkout, pagos, reglas de envío ni colores. E
 4. Ejecutar `python3 tools/build_wordpress.py`. Instalar el **ZIP completo** `dist/active444-1.1.0.zip` en staging. El instalador ligero excluye fotos y video y no debe reemplazar una carpeta con medios existentes. El hosting tenía límite de 2 MB: usar SFTP/panel del hosting para el ZIP completo, o conservar medios y actualizar archivos por un despliegue controlado. No recomendar el editor de temas a la propietaria.
 5. La colección funciona inicialmente con compatibilidad de fotos antiguas. Migrar antes de enseñar edición de imágenes. Copiar `tools/migrate_media.php` a una ruta accesible por WP-CLI y, desde la raíz de WordPress, ejecutar `wp eval-file /ruta/segura/migrate_media.php`. El script requiere el tema nuevo activo. No se ejecuta desde el navegador ni viene en el ZIP del tema.
 6. La migración busca productos por SKU, reutiliza adjuntos por `_active444_original_path`, completa galería/fotos de variación vacías y marca cada producto con `_active444_media_migrated=yes`. No cambia precios, cantidades, SKU ni fotos ya asignadas. Se puede repetir si se interrumpe; revisar avisos de prendas ausentes. Verificar galería de cada producto y color antes de borrar cualquier respaldo. Puede tardar por generación de miniaturas.
-7. Si no hay WP-CLI, usar **Apariencia → Migrar fotos 4.44 → Migrar fotos a WordPress**, disponible solo para administradores. Procesa una prenda por petición y puede repetirse tras un corte. El módulo es `wordpress/media-migration.php`. No entregar la operación a la dueña con compatibilidad pendiente: al borrar fotos seguirían apareciendo archivos antiguos. No usar «Importar catálogo» como sustituto de esta migración.
+7. Si no hay WP-CLI, usar **Apariencia → Migrar fotos 4.44 → Migrar fotos a WordPress**, disponible solo para administradores. Procesa una prenda por petición y puede repetirse tras un corte. El módulo es `wordpress/inc/media-migration.php`. No entregar la operación a la dueña con compatibilidad pendiente: al borrar fotos seguirían apareciendo archivos antiguos. No usar «Importar catálogo» como sustituto de esta migración.
 8. Crear cuenta individual de **Gestor de tienda / Shop manager** para la dueña y probar sus permisos. Pablo y Daniel conservan cuentas Administrador separadas. La propietaria necesita productos, pedidos, informes, subir medios y Mi tienda 4.44; no necesita instalar plugins ni editar PHP. El importador histórico queda restringido a administradores en esta versión.
 9. Configurar la caché para no congelar el HTML de la portada después de guardar productos u opciones; excluir portada de caché de página inicialmente o integrar purga del proveedor. El catálogo inline se genera por petición PHP: una caché externa puede retenerlo. El endpoint AJAX no se cachea, pero la portada usa el inline. Probar actualización como visitante.
 10. Completar la matriz siguiente y el ensayo con la dueña. Repetir despliegue y migración en producción en ventana acordada, respaldar justo antes y comprobar sin enviar pedidos reales. No copiar una base de staging sobre producción que ya recibe pedidos.

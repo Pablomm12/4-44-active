@@ -2,6 +2,7 @@
 
 ## Sin publicar
 
+- Código dividido por responsabilidad: `web/js/`, `web/css/` y `wordpress/inc/`, con formato legible. Sin cambios de comportamiento previstos; el tema compilado sí cambia de archivos, así que la próxima entrega necesita número de versión nuevo.
 - Fuentes reorganizadas en `web/`, `tools/` y `datos/`; evidencias e históricos dentro de `docs/`. El tema compilado no cambia. La vista previa se abre con `python tools/preview_server.py`.
 - Eliminados `resumen.json`, `nombres-imagenes.json` y `LEEME.txt`, que repetían o ya no aportaban datos.
 - Repositorio compartido en GitHub: colaboración mediante PR, revisión, plantillas de tareas y guías de despliegue.
