@@ -8,7 +8,7 @@
 
 La entrega local **1.1.0** permite operar productos desde WooCommerce y contenido editorial desde **Mi tienda 4.44**. Ya está desplegada en Tienda 3 de desarrollo. No confundir el ZIP nuevo con la versión activa: el handoff anterior documenta producción 1.0.3, 19 productos y 112 variantes. Verificar el estado actual antes de tocar el servidor.
 
-La barrera anterior era la doble fuente WooCommerce + `productos.json`. Ahora WooCommerce decide publicación, nombre, descripción, categorías, atributos, variaciones, precio, stock, principal y galería. El JSON queda como archivo histórico del importador y compatibilidad temporal de medios; no añadir allí productos nuevos. No volver a importar para actualizar contenido.
+La barrera anterior era la doble fuente WooCommerce + `web/productos.json`. Ahora WooCommerce decide publicación, nombre, descripción, categorías, atributos, variaciones, precio, stock, principal y galería. El JSON queda como archivo histórico del importador y compatibilidad temporal de medios; no añadir allí productos nuevos. No volver a importar para actualizar contenido.
 
 ## Mapa técnico
 
@@ -19,10 +19,10 @@ La barrera anterior era la doble fuente WooCommerce + `productos.json`. Ahora Wo
 | `wordpress/functions.php` | Carga de módulos, catálogo AJAX e inline, comercio y antiguo importador. |
 | `tools/build_wordpress.py` | Compila plantilla y vincula campos de texto/medios; genera ZIP completo 1.1.0 y ligero. |
 | `tools/migrate_media.php` | Migración WP-CLI repetible de fotos del tema a Medios por producto. |
-| `preview.js` | Categorías dinámicas, descripción por producto y orden por datos WooCommerce. |
+| `web/preview.js` | Categorías dinámicas, descripción por producto y orden por datos WooCommerce. |
 | `docs/CATALOG-CONTRACT.md` | Contrato público y exclusiones. |
 
-El storefront conserva la estructura visual. `index.html` sigue siendo la referencia estática; el build sustituye campos concretos por helpers escapados. Si cambia el texto fuente, actualizar el mapa del build; sus aserciones detectan campos ausentes. `native.php` comparte logo y frase. Las opciones se guardan en base de datos, fuera del ZIP, por lo que sobreviven a reconstruir el tema.
+El storefront conserva la estructura visual. `web/index.html` sigue siendo la referencia estática; el build sustituye campos concretos por helpers escapados. Si cambia el texto fuente, actualizar el mapa del build; sus aserciones detectan campos ausentes. `native.php` comparte logo y frase. Las opciones se guardan en base de datos, fuera del ZIP, por lo que sobreviven a reconstruir el tema.
 
 El panel no cambia maquetación, checkout, pagos, reglas de envío ni colores. Evita instalar un constructor visual para resolver cambios que caben en estos campos. La dueña usa formularios y biblioteca de Medios, nunca el editor de archivos.
 
@@ -66,7 +66,7 @@ No se ha validado liquidación ni webhooks de CrezcaPay con un pago real en la e
 
 ## Qué demuestra la validación local
 
-`node --check preview.js`, `node --check commerce.js`, compilar tema y verificar integridad de ZIP comprueban artefactos y sintaxis JS. `php tools/test_catalog.php` verifica aislamiento del catálogo, publicaciones, fotos, opciones y precios con dobles de WooCommerce; no reemplaza staging. Si no hay PHP en la máquina, registrar la limitación en vez de afirmar que se ejecutó. La colección Postman histórica apunta al preview/comercio real: no correrla como si validara esta nueva versión local.
+`node --check web/preview.js`, `node --check web/commerce.js`, compilar tema y verificar integridad de ZIP comprueban artefactos y sintaxis JS. `php tools/test_catalog.php` verifica aislamiento del catálogo, publicaciones, fotos, opciones y precios con dobles de WooCommerce; no reemplaza staging. Si no hay PHP en la máquina, registrar la limitación en vez de afirmar que se ejecutó. La colección Postman histórica apunta al preview/comercio real: no correrla como si validara esta nueva versión local.
 
 Postman CLI 1.74.0: `status` no existe, `whoami` sin autenticación e `init --json` falla con `SecItemCopyMatching failed -50`. Se omitió Context Graph y búsqueda de contratos de equipo. No se publicaron recursos ni se enviaron mensajes a Daniel.
 

@@ -45,5 +45,5 @@ def organizar_colores(root):
 
 if __name__=='__main__':
     import argparse
-    ap=argparse.ArgumentParser();ap.add_argument('--dest',default=str(Path(__file__).parent))
+    ap=argparse.ArgumentParser();ap.add_argument('--dest',required=True)
     organizar_colores(ap.parse_args().dest)

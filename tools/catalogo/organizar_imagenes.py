@@ -78,5 +78,5 @@ def organizar(root):
 
 if __name__=='__main__':
     import argparse
-    ap=argparse.ArgumentParser();ap.add_argument('--dest',default=str(Path(__file__).parent))
+    ap=argparse.ArgumentParser();ap.add_argument('--dest',required=True)
     organizar(ap.parse_args().dest)

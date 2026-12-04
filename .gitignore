@@ -35,7 +35,7 @@ postman/environments/
 postman/.dependencies/
 
 # Historical downloaded pages, originals and personal session notes
-/fuente/
-/originales-heic/
-/marca/logo-origen.json
+/datos/fuente/
+/datos/originales-heic/
+/web/marca/logo-origen.json
 /docs/SESION-*.md

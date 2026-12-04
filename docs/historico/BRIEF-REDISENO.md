@@ -1,5 +1,7 @@
 # 4.44 Active — rediseño de WordPress
 
+> Registro histórico. Las rutas y comandos que cita son anteriores a la reorganización en `web/`, `tools/` y `datos/`.
+
 ## Objetivo
 
 Adaptar Tienda 3 a 4.44 Active, marca de ropa deportiva de Bucaramanga. El usuario autorizó editar y publicar los cambios en WordPress el 3 de diciembre de 2026.
