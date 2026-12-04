@@ -14,7 +14,7 @@ Esta es la entrada de documentación para el equipo y la dueña. El [README prin
 2. [Guía de desarrolladores](GUIA-DESARROLLADORES.md): arquitectura, migración, aceptación y mantenimiento.
 3. [Despliegue](DESPLIEGUE.md): elegir el ZIP correcto, publicar una versión y recuperar.
 4. [Catálogo](CATALOG-CONTRACT.md) y [comercio](COMMERCE-CONTRACT.md): interfaces y garantías.
-5. [Validación 1.1.0](VALIDACION-1.1.0.md) y [evidencia resumida](owner-release-verification.json): pruebas realizadas y pendientes.
+5. [Validación 1.1.0](VALIDACION-1.1.0.md) y [evidencia resumida](evidencias/owner-release-verification.json): pruebas realizadas y pendientes.
 
 ## Cómo mantener las guías
 
@@ -26,4 +26,4 @@ Los videos de formación se guardan en un espacio compartido del equipo con acce
 
 ## Archivos históricos
 
-[Handoff de Daniel](../HANDOFF-DANIEL.md), [brief](../BRIEF-REDISENO.md), [extracción inicial](../LEEME.txt), `publication-verification.json` y `gateway-verification.json` registran etapas anteriores. Sus cantidades, rutas y limitaciones no sustituyen el estado actual de la tienda. Los enlaces locales a carpetas de un computador solo sirven en ese equipo.
+[Handoff de Daniel](historico/HANDOFF-DANIEL.md), [brief](historico/BRIEF-REDISENO.md), [extracción inicial](../datos/README.md), `evidencias/publication-verification.json` y `evidencias/gateway-verification.json` registran etapas anteriores. Sus cantidades, rutas y limitaciones no sustituyen el estado actual de la tienda. Los enlaces locales a carpetas de un computador solo sirven en ese equipo.

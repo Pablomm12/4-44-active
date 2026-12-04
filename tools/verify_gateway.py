@@ -47,7 +47,7 @@ payment=result.get('payment_result',{})
 host=urlsplit(payment.get('redirect_url','')).hostname
 evidence={'orderId':result.get('order_id'),'status':result.get('status'),'gateway':result.get('payment_method'),'paymentStatus':payment.get('payment_status'),'redirectHost':host,'amountMinorUnits':cart['totals']['total_price'],'currency':'COP','paymentCompleted':False,'linkFollowed':False,'requiresCancellation':True}
 print(json.dumps(evidence,ensure_ascii=False))
-path=Path(__file__).resolve().parents[1]/'docs'/'gateway-verification.json'
+path=Path(__file__).resolve().parents[1]/'docs'/'evidencias'/'gateway-verification.json'
 path.write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+'\n')
 if host not in ('pay.pagos.crezcamos.com','pay.crezcapay.probamos.co'):
     raise RuntimeError('Unexpected payment destination; inspect the reported order without retrying.')

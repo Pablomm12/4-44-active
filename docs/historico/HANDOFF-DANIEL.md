@@ -1,13 +1,15 @@
-> **Colaboración actual:** usar [README.md](README.md) y [CONTRIBUTING.md](CONTRIBUTING.md). Este archivo conserva la entrega histórica; los instaladores revisados se comparten en [Releases](https://github.com/Pablomm12/4-44-active/releases).
+> **Colaboración actual:** usar [README.md](../README.md) y [CONTRIBUTING.md](../../CONTRIBUTING.md). Este archivo conserva la entrega histórica; los instaladores revisados se comparten en [Releases](https://github.com/Pablomm12/4-44-active/releases).
 
-> **Estado actual 2026-12-04:** Tienda 3 usa **4.44 Active - Administrable**, carpeta `active444-editor`, con fotos migradas a Medios. La 1.0.3 permanece instalada para recuperación. Hay respaldo previo en UpdraftPlus. Catálogo original conservado: 19 prendas, 112 variantes, mismos IDs/precios/stock. Detalle de pruebas y pendientes en [VALIDACION-1.1.0.md](docs/VALIDACION-1.1.0.md). La documentación anterior de esta entrega es histórica.
+> Registro histórico. Las rutas y comandos que cita son anteriores a la reorganización en `web/`, `tools/` y `datos/`.
+
+> **Estado actual 2026-12-04:** Tienda 3 usa **4.44 Active - Administrable**, carpeta `active444-editor`, con fotos migradas a Medios. La 1.0.3 permanece instalada para recuperación. Hay respaldo previo en UpdraftPlus. Catálogo original conservado: 19 prendas, 112 variantes, mismos IDs/precios/stock. Detalle de pruebas y pendientes en [VALIDACION-1.1.0.md](../VALIDACION-1.1.0.md). La documentación anterior de esta entrega es histórica.
 
 > **Registro histórico de preparación local — anterior al despliegue de 1.1.0.**
-> El contenido de este handoff describe la entrega histórica 1.0.3. La siguiente versión elimina la doble edición de productos y añade **Mi tienda 4.44**. Empezar por [la guía de desarrolladores](docs/GUIA-DESARROLLADORES.md), migrar los medios y completar staging antes de instalarla en producción. Para la dueña: [manual](docs/GUIA-MANTENIMIENTO.md). Para videos y ensayo: [plan de capacitación](docs/PLAN-CAPACITACION.md). Los pasos históricos que indican editar el JSON o el tema para añadir prendas quedan superados tras instalar y validar 1.1.0.
+> El contenido de este handoff describe la entrega histórica 1.0.3. La siguiente versión elimina la doble edición de productos y añade **Mi tienda 4.44**. Empezar por [la guía de desarrolladores](../GUIA-DESARROLLADORES.md), migrar los medios y completar staging antes de instalarla en producción. Para la dueña: [manual](../GUIA-MANTENIMIENTO.md). Para videos y ensayo: [plan de capacitación](../PLAN-CAPACITACION.md). Los pasos históricos que indican editar el JSON o el tema para añadir prendas quedan superados tras instalar y validar 1.1.0.
 
 # Entrega de 4.44 Active a Daniel
 
-La versión **4.44 Active 1.0.3 está activa y verificada** en [Tienda 3](https://tienda3.tiendascrezcapay.com/). El trabajo puede continuar en esta misma instalación de WordPress. Para operar la tienda desde el administrador, empieza por la [guía de mantenimiento](docs/GUIA-MANTENIMIENTO.md). Para editar o reinstalar el tema, conserva las fuentes y el ZIP completo de la 1.0.3 (paquete histórico local; versiones nuevas en [Releases](https://github.com/Pablomm12/4-44-active/releases)).
+La versión **4.44 Active 1.0.3 está activa y verificada** en [Tienda 3](https://tienda3.tiendascrezcapay.com/). El trabajo puede continuar en esta misma instalación de WordPress. Para operar la tienda desde el administrador, empieza por la [guía de mantenimiento](../GUIA-MANTENIMIENTO.md). Para editar o reinstalar el tema, conserva las fuentes y el ZIP completo de la 1.0.3 (paquete histórico local; versiones nuevas en [Releases](https://github.com/Pablomm12/4-44-active/releases)).
 
 ## Dónde continuar
 
@@ -31,7 +33,7 @@ La versión **4.44 Active 1.0.3 está activa y verificada** en [Tienda 3](https:
 
 - **Entregas.** Se aplazó la restricción de destinos por instrucción de Pablo. Antes de retomarla, confirmar cobertura en Bucaramanga y Santander y si se incluye Norte de Santander. El formulario aún ofrece los departamentos colombianos. El cobro de envío sigue fuera de alcance.
 - **Voz de marca.** Facebook e Instagram pidieron iniciar sesión para ver las publicaciones. Queda pendiente contrastar los textos vigentes con los captions si el equipo aporta acceso o ejemplos.
-- **Autonomía del propietario.** Precios, existencias, rebajas, pedidos y estadísticas se administran desde WooCommerce. Para crear una prenda o editar lo que se muestra de ella en portada todavía hay que mantener el catálogo del tema. La [guía de mantenimiento](docs/GUIA-MANTENIMIENTO.md) explica ambos flujos. Si se necesita un único panel, la mejora pendiente es que la portada obtenga también esos datos directamente de WooCommerce.
+- **Autonomía del propietario.** Precios, existencias, rebajas, pedidos y estadísticas se administran desde WooCommerce. Para crear una prenda o editar lo que se muestra de ella en portada todavía hay que mantener el catálogo del tema. La [guía de mantenimiento](../GUIA-MANTENIMIENTO.md) explica ambos flujos. Si se necesita un único panel, la mejora pendiente es que la portada obtenga también esos datos directamente de WooCommerce.
 
 ### Evidencia de los órdenes de Treinta
 
@@ -88,7 +90,7 @@ La primera activación reveló un error de argumentos del hook `after_switch_the
 
 Al cerrar esta entrega, la portada pública y `style.css` respondieron con la **1.0.3**. WooCommerce devolvió **19 prendas y 112 variantes** vinculadas por SKU. El carrito de invitado respondió con HTTP 200 y el video de portada con HTTP 206 al solicitar un fragmento. Se comprobó el cambio de filtros, búsqueda y orden en Chrome de escritorio y a 390 px en la vista previa. La comprobación final en producción fue de solo lectura.
 
-Leer [el contrato de comercio](docs/COMMERCE-CONTRACT.md) antes de modificar el pago. Se usa la Store API nativa con `Cart-Token`; los precios del navegador no se consideran autoritativos. La pasarela genera el enlace del pedido; no guardar enlaces efímeros como configuración ni afirmar que una redirección implica un pago aprobado.
+Leer [el contrato de comercio](../COMMERCE-CONTRACT.md) antes de modificar el pago. Se usa la Store API nativa con `Cart-Token`; los precios del navegador no se consideran autoritativos. La pasarela genera el enlace del pedido; no guardar enlaces efímeros como configuración ni afirmar que una redirección implica un pago aprobado.
 
 Por instrucción de Pablo no se configuraron tarifas ni zonas de envío. Un filtro omite el cálculo de envío solo cuando todo el carrito corresponde a productos 4.44. Las prendas siguen siendo físicas y el checkout recoge la dirección. Revisar ese filtro cuando se retome la política de entregas.
 
@@ -100,15 +102,15 @@ postman collection run postman/collections/4.44-commerce --no-report-events --de
 
 En otro equipo, usar la ruta de su Postman CLI. Para ejecutar esta colección debe estar iniciado el servidor local del preview. El runner usa un carrito de invitado independiente y lo vacía al finalizar; no inicia un pago.
 
-Se verificó además un enlace real del plugin para un pedido de 160.000 COP. **No se abrió el enlace ni se pagó.** El pedido de prueba 171 quedó cancelado, sin fecha de pago. La evidencia sanitizada está en [gateway-verification.json](docs/gateway-verification.json). `paymentStatus: success` en esa evidencia describe la obtención del enlace, no un cobro exitoso. No se probaron liquidación ni webhooks con pagos reales.
+Se verificó además un enlace real del plugin para un pedido de 160.000 COP. **No se abrió el enlace ni se pagó.** El pedido de prueba 171 quedó cancelado, sin fecha de pago. La evidencia sanitizada está en [gateway-verification.json](../evidencias/gateway-verification.json). `paymentStatus: success` en esa evidencia describe la obtención del enlace, no un cobro exitoso. No se probaron liquidación ni webhooks con pagos reales.
 
 `tools/verify_gateway.py --create-test-order` crea otro pedido pendiente real: usarlo solo si hace falta esa prueba y cancelar después el pedido informado. No ejecutarlo como una comprobación rutinaria de estilos.
 
 ## Archivos para continuar
 
-- [Guía de mantenimiento](docs/GUIA-MANTENIMIENTO.md) para el propietario y [contrato de comercio](docs/COMMERCE-CONTRACT.md) para quien mantenga la integración.
+- [Guía de mantenimiento](../GUIA-MANTENIMIENTO.md) para el propietario y [contrato de comercio](../COMMERCE-CONTRACT.md) para quien mantenga la integración.
 - Tema completo 1.0.3 (paquete histórico local; versiones nuevas en [Releases](https://github.com/Pablomm12/4-44-active/releases)) con el catálogo, las fotos y el video.
-- [Verificación histórica de publicación](docs/publication-verification.json) de la **1.0.1** y [evidencia del enlace de pago](docs/gateway-verification.json) de la prueba inicial.
+- [Verificación histórica de publicación](../evidencias/publication-verification.json) de la **1.0.1** y [evidencia del enlace de pago](../evidencias/gateway-verification.json) de la prueba inicial.
 
 Para continuar en Tienda 3 basta con que Pablo entregue el acceso acordado. Para migrar a otro hosting, hace falta además un respaldo de la base de datos y la configuración segura de la pasarela. Esos datos no están incluidos en el tema.
 

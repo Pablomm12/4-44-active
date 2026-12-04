@@ -29,7 +29,7 @@ Requisitos: **Git, Python 3.10+, Node 20+ y PHP 8.2+**. PHP se necesita para val
 ```sh
 git clone https://github.com/Pablomm12/4-44-active.git
 cd 4-44-active
-python3 preview_server.py
+python3 tools/preview_server.py
 ```
 
 En Windows puedes usar `python` en lugar de `python3`. Abre **http://localhost:4444**. Detén el servidor con `Ctrl+C`.
@@ -49,17 +49,15 @@ El primer comando comprueba fuentes, enlaces, datos e imágenes locales, sintaxi
 
 | Ruta | Uso |
 | --- | --- |
-| `index.html`, `preview*.css/js`, `commerce.css/js` | Fuentes de la portada y del comportamiento del navegador |
+| `web/` | Portada y comportamiento del navegador: HTML, CSS, JavaScript, medios y `productos.json` (referencia/importación inicial, no inventario actual) |
 | `wordpress/` | PHP del tema, catálogo WooCommerce, panel editorial y migración |
-| `tools/` | Compilación, validación, empaquetado y herramientas técnicas |
-| `docs/` | Manuales, despliegue, capacitación, contratos y evidencia |
+| `tools/` | Vista previa, compilación, validación y empaquetado; `tools/catalogo/` es la extracción histórica |
+| `datos/` | [Trazabilidad de la extracción inicial](datos/README.md) |
+| `docs/` | Manuales, despliegue y contratos; `evidencias/` e `historico/` |
 | `postman/collections/` | Pruebas de integración que el equipo ejecuta expresamente contra pruebas |
-| `imagenes/`, `videos/`, `marca/` | Medios de la referencia visual y de la instalación inicial |
-| `productos.json` y otros JSON de catálogo | Captura histórica para referencia/importación inicial; no inventario actual |
-| `extraer_catalogo.py`, `organizar_*.py` | Herramientas históricas de extracción; no son parte de la operación diaria |
 | `dist/` | Generado e ignorado por Git; se comparte mediante Releases o artifacts de Actions |
 
-Los archivos originales recibidos de Daniel conservan sus rutas para no romper el build. [HANDOFF-DANIEL.md](HANDOFF-DANIEL.md), [BRIEF-REDISENO.md](BRIEF-REDISENO.md) y [LEEME.txt](LEEME.txt) son registros históricos; para el estado vigente usa esta página y `docs/README.md`.
+[HANDOFF-DANIEL.md](docs/historico/HANDOFF-DANIEL.md) y [BRIEF-REDISENO.md](docs/historico/BRIEF-REDISENO.md) son registros históricos; para el estado vigente usa esta página y `docs/README.md`.
 
 ## Cómo compartimos cambios
 

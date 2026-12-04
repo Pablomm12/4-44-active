@@ -33,7 +33,7 @@ def tracked_files():
         return [ROOT / name.decode('utf-8') for name in result.stdout.split(b'\0') if name]
     # Source-only fallback for a downloadable handoff without .git metadata.
     candidates = list(ROOT.iterdir())
-    for folder in ('wordpress', 'tools', 'docs', 'postman', '.github'):
+    for folder in ('web', 'datos', 'wordpress', 'tools', 'docs', 'postman', '.github'):
         candidates.extend((ROOT / folder).rglob('*'))
     return [p for p in candidates if p.is_file() and '__pycache__' not in p.parts
             and not p.name.startswith('SESION-')]
@@ -58,7 +58,7 @@ if not args.artifacts_only:
             json.loads(path.read_text(encoding='utf-8-sig'))
     print('Python y JSON: sintaxis válida.')
 
-    products = json.loads((ROOT / 'productos.json').read_text(encoding='utf-8'))
+    products = json.loads((ROOT / 'web' / 'productos.json').read_text(encoding='utf-8'))
     ids = set()
     image_count = 0
     for product in products:
@@ -68,8 +68,8 @@ if not args.artifacts_only:
         paths.extend(image['archivo'] for image in product['imagenes'])
         paths.extend(path for variant in product['variantes'] for path in variant['imagenes'])
         for relative in paths:
-            path = (ROOT / relative).resolve()
-            require(path.is_relative_to(ROOT / 'imagenes') and path.is_file(), f'Foto ausente o inválida: {relative}')
+            path = (ROOT / 'web' / relative).resolve()
+            require(path.is_relative_to(ROOT / 'web' / 'imagenes') and path.is_file(), f'Foto ausente o inválida: {relative}')
             image_count += 1
     print(f'Referencia histórica: {len(products)} prendas; {image_count} referencias de foto válidas.')
 
@@ -97,7 +97,7 @@ if not args.artifacts_only:
 
     require(shutil.which('node'), 'Instala Node 20+ para validar JavaScript.')
     for name in ('preview.js', 'commerce.js'):
-        run(['node', '--check', name])
+        run(['node', '--check', f'web/{name}'])
     for path in sorted((ROOT / 'wordpress').glob('*.php')):
         php(['-l', path.relative_to(ROOT).as_posix()])
     php(['tools/test_catalog.php'])

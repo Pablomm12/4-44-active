@@ -25,9 +25,9 @@ with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED) as archive:
 with zipfile.ZipFile(target) as archive:
     assert archive.testzip() is None
     names=archive.namelist()
-    assert 'tienda-4Active/HANDOFF-DANIEL.md' in names
+    assert 'tienda-4Active/docs/historico/HANDOFF-DANIEL.md' in names
     assert 'tienda-4Active/docs/GUIA-MANTENIMIENTO.md' in names
-    assert 'tienda-4Active/docs/publication-verification.json' in names
+    assert 'tienda-4Active/docs/evidencias/publication-verification.json' in names
     assert f'tienda-4Active/dist/{theme_archive.name}' in names
 digest=hashlib.sha256(target.read_bytes()).hexdigest()
 target.with_suffix('.zip.sha256').write_text(digest+'  '+target.name+'\n')

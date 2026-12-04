@@ -2,6 +2,8 @@
 
 ## Sin publicar
 
+- Fuentes reorganizadas en `web/`, `tools/` y `datos/`; evidencias e históricos dentro de `docs/`. El tema compilado no cambia. La vista previa se abre con `python tools/preview_server.py`.
+- Eliminados `resumen.json`, `nombres-imagenes.json` y `LEEME.txt`, que repetían o ya no aportaban datos.
 - Repositorio compartido en GitHub: colaboración mediante PR, revisión, plantillas de tareas y guías de despliegue.
 - Validación local y CI sin acceso a WordPress; paquetes generados como artifacts.
 - Compilación limpia para evitar archivos obsoletos y empaquetado de fuentes desde archivos versionados.

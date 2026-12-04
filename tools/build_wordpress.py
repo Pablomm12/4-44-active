@@ -6,6 +6,7 @@ import hashlib
 import json
 
 ROOT=Path(__file__).resolve().parents[1]
+SRC=ROOT/'web'
 DEST=ROOT/'dist'/'active444'
 # Clean only generated paths so deleted source files cannot leak into a release.
 if DEST.exists(): shutil.rmtree(DEST)
@@ -13,13 +14,13 @@ DEST.mkdir(parents=True,exist_ok=True)
 assets=DEST/'assets'
 assets.mkdir(exist_ok=True)
 for name in ('preview.css','preview-ui.css','commerce.css','preview.js','commerce.js','productos.json'):
-    shutil.copy2(ROOT/name,assets/name)
+    shutil.copy2(SRC/name,assets/name)
 for name in ('imagenes','videos','marca'):
-    shutil.copytree(ROOT/name,assets/name,dirs_exist_ok=True,ignore=shutil.ignore_patterns('.DS_Store','Thumbs.db','.env','*.log','logo-origen.json'))
+    shutil.copytree(SRC/name,assets/name,dirs_exist_ok=True,ignore=shutil.ignore_patterns('.DS_Store','Thumbs.db','.env','*.log','logo-origen.json'))
 for name in ('functions.php','native.php','catalog.php','owner.php','media-migration.php','THIRD-PARTY-NOTICES.txt'):
     shutil.copy2(ROOT/'wordpress'/name,DEST/name)
 (DEST/'style.css').write_text('/*\nTheme Name: 4.44 Active\nVersion: 1.1.0\nDescription: Catálogo deportivo con carrito WooCommerce y CrezcaPay.\nAuthor: 4.44 Active\nText Domain: active444\n*/\n',encoding='utf-8')
-html=(ROOT/'index.html').read_text(encoding='utf-8')
+html=(SRC/'index.html').read_text(encoding='utf-8')
 start=html.index('  <link rel="stylesheet"')
 end=html.index('\n',start)
 html=html[:start]+'  <?php wp_head(); ?>'+html[end:]
