@@ -1,7 +1,8 @@
 // Datos del comprador y envío del pedido a CrezcaPay.
 (() => {
   const { escapeHTML, setupDialog, showDialog, setStatus } = A444.utils;
-  const { request, getPending, setPending, safePaymentURL, uncertainError } = A444.api;
+  const { request, getPending, setPending, onPendingChange, safePaymentURL, uncertainError } =
+    A444.api;
   const { state, refresh, render, dialog: cartDialog, checkoutButton } = A444.cart;
   const checkoutDialog = document.querySelector('#checkout-dialog');
   const payButton = document.querySelector('#pay-button');
@@ -67,8 +68,17 @@
       if (!state.cart.payment_methods?.includes('crezcapay'))
         throw Error('CrezcaPay no está disponible para este pedido.');
 
+      // Otra pestaña pudo iniciar un pago mientras se actualizaban los datos.
+      if (getPending()) {
+        setStatus(
+          '#checkout-status',
+          'Ya hay un pago en curso en otra pestaña. No lo repitas.',
+          true,
+        );
+        return;
+      }
       processing = true;
-      setPending(JSON.stringify({ state: 'processing', started: Date.now() }));
+      setPending({ state: 'processing' });
       const result = await request('checkout', {
         billing_address: fields,
         shipping_address: shipping,
@@ -83,9 +93,7 @@
           'Tu pedido se envió, pero no recibimos un destino de pago válido. No repitas el pago.',
         );
       }
-      setPending(
-        JSON.stringify({ state: 'redirected', orderId: result.order_id, redirect: target.href }),
-      );
+      setPending({ state: 'redirected', orderId: result.order_id, redirect: target.href });
       setStatus('#checkout-status', 'Abriendo el checkout seguro de CrezcaPay…');
       location.assign(target.href);
     } catch (error) {
@@ -96,7 +104,7 @@
           true,
         );
       } else {
-        if (processing) setPending('');
+        if (processing) setPending(null);
         setStatus('#checkout-status', error.message, true);
       }
     } finally {
@@ -136,5 +144,9 @@
   checkoutButton.addEventListener('click', openCheckout);
   document.querySelector('#back-to-cart').addEventListener('click', () => showDialog(cartDialog));
   document.querySelector('#checkout-form').addEventListener('submit', submitOrder);
+  onPendingChange(() => {
+    payButton.disabled = submitting || !!getPending();
+    render();
+  });
   loadStates();
 })();

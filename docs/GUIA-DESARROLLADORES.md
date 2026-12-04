@@ -31,6 +31,8 @@ La barrera anterior era la doble fuente WooCommerce + `web/productos.json`. Ahor
 
 Los scripts son clásicos (sin empaquetador) y comparten el espacio `window.A444`; cada archivo publica solo lo que otros usan. Al añadir, quitar o reordenar uno, cambiar las dos listas: `web/index.html` y `wordpress/inc/storefront.php`.
 
+**Pago pendiente.** `web/js/commerce/api.js` guarda el intento en `localStorage` (`active444-payment-v1`) durante una hora; lo comparten las pestañas del navegador y `native.php` lo libera al confirmar el pedido. Si la respuesta de la tienda fue incierta, revisar el pedido antes de volver a pagar, incluso después de la hora. Para evitar duplicados entre dispositivos haría falta control en el servidor.
+
 El storefront conserva la estructura visual. `web/index.html` sigue siendo la referencia estática; el build sustituye campos concretos por helpers escapados. Si cambia el texto fuente, actualizar el mapa del build; sus aserciones detectan campos ausentes. `native.php` comparte logo y frase. Las opciones se guardan en base de datos, fuera del ZIP, por lo que sobreviven a reconstruir el tema.
 
 El panel no cambia maquetación, checkout, pagos, reglas de envío ni colores. Evita instalar un constructor visual para resolver cambios que caben en estos campos. La dueña usa formularios y biblioteca de Medios, nunca el editor de archivos.

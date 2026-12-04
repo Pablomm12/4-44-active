@@ -31,8 +31,9 @@ if (function_exists('is_order_received_page') && is_order_received_page()) {
     $key=isset($_GET['key'])?wc_clean(wp_unslash($_GET['key'])):'';
     $order=$id?wc_get_order($id):null;
     if ($order && hash_equals($order->get_order_key(),$key) && in_array($order->get_status(),array('processing','completed','cancelled','failed','refunded'),true)) {
-        // Misma clave que usa web/js/commerce/api.js.
-        echo '<script>try{sessionStorage.removeItem("active444-payment-v1");}catch(e){}</script>';
+        // Misma clave que usa web/js/commerce/api.js. No libera el intento de otro pedido.
+        echo '<script>try{var k="active444-payment-v1",p=JSON.parse(localStorage.getItem(k));'
+            .'if(p&&(!p.orderId||p.orderId=='.(int)$id.'))localStorage.removeItem(k);}catch(e){}</script>';
     }
 }
 wp_footer(); ?></body></html>

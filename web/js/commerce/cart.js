@@ -52,13 +52,7 @@ A444.cart = (() => {
   // Si ya se abrió la pasarela, ofrece volver a ese pago en lugar de iniciar otro.
   function renderResumeLink() {
     const resume = document.querySelector('#resume-payment');
-    let pending;
-    try {
-      pending = JSON.parse(getPending() || 'null');
-    } catch {
-      pending = null;
-    }
-    const url = safePaymentURL(pending?.redirect);
+    const url = safePaymentURL(getPending()?.redirect);
     resume.hidden = !url;
     if (url) resume.href = url.href;
     checkoutButton.hidden = !!url;

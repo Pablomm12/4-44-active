@@ -62,7 +62,7 @@ Usa fotos verticales con encuadre parecido, buena luz y fondo consistente. Como 
 ## Quiero cambiar portada, contacto, logo o video
 
 1. Abre **Mi tienda 4.44** en el menú izquierdo.
-2. Cambia la franja superior, el título, la descripción, el texto del botón o la frase de marca. Mantén títulos breves para que se lean bien en celular.
+2. Cambia la franja superior, el título, la descripción, el texto del botón o la frase de marca. Mantén títulos breves para que se lean bien en celular. En el título, Enter decide dónde pasa a la siguiente línea.
 3. Para WhatsApp escribe país y número completo, por ejemplo `573165730995`. Para redes pega el enlace completo que empieza por `https://`.
 4. Para logo, video o imagen de portada pulsa **Elegir archivo**, selecciona uno de Medios o súbelo. El video debe ser MP4. Si supera el límite de subida, pide al equipo que lo suba. **Usar original** recupera el archivo original de la marca para ese campo.
 5. Pulsa **Guardar cambios de mi tienda**. Los cambios quedan públicos al guardar; esta pantalla no tiene vista previa privada ni historial de versiones. Copia los textos anteriores antes de reemplazarlos.

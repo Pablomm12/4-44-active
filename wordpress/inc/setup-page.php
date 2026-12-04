@@ -25,7 +25,7 @@ function active444_setup_page() {
     ?>
     <div class="wrap">
         <h1>4.44 Active — catálogo</h1>
-        <p>Importa los 19 productos y sus variantes originales. Los productos ya importados se conservan, sin reiniciar existencias. No se modifican las credenciales ni la configuración de CrezcaPay.</p>
+        <p>Importa los 19 productos y sus variantes originales. Los productos ya importados se conservan, sin reiniciar existencias. Las variantes que se hayan borrado se recrean con cantidad 0. No se modifican las credenciales ni la configuración de CrezcaPay.</p>
         <button id="active444-import" class="button button-primary">Importar catálogo de 4.44 Active</button>
         <pre id="active444-log"></pre>
     </div>

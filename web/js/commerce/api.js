@@ -3,6 +3,7 @@ A444.api = (() => {
   const base = window.ACTIVE444?.apiBase || '/store-api/';
   const tokenKey = 'active444-cart-token-v1';
   const pendingKey = 'active444-payment-v1';
+  const pendingTTL = 60 * 60 * 1000;
   const paymentHosts = [
     'pay.pagos.crezcamos.com',
     'pay.crezcapay.probamos.co',
@@ -25,9 +26,30 @@ A444.api = (() => {
   let token = getStored(tokenKey);
   const hasToken = () => !!token;
 
-  // Intento de pago en curso. native.php usa la misma clave para liberarlo.
-  const getPending = () => getStored(pendingKey);
-  const setPending = (value) => putStored(pendingKey, value);
+  // Intento de pago en curso. Se guarda en localStorage para que lo vean todas las pestañas
+  // y caduca para no bloquear el navegador. native.php usa la misma clave para liberarlo.
+  // No cubre otros dispositivos: eso solo se puede garantizar en el servidor.
+  function getPending() {
+    try {
+      const pending = JSON.parse(localStorage.getItem(pendingKey) || 'null');
+      if (pending && Date.now() - pending.started < pendingTTL) return pending;
+      if (pending) localStorage.removeItem(pendingKey);
+    } catch {}
+    return null;
+  }
+  function setPending(value) {
+    try {
+      if (value) {
+        localStorage.setItem(pendingKey, JSON.stringify({ ...value, started: Date.now() }));
+      } else localStorage.removeItem(pendingKey);
+    } catch {}
+  }
+  // El evento «storage» solo llega a las demás pestañas.
+  function onPendingChange(callback) {
+    window.addEventListener('storage', (event) => {
+      if (event.key === pendingKey || event.key === null) callback();
+    });
+  }
 
   // Devuelve la URL solo si es HTTPS y de un destino de pago conocido.
   function safePaymentURL(value) {
@@ -105,5 +127,14 @@ A444.api = (() => {
     }
   }
 
-  return { request, hasToken, getPending, setPending, safePaymentURL, plain, uncertainError };
+  return {
+    request,
+    hasToken,
+    getPending,
+    setPending,
+    onPendingChange,
+    safePaymentURL,
+    plain,
+    uncertainError,
+  };
 })();
