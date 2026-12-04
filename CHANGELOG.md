@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+- El título de portada recupera su salto de línea («Encuentra / tu ritmo.») y se puede cambiar desde **Mi tienda 4.44** con Enter.
+- Un intento de pago bloquea también las demás pestañas del mismo navegador; caduca a la hora. No cubre otros dispositivos.
+- La subida de medios recorta los archivos que quedaban con restos de una versión más larga.
+- Reimportar ya no repone existencias antiguas: las variantes recreadas quedan en 0.
 - Código dividido por responsabilidad: `web/js/`, `web/css/` y `wordpress/inc/`, con formato legible. Sin cambios de comportamiento previstos; el tema compilado sí cambia de archivos, así que la próxima entrega necesita número de versión nuevo.
 - Fuentes reorganizadas en `web/`, `tools/` y `datos/`; evidencias e históricos dentro de `docs/`. El tema compilado no cambia. La vista previa se abre con `python tools/preview_server.py`.
 - Eliminados `resumen.json`, `nombres-imagenes.json` y `LEEME.txt`, que repetían o ya no aportaban datos.

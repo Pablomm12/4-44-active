@@ -7,7 +7,7 @@ function active444_owner_fields() {
     return array(
         'announcement'=>array('Franja superior','ROPA DEPORTIVA DE BUCARAMANGA','text'),
         'tagline'=>array('Frase debajo del nombre','ENCUENTRA TU RITMO','text'),
-        'hero_title'=>array('Título de portada','Encuentra tu ritmo.','text'),
+        'hero_title'=>array('Título de portada (Enter cambia de línea)',"Encuentra\ntu ritmo.",'textarea'),
         'hero_copy'=>array('Descripción de portada','Vestidos, faldas, tops y sets para tus partidos de tenis y pádel, el squash y el gimnasio.','textarea'),
         'hero_button'=>array('Botón de la colección','Explora la colección','text'),
         'collection_title'=>array('Título de la colección','La colección.','text'),
@@ -28,7 +28,16 @@ function active444_owner_value($key) {
     $settings = get_option('active444_owner', array());
     return $settings[$key] ?? active444_owner_fields()[$key][1];
 }
-function active444_owner_text($key) { echo esc_html(active444_owner_value($key)); }
+function active444_owner_text($key) {
+    $value = active444_owner_value($key);
+    if ($key !== 'hero_title') {
+        echo esc_html($value);
+        return;
+    }
+    // El título respeta los saltos de línea. El texto original guardado sin salto recupera el suyo.
+    if ($value === 'Encuentra tu ritmo.') $value = "Encuentra\ntu ritmo.";
+    echo nl2br(esc_html($value));
+}
 function active444_owner_media($key, $fallback) {
     $id = (int)active444_owner_value($key);
     return ($id ? wp_get_attachment_url($id) : false) ?: get_template_directory_uri().'/assets/'.$fallback;

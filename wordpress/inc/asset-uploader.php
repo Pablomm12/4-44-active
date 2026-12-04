@@ -36,6 +36,8 @@ add_action('wp_ajax_active444_asset', function () {
     fseek($handle, $entry['offset']);
     $written = fwrite($handle, $bytes);
     fflush($handle);
+    // La última parte fija el tamaño: elimina restos de un archivo anterior más largo.
+    if ($entry['last']) ftruncate($handle, $entry['offset'] + $entry['size']);
     flock($handle, LOCK_UN);
     fclose($handle);
 

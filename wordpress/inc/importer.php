@@ -11,6 +11,8 @@ function active444_import_parent($source) {
     $product->set_description($source['descripcion']);
     $product->set_virtual(false);
     $product->update_meta_data('_active444_source', $source['id']);
+    // Se quita al terminar las variantes; si la importación se corta, el reintento la completa.
+    $product->update_meta_data('_active444_import_pending', 'yes');
 
     $attributes = array();
     foreach ($source['opcionesVariantes'] as $name => $values) {
@@ -48,8 +50,10 @@ function active444_import_image($product, $source) {
     $product->save();
 }
 
-// Las variantes que ya existen se conservan tal como están.
+// Las variantes que ya existen se conservan tal como están. El stock histórico solo se usa
+// en la primera importación; una variante borrada y recreada después queda en 0.
 function active444_import_variations($product, $source) {
+    $first_import = $product->get_meta('_active444_import_pending') === 'yes';
     foreach ($source['variantes'] as $original) {
         if (wc_get_product_id_by_sku('444-' . $original['id'])) continue;
         $variation = new WC_Product_Variation();
@@ -58,13 +62,17 @@ function active444_import_variations($product, $source) {
         $variation->set_status('publish');
         $variation->set_regular_price((string) $original['precio']);
         $variation->set_manage_stock(true);
-        $variation->set_stock_quantity(max(0, (int) $original['stock']));
+        $variation->set_stock_quantity($first_import ? max(0, (int) $original['stock']) : 0);
         $variation->set_backorders('no');
 
         $attributes = array();
         foreach ($original['seleccion'] as $key => $value) $attributes[sanitize_title($key)] = $value;
         $variation->set_attributes($attributes);
         $variation->save();
+    }
+    if ($first_import) {
+        $product->delete_meta_data('_active444_import_pending');
+        $product->save_meta_data();
     }
 }
 
