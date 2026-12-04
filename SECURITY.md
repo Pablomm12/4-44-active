@@ -8,4 +8,4 @@ Para una incidencia con datos sensibles o una vulnerabilidad, usar el reporte pr
 
 Si se publica un secreto, revocarlo o rotarlo primero con el responsable; borrarlo del último commit no lo elimina del historial. Avisar por el canal privado y coordinar la limpieza.
 
-Los checks automáticos se ejecutan sin credenciales ni conexiones a la tienda. Las colecciones Postman y el preview sí pueden contactar Tienda 3 al ejecutarse manualmente. `tools/verify_gateway.py --create-test-order` crea un pedido real pendiente: es una herramienta técnica optativa, no una prueba de CI ni una rutina de estilos.
+Los checks automáticos se ejecutan sin credenciales ni conexiones a la tienda. Las colecciones Postman y el preview sí pueden contactar Tienda 3 al ejecutarse manualmente. `tools/verify_gateway.py --create-test-order` pide confirmación, crea un pedido real pendiente y guarda la evidencia en un archivo nuevo: es una herramienta técnica optativa, no una prueba de CI ni una rutina de estilos.

@@ -2,6 +2,15 @@
 
 ## Sin publicar
 
+## 1.2.1 — en preparación
+
+Sin publicar ni instalar.
+
+- La portada ya no falla si WooCommerce está desactivado: muestra la colección como no disponible.
+- Los textos de la tienda se convierten a texto plano sin ejecutar código incrustado.
+- `verify_gateway.py` pide confirmación y no sobrescribe evidencias anteriores.
+- Preguntas para la dueña, pruebas de catálogo sin número fijo de productos y nombre correcto del tema al compilar en Windows.
+
 ## 1.2.0 — 2026-12-04
 
 Pendiente de instalar en Tienda 3.
