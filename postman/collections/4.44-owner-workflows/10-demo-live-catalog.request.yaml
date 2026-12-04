@@ -1,0 +1,17 @@
+{
+  "$kind": "http-request",
+  "name": "Demo live catalog",
+  "order": 10,
+  "method": "GET",
+  "url": "{{site_url}}/wp-admin/admin-ajax.php?action=active444_catalog",
+  "settings": {
+    "disableCookies": true
+  },
+  "scripts": [
+    {
+      "type": "afterResponse",
+      "language": "text/javascript",
+      "code": "pm.test('Product published entirely in WooCommerce appears in storefront',()=>{pm.response.to.have.status(200);const p=pm.response.json().find(p=>p.wooId===Number(pm.variables.get('demo_id')));pm.expect(p).to.be.an('object');pm.expect(p.precio).to.equal(140000);pm.expect(p.variantes[0].stock).to.equal(3);pm.expect(p.descuento).to.equal(12.5);pm.expect(p.imagenPrincipal).to.include('/uploads/');});"
+    }
+  ]
+}

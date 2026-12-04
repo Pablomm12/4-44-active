@@ -1,0 +1,22 @@
+$kind: http-request
+name: "Server price wins"
+order: 50
+method: POST
+url: "{{base_url}}/cart/add-item"
+settings:
+  disableCookies: true
+headers:
+  Cart-Token: "{{cart_token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {"id":{{first_id}},"quantity":1,"price":1}
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Valid variant is added',()=>{pm.response.to.have.status(201);pm.expect(pm.response.json().items).to.have.lengthOf(1);});
+      const cart=pm.response.json();pm.collectionVariables.set('first_key',cart.items[0].key);
+      pm.test('Client price is ignored',()=>pm.expect(Number(cart.items[0].prices.price)).to.eql(Number(pm.collectionVariables.get('first_price'))*10**cart.totals.currency_minor_unit));
+      pm.test('No shipping calculation for 4.44 products',()=>pm.expect(cart.needs_shipping).to.eql(false));

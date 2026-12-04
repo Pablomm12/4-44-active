@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "site": "https://tienda3.tiendascrezcapay.com/",
+  "theme": "active444-editor",
+  "themeName": "4.44 Active - Administrable",
+  "version": "1.1.0",
+  "products": 19,
+  "variants": 112,
+  "originalWooIdsPricesStockPreserved": true,
+  "mediaMigratedProducts": 19,
+  "demoProduct": {
+    "id": 177,
+    "status": "draft",
+    "regularPrice": 160000,
+    "salePrice": 140000,
+    "stock": 3
+  },
+  "tests": {
+    "phpAdapter": {
+      "passed": 9,
+      "failed": 0
+    },
+    "postmanCatalog": {
+      "requests": 1,
+      "passed": 4,
+      "failed": 0
+    },
+    "postmanSimpleProduct": {
+      "requests": 6,
+      "passed": 6,
+      "failed": 0
+    },
+    "postmanOriginalCommerce": {
+      "requests": 12,
+      "passed": 17,
+      "failed": 0
+    }
+  },
+  "visualWidths": [
+    390,
+    1280
+  ],
+  "videoRangeHTTP": 206,
+  "homepageEditSavedObservedAndRestored": true,
+  "nonceInvalidMigrationHTTP": 403,
+  "ordersCreated": 0,
+  "paymentsInitiated": 0,
+  "pending": [
+    "Prueba con cuenta Gestor de tienda y propietaria",
+    "Compra de pago sandbox y confirmación de webhooks",
+    "Política de envíos",
+    "Restauración del backup y solución de tareas programadas atrasadas"
+  ]
+}

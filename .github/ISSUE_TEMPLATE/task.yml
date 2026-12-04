@@ -1,0 +1,21 @@
+name: Mejora o tarea técnica
+description: Definir un cambio pequeño y comprobable.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Qué necesitamos y para quién
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Cómo sabemos que quedó listo
+      placeholder: "- [ ] Comportamiento esperado…\n- [ ] Comprobación en…"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Archivos, dependencias o decisiones necesarias

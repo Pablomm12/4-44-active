@@ -1,0 +1,25 @@
+{
+  "$kind": "http-request",
+  "name": "Reject excess stock",
+  "order": 40,
+  "method": "POST",
+  "url": "{{site_url}}/wp-json/wc/store/v1/cart/update-item",
+  "settings": {
+    "disableCookies": true
+  },
+  "scripts": [
+    {
+      "type": "afterResponse",
+      "language": "text/javascript",
+      "code": "pm.test('Cannot buy more than stock',()=>pm.expect(pm.response.code).to.be.oneOf([400,409]));"
+    }
+  ],
+  "headers": {
+    "Cart-Token": "{{cart_token}}",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "type": "json",
+    "content": "{\"key\":\"{{item_key}}\",\"quantity\":4}"
+  }
+}

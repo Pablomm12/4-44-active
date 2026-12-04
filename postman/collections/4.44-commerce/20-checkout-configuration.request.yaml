@@ -1,0 +1,12 @@
+$kind: http-request
+name: "Checkout configuration"
+order: 20
+method: GET
+url: "{{base_url}}/config"
+settings:
+  disableCookies: true
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Colombian departments are available',()=>{pm.response.to.have.status(200);pm.expect(Object.keys(pm.response.json().states).length).to.be.above(30);});

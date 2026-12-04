@@ -1,0 +1,73 @@
+{
+  "checkedAt": "2026-12-03T17:42:32.737Z",
+  "code": [
+    {
+      "file": "index.php",
+      "match": true,
+      "contentMatches": true
+    },
+    {
+      "file": "functions.php",
+      "match": true,
+      "contentMatches": true
+    },
+    {
+      "file": "native.php",
+      "match": true,
+      "contentMatches": true
+    },
+    {
+      "file": "woocommerce.php",
+      "match": true,
+      "contentMatches": true
+    },
+    {
+      "file": "style.css",
+      "match": false,
+      "contentMatches": true,
+      "note": "Verified SHA-256 matches after CRLF-to-LF normalization; WordPress editor stored CRLF."
+    },
+    {
+      "file": "assets/preview.css",
+      "match": true,
+      "contentMatches": true
+    },
+    {
+      "file": "assets/preview-ui.css",
+      "match": true,
+      "contentMatches": true
+    },
+    {
+      "file": "assets/commerce.css",
+      "match": false,
+      "contentMatches": true,
+      "note": "Verified SHA-256 matches after CRLF-to-LF normalization; WordPress editor stored CRLF."
+    },
+    {
+      "file": "assets/preview.js",
+      "match": false,
+      "contentMatches": true,
+      "note": "Verified SHA-256 matches after CRLF-to-LF normalization; WordPress editor stored CRLF."
+    },
+    {
+      "file": "assets/commerce.js",
+      "match": false,
+      "contentMatches": true,
+      "note": "Verified SHA-256 matches after CRLF-to-LF normalization; WordPress editor stored CRLF."
+    },
+    {
+      "file": "assets/productos.json",
+      "match": true,
+      "contentMatches": true
+    }
+  ],
+  "mediaCount": 129,
+  "mediaFailures": [],
+  "summary": {
+    "codeFiles": 11,
+    "matchingContent": 11,
+    "mediaFiles": 129,
+    "matchingMedia": 129,
+    "pendingChangesImplemented": false
+  }
+}

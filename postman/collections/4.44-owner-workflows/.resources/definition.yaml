@@ -1,0 +1,9 @@
+{
+  "$kind": "collection",
+  "name": "4.44 owner simple product regression",
+  "description": "Guest cart checks for a temporary demo product. No checkout or payment.",
+  "variables": {
+    "site_url": "https://tienda3.tiendascrezcapay.com",
+    "demo_id": "177"
+  }
+}

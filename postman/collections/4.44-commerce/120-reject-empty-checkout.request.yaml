@@ -1,0 +1,19 @@
+$kind: http-request
+name: "Reject empty checkout"
+order: 120
+method: POST
+url: "{{base_url}}/checkout"
+settings:
+  disableCookies: true
+headers:
+  Cart-Token: "{{cart_token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {"payment_method":"crezcapay","payment_data":[]}
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Empty checkout does not initiate payment',()=>pm.expect([400,409]).to.include(pm.response.code));

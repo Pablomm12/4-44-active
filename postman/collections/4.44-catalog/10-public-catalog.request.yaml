@@ -1,0 +1,24 @@
+$kind: http-request
+name: Public owner-managed catalog
+order: 10
+method: GET
+url: "{{site_url}}/wp-admin/admin-ajax.php?action=active444_catalog"
+settings:
+  disableCookies: true
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Catalog responds successfully',()=>pm.response.to.have.status(200));
+      const products=pm.response.json();
+      pm.test('Catalog is an array, including when empty',()=>pm.expect(products).to.be.an('array'));
+      pm.test('Products preserve purchase and display contract',()=>products.forEach(p=>{
+        pm.expect(p.id).to.be.a('string');pm.expect(p.wooId).to.be.above(0);
+        pm.expect(p.nombre).to.be.a('string');pm.expect(p.precio).to.be.a('number');
+        pm.expect(p.categorias).to.be.an('array');pm.expect(p.descripcion).to.be.a('string');
+        pm.expect(p.fechaCreacion).to.be.a('number');pm.expect(p.descuento).to.be.at.least(0);
+        pm.expect(p.imagenes).to.be.an('array').that.is.not.empty;
+        pm.expect(p.opcionesVariantes).to.be.an('object');
+        p.variantes.forEach(v=>{pm.expect(v.wooId).to.be.above(0);pm.expect(v.stock).to.be.at.least(0);pm.expect(v.precio).to.be.a('number');pm.expect(v.seleccion).to.be.an('object');});
+      }));
+      pm.test('Product IDs are unique',()=>pm.expect(new Set(products.map(p=>p.id)).size).to.equal(products.length));

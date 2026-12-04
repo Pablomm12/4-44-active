@@ -1,0 +1,23 @@
+# Historial de cambios
+
+## Sin publicar
+
+- Repositorio compartido en GitHub: colaboración mediante PR, revisión, plantillas de tareas y guías de despliegue.
+- Validación local y CI sin acceso a WordPress; paquetes generados como artifacts.
+- Compilación limpia para evitar archivos obsoletos y empaquetado de fuentes desde archivos versionados.
+
+## 1.1.0 — 2026-12-04
+
+- Catálogo de portada alimentado por WooCommerce: productos, nombres, descripciones, categorías, fotos, precios y variantes.
+- Panel **Mi tienda 4.44** para contenido editorial, contacto, logo y video.
+- Migración administrativa de fotos a Medios y casilla de pertenencia en **Inventario** para productos simples y variables.
+- Categorías dinámicas y orden desde datos vigentes de WooCommerce.
+- Instalación en Tienda 3 como tema administrable separado; originales conservados.
+- 9 pruebas PHP y 27 aserciones de catálogo/carrito aprobadas. No valida liquidación o webhooks de pagos.
+
+## 1.0.3 — 2026-12-03
+
+- Entrega previa: cabecera y navegación, búsqueda/filtros, órdenes de catálogo, contacto y ajuste del cierre del checkout.
+- Catálogo visual mantenido en JSON, con precios y existencias vinculados a WooCommerce.
+
+Los cambios de organización del repositorio no implican un nuevo despliegue de WordPress.

@@ -1,0 +1,15 @@
+$kind: http-request
+name: "Fresh guest cart"
+order: 30
+method: GET
+url: "{{base_url}}/cart"
+settings:
+  disableCookies: true
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Fresh cart and COP currency',()=>{pm.response.to.have.status(200);pm.expect(pm.response.json().items).to.have.lengthOf(0);pm.expect(pm.response.json().totals.currency_code).to.eql('COP');});
+      pm.test('CrezcaPay is available',()=>pm.expect(pm.response.json().payment_methods).to.include('crezcapay'));
+      pm.test('Guest session has a cart token',()=>pm.expect(pm.response.headers.get('Cart-Token')).to.be.a('string').and.not.empty);
+      pm.collectionVariables.set('cart_token',pm.response.headers.get('Cart-Token'));

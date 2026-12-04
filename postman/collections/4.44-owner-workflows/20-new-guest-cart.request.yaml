@@ -1,0 +1,17 @@
+{
+  "$kind": "http-request",
+  "name": "New guest cart",
+  "order": 20,
+  "method": "GET",
+  "url": "{{site_url}}/wp-json/wc/store/v1/cart",
+  "settings": {
+    "disableCookies": true
+  },
+  "scripts": [
+    {
+      "type": "afterResponse",
+      "language": "text/javascript",
+      "code": "pm.test('Isolated guest cart starts empty',()=>{pm.response.to.have.status(200);pm.expect(pm.response.json().items).to.have.lengthOf(0);});pm.collectionVariables.set('cart_token',pm.response.headers.get('Cart-Token'));"
+    }
+  ]
+}

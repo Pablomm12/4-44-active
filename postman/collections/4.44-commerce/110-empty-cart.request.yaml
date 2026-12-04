@@ -1,0 +1,19 @@
+$kind: http-request
+name: "Empty cart"
+order: 110
+method: POST
+url: "{{base_url}}/cart/remove-item"
+settings:
+  disableCookies: true
+headers:
+  Cart-Token: "{{cart_token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {"key":"{{second_key}}"}
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Test cart is empty after cleanup',()=>{pm.response.to.have.status(200);pm.expect(pm.response.json().items).to.have.lengthOf(0);pm.expect(Number(pm.response.json().totals.total_price)).to.eql(0);});

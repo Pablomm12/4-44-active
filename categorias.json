@@ -1,0 +1,63 @@
+[
+  {
+    "id": "23bd3f40-53f2-566a-8c88-10db7e41ad54",
+    "name": "Buzos",
+    "productos": [
+      "1c56cd10-fa45-5983-a6ee-35bc90a08489"
+    ],
+    "cantidad": 1
+  },
+  {
+    "id": "46fea528-6205-5756-bb1e-d52f04d5f802",
+    "name": "Vestidos",
+    "productos": [
+      "95293f2d-ad61-5d1d-8c99-bc1beaa750d4",
+      "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+      "a75e54f3-524d-5b20-85f7-17dc51667573",
+      "61262751-d769-51b0-a1f0-181e064f9332",
+      "698c6809-496f-5543-9c5b-a87077e16aa0",
+      "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+      "66c2f69b-af43-56c6-b2fb-ada71da6e6e2"
+    ],
+    "cantidad": 7
+  },
+  {
+    "id": "8401a7ca-8c71-5dee-b655-840bce09b1d4",
+    "name": "Crop tops",
+    "productos": [
+      "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+      "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+      "ab634bfa-8c05-5357-a783-3fd97ff296a6",
+      "28757717-d158-546f-a2d0-38cbb608732e"
+    ],
+    "cantidad": 4
+  },
+  {
+    "id": "d343e784-6969-5dda-8dad-3469d32f2d56",
+    "name": "Faldas",
+    "productos": [
+      "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+      "c8725437-aeb0-5351-a724-d74fd4329662"
+    ],
+    "cantidad": 2
+  },
+  {
+    "id": "db78522e-cb64-5f12-9e17-9601288196cd",
+    "name": "Hombre",
+    "productos": [
+      "814e222d-b898-53ef-907d-1dc47d3bcdd1",
+      "98999bc8-25fe-5794-a706-7e099b53f1db"
+    ],
+    "cantidad": 2
+  },
+  {
+    "id": "f0a04c0e-af4c-538d-b6a2-102c96b81543",
+    "name": "Sets",
+    "productos": [
+      "64c668ca-6f32-5488-ae9c-79d6d3d032b5",
+      "a093e721-af0a-5cb6-81a7-45799a5ccf11",
+      "18e2107b-8a55-509b-9626-3a7def01ede4"
+    ],
+    "cantidad": 3
+  }
+]

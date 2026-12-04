@@ -1,0 +1,5 @@
+$kind: collection
+name: 4.44 Active commerce
+description: Live WooCommerce cart checks through the local preview proxy. No payment is created.
+variables:
+  base_url: 'http://localhost:4444/store-api'

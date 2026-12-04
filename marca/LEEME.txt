@@ -1,0 +1,6 @@
+Logo descargado de la imagen pública del perfil https://www.instagram.com/4.44active/
+Archivo: logo-4-44-active-instagram.jpg
+Resolución: 150 x 150 píxeles. Fondo negro, marca color naranja.
+Es la foto de perfil publicada; no es un archivo vectorial ni tiene fondo transparente.
+No se modificó ni se amplió la imagen.
+El archivo local logo-origen.json conserva la procedencia y SHA-256. Se excluye de Git porque contiene una URL temporal de CDN.

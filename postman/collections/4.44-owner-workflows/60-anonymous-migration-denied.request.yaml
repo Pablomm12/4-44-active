@@ -1,0 +1,17 @@
+{
+  "$kind": "http-request",
+  "name": "Anonymous migration denied",
+  "order": 60,
+  "method": "POST",
+  "url": "{{site_url}}/wp-admin/admin-ajax.php?action=active444_migrate_media",
+  "settings": {
+    "disableCookies": true
+  },
+  "scripts": [
+    {
+      "type": "afterResponse",
+      "language": "text/javascript",
+      "code": "pm.test('Anonymous requests cannot migrate media',()=>pm.expect(pm.response.code).to.be.oneOf([400,403]));"
+    }
+  ]
+}

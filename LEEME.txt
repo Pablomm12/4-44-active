@@ -1,0 +1,67 @@
+4.44 ACTIVE — catálogo extraído
+Fuente: https://catalogo.treinta.co/444active-dde8a2
+Fecha: 2026-12-03T08:55:47.662572-05:00
+
+19 productos; 127 imágenes; 6 categorías.
+
+ARCHIVOS
+productos.json: nombres, precios COP, descripción, variantes, categorías y rutas de imágenes.
+categorias.json: categorías originales y productos asociados.
+imagenes/: fotos originales organizadas por categoría y producto; el nombre indica galería, foto principal o variante.
+imagenes-manifiesto.json: URL de origen, tamaño y SHA-256 de cada descarga.
+fuente/: copia del listado y de las fichas consultadas.
+extraer_catalogo.py: extractor reproducible con Python 3, sin paquetes externos.
+
+PARA EL MOCKUP
+Usar productos.json e imagenPrincipal como ruta relativa desde esta carpeta.
+Las imágenes compatibles se descargan del original. Si el archivo es HEIC, se conserva en originales-heic/ y se usa una versión compatible del imgproxy de Treinta (máximo 1920 px, calidad 90) en imagenes/.
+Los precios y existencias son una captura del momento de extracción.
+stockCatalogo corresponde al listado; las variantes mantienen su propio stock.
+Las categorías se tomaron de cada ficha del catálogo, sin clasificación inventada.
+
+PRODUCTOS POR CATEGORÍA
+
+Buzos (1)
+  Freddo — COP 120.000 — imagenes/buzos/freddo/buzos-freddo-galeria-01-principal.jpeg
+
+Vestidos (7)
+  Alma — COP 160.000 — imagenes/vestidos/alma/vestidos-alma-galeria-01-principal.jpeg
+  Amaranta — COP 150.000 — imagenes/vestidos/amaranta/vestidos-amaranta-galeria-01-principal.jpeg
+  Benedetta — COP 140.000 — imagenes/vestidos/benedetta/vestidos-benedetta-galeria-01-principal.jpeg
+  Giulia — COP 160.000 — imagenes/vestidos/giulia/vestidos-giulia-galeria-01-principal.jpeg
+  Gretta — COP 160.000 — imagenes/vestidos/gretta/vestidos-gretta-galeria-01-principal.jpeg
+  Monaco — COP 160.000 — imagenes/vestidos/monaco/vestidos-monaco-galeria-01-principal.jpeg
+  Pía — COP 140.000 — imagenes/vestidos/pia/vestidos-pia-galeria-01-principal.jpeg
+
+Crop tops (4)
+  Ava — COP 75.000 — imagenes/crop-tops/ava/crop-tops-ava-galeria-01-principal.jpeg
+  Emma — COP 75.000 — imagenes/crop-tops/emma/crop-tops-emma-galeria-01-principal.jpeg
+  Fiorella — COP 75.000 — imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-01-principal.jpeg
+  Regina croptop — COP 90.000 — imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-01-principal.jpeg
+
+Faldas (2)
+  Mía — COP 95.000 — imagenes/faldas/mia/faldas-mia-galeria-01-principal.jpeg
+  Regina falda — COP 110.000 — imagenes/faldas/regina-falda/faldas-regina-falda-galeria-01-principal.jpeg
+
+Hombre (2)
+  Luca — COP 130.000 — imagenes/hombre/luca/hombre-luca-galeria-01-principal.jpeg
+  Salvatore — COP 150.000 — imagenes/hombre/salvatore/hombre-salvatore-galeria-01-principal.jpeg
+
+Sets (3)
+  Donatella — COP 160.000 — imagenes/sets/donatella/sets-donatella-galeria-01-principal.jpeg
+  Giorgia — COP 120.000 — imagenes/sets/giorgia/sets-giorgia-galeria-01-principal.jpeg
+  Serena — COP 160.000 — imagenes/sets/serena/sets-serena-galeria-01-principal.jpeg
+
+NOMBRES DE LAS FOTOS
+Los nombres incluyen categoría, producto y función: galeria-01-principal, galeria-02 o variante-color-talla.
+Los nombres de variantes proceden del catálogo; no se inventan colores ni ángulos para las fotos generales.
+productos.json distingue tipo=galeria y tipo=variante; galeriaImagenes contiene solo las fotos visibles de la galería general.
+Cada variante incluye sus rutas locales en imagenes. nombres-imagenes.json conserva la equivalencia entre nombres anteriores y nuevos.
+
+COLORES Y FILTROS
+colores.json contiene las opciones para filtrar por color y sus productos y variantes asociados.
+productos.json añade colores y opcionesVariantes por producto; seleccion, color, colorId, talla y deporte por variante.
+Las categorías originales se conservan. Cada combinación mantiene su stock, precio y fotos existentes.
+Los colores compuestos se conservan como opciones únicas (por ejemplo Blanco/azul).
+No se inventan códigos hexadecimales ni colores para las prendas sin atributo Color.
+El nombre Verte se conserva como está publicado y se marca para confirmar.

@@ -1,0 +1,18 @@
+$kind: http-request
+name: "Reject missing token"
+order: 40
+method: POST
+url: "{{base_url}}/cart/add-item"
+settings:
+  disableCookies: true
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {"id":{{first_id}},"quantity":1}
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Mutation without a session is rejected',()=>pm.expect([401,403]).to.include(pm.response.code));

@@ -1,0 +1,33 @@
+name: Error de la tienda
+description: Registrar un fallo reproducible sin datos privados.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: No incluir contraseñas, datos de clientes, enlaces de pago ni capturas de pedidos reales. Usar el canal privado si hacen falta.
+  - type: input
+    id: environment
+    attributes:
+      label: Versión y entorno
+      placeholder: "1.1.0, Tienda 3 de desarrollo, Chrome móvil"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      placeholder: "1. Abrir…
+2. Elegir…
+3. Guardar…"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado y resultado observado
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidencia sin datos personales

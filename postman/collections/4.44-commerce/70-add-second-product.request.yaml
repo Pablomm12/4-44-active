@@ -1,0 +1,20 @@
+$kind: http-request
+name: "Add second product"
+order: 70
+method: POST
+url: "{{base_url}}/cart/add-item"
+settings:
+  disableCookies: true
+headers:
+  Cart-Token: "{{cart_token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {"id":{{second_id}},"quantity":1}
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Distinct variants remain separate',()=>{pm.response.to.have.status(201);pm.expect(pm.response.json().items).to.have.lengthOf(2);});
+      const second=pm.response.json().items.find(i=>i.id===Number(pm.collectionVariables.get('second_id')));pm.collectionVariables.set('second_key',second.key);

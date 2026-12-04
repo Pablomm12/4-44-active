@@ -1,0 +1,25 @@
+{
+  "$kind": "http-request",
+  "name": "Buy simple product",
+  "order": 30,
+  "method": "POST",
+  "url": "{{site_url}}/wp-json/wc/store/v1/cart/add-item",
+  "settings": {
+    "disableCookies": true
+  },
+  "scripts": [
+    {
+      "type": "afterResponse",
+      "language": "text/javascript",
+      "code": "pm.test('Simple product adds at server sale price',()=>{pm.response.to.have.status(201);const items=pm.response.json().items;pm.expect(items).to.have.lengthOf(1);pm.expect(items[0].id).to.equal(Number(pm.variables.get('demo_id')));pm.expect(Number(items[0].prices.price)/10**items[0].prices.currency_minor_unit).to.equal(140000);});pm.collectionVariables.set('item_key',pm.response.json().items[0].key);"
+    }
+  ],
+  "headers": {
+    "Cart-Token": "{{cart_token}}",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "type": "json",
+    "content": "{\"id\":{{demo_id}},\"quantity\":1}"
+  }
+}

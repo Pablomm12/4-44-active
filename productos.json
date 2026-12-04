@@ -1,0 +1,5415 @@
+[
+  {
+    "id": "95293f2d-ad61-5d1d-8c99-bc1beaa750d4",
+
+    "ordenTreinta": {"newest": 13, "discount": 0},
+    "nombre": "Alma",
+    "slug": "alma",
+    "categoria": "Vestidos",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 160000,
+    "moneda": "COP",
+    "stockCatalogo": 19,
+    "variantes": [
+      {
+        "id": "1302290f-2a0c-5b51-b98d-9edbdd4e373b",
+        "nombre": "SM",
+        "precio": 160000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Talla": "SM"
+        },
+        "color": null,
+        "colorId": null,
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "a15e0c0b-8c2b-50f7-ac93-a60b7078e3d3",
+        "nombre": "ML",
+        "precio": 160000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Talla": "ML"
+        },
+        "color": null,
+        "colorId": null,
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/fbcadfbb-9040-5924-91de-7c6e8a6e0139.jpeg",
+        "archivo": "imagenes/vestidos/alma/vestidos-alma-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/234c7bbe-69e2-5abe-9be1-a64fb9097020.jpeg",
+        "archivo": "imagenes/vestidos/alma/vestidos-alma-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b500643f-871d-58b1-81ec-900351ce81b9.jpeg",
+        "archivo": "imagenes/vestidos/alma/vestidos-alma-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/vestidos/alma/vestidos-alma-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/95293f2d-ad61-5d1d-8c99-bc1beaa750d4",
+    "galeriaImagenes": [
+      "imagenes/vestidos/alma/vestidos-alma-galeria-01-principal.jpeg",
+      "imagenes/vestidos/alma/vestidos-alma-galeria-02.jpeg",
+      "imagenes/vestidos/alma/vestidos-alma-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [],
+    "estadoColor": "sin_color_identificado_en_catalogo"
+  },
+  {
+    "id": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+
+    "ordenTreinta": {"newest": 18, "discount": 1},
+    "nombre": "Amaranta",
+    "slug": "amaranta",
+    "categoria": "Vestidos",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 150000,
+    "moneda": "COP",
+    "stockCatalogo": 80,
+    "variantes": [
+      {
+        "id": "6bb24120-1b60-4366-b87a-c7cd6f615b37",
+        "nombre": "Celeste SM",
+        "precio": 150000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "5997e6c2-aeee-5599-b25b-744c9a8c08e3",
+            "name": "Color",
+            "value": "Celeste"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-sm.jpeg",
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-sm-05.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Celeste",
+          "Talla": "SM"
+        },
+        "color": "Celeste",
+        "colorId": "celeste",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "7fabd8d6-0094-4775-9630-9166f74a6b0f",
+        "nombre": "Celeste ML",
+        "precio": 150000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "5997e6c2-aeee-5599-b25b-744c9a8c08e3",
+            "name": "Color",
+            "value": "Celeste"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-ml.jpeg",
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-ml-07.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Celeste",
+          "Talla": "ML"
+        },
+        "color": "Celeste",
+        "colorId": "celeste",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "fa2dc349-e373-4ce8-bbac-39337be22594",
+        "nombre": "Gris SM",
+        "precio": 150000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "7b5b412c-1d39-5299-84f7-35446c27dc81",
+            "name": "Color",
+            "value": "Gris"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-sm.jpeg",
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-sm-09.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Gris",
+          "Talla": "SM"
+        },
+        "color": "Gris",
+        "colorId": "gris",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "07cc8907-1d8d-45cd-8339-5504d6de8a4e",
+        "nombre": "Gris ML",
+        "precio": 150000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "7b5b412c-1d39-5299-84f7-35446c27dc81",
+            "name": "Color",
+            "value": "Gris"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-ml.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Gris",
+          "Talla": "ML"
+        },
+        "color": "Gris",
+        "colorId": "gris",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "17bb6c7e-43e4-4c86-9ab4-c4a4dcae212d",
+        "nombre": "Marfil SM",
+        "precio": 150000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-sm.jpeg",
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-sm-12.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Marfil",
+          "Talla": "SM"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "482a8908-ab4f-49a4-8c9c-8b3264f7fcda",
+        "nombre": "Moraleche SM",
+        "precio": 150000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "8733813d-a725-5911-aa14-beff20a1ca5b",
+            "name": "Color",
+            "value": "Moraleche"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-sm.jpeg",
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-sm-14.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Moraleche",
+          "Talla": "SM"
+        },
+        "color": "Moraleche",
+        "colorId": "moraleche",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "8e89f233-3515-43bf-896f-96474e64ff64",
+        "nombre": "Marfil ML",
+        "precio": 150000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-ml.jpeg",
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-ml-16.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Marfil",
+          "Talla": "ML"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "9d935798-52f4-4e3b-828c-14217f37aed2",
+        "nombre": "Moraleche ML",
+        "precio": 150000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "8733813d-a725-5911-aa14-beff20a1ca5b",
+            "name": "Color",
+            "value": "Moraleche"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-ml.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Moraleche",
+          "Talla": "ML"
+        },
+        "color": "Moraleche",
+        "colorId": "moraleche",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "0b060731-e06f-406f-ad1c-57e6409e3322",
+        "nombre": "Negro ML",
+        "precio": 150000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-ml.jpeg",
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-ml-19.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "ML"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "f7284324-fd79-49ac-b415-b155fb68183f",
+        "nombre": "Negro SM",
+        "precio": 150000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-sm.jpeg",
+          "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-sm-21.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "SM"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "SM",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f69f01ce-49af-53c6-8787-59efa89e8e4f.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/634c9b15-f6b1-5501-ae91-fc1ebd28ea11.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/59d0c15e-0da5-5e92-a419-195423db3445.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/ca4e59ce-3e91-51d8-8974-55326eeee589.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Celeste SM"
+        ],
+        "idsVariantesAsociadas": [
+          "6bb24120-1b60-4366-b87a-c7cd6f615b37"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/74a5d552-6c30-5cd5-8c9d-884ba9dc01b3.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-sm-05.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Celeste SM"
+        ],
+        "idsVariantesAsociadas": [
+          "6bb24120-1b60-4366-b87a-c7cd6f615b37"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/98e12cdb-3c88-53ea-b1c9-577e37af3354.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-ml.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Celeste ML"
+        ],
+        "idsVariantesAsociadas": [
+          "7fabd8d6-0094-4775-9630-9166f74a6b0f"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/04dd80c6-6ef9-51b4-8430-e445801e7a0c.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-ml-07.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Celeste ML"
+        ],
+        "idsVariantesAsociadas": [
+          "7fabd8d6-0094-4775-9630-9166f74a6b0f"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7729f3ae-2732-5892-8fec-8228ed216fd6.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Gris SM"
+        ],
+        "idsVariantesAsociadas": [
+          "fa2dc349-e373-4ce8-bbac-39337be22594"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/46d9f312-914e-53ac-b5ad-cdeca1c4baca.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-sm-09.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Gris SM"
+        ],
+        "idsVariantesAsociadas": [
+          "fa2dc349-e373-4ce8-bbac-39337be22594"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/feb1a25a-5237-58c2-bb95-a2695c3aeab0.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-ml.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Gris ML"
+        ],
+        "idsVariantesAsociadas": [
+          "07cc8907-1d8d-45cd-8339-5504d6de8a4e"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/535131e0-f176-5e6b-814f-5857b3dc873f.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Marfil SM"
+        ],
+        "idsVariantesAsociadas": [
+          "17bb6c7e-43e4-4c86-9ab4-c4a4dcae212d"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2ff7c3c1-b013-59e6-9223-679b5310d9f9.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-sm-12.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Marfil SM"
+        ],
+        "idsVariantesAsociadas": [
+          "17bb6c7e-43e4-4c86-9ab4-c4a4dcae212d"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/a0247b5c-6ad1-5f82-98b8-989b02135559.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Moraleche SM"
+        ],
+        "idsVariantesAsociadas": [
+          "482a8908-ab4f-49a4-8c9c-8b3264f7fcda"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/858b44ba-dbca-526a-9718-f78d0c3cf0bc.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-sm-14.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Moraleche SM"
+        ],
+        "idsVariantesAsociadas": [
+          "482a8908-ab4f-49a4-8c9c-8b3264f7fcda"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/980e95d7-57f7-55c6-954f-258240688dd8.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-ml.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Marfil ML"
+        ],
+        "idsVariantesAsociadas": [
+          "8e89f233-3515-43bf-896f-96474e64ff64"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b912ea8d-5bec-51cf-92d7-258d0014ce3d.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-ml-16.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Marfil ML"
+        ],
+        "idsVariantesAsociadas": [
+          "8e89f233-3515-43bf-896f-96474e64ff64"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/1eac4523-1121-552e-9f1b-f4a7ae1ebf7f.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-ml.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Moraleche ML"
+        ],
+        "idsVariantesAsociadas": [
+          "9d935798-52f4-4e3b-828c-14217f37aed2"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/72cfd49e-f133-5e30-8bc9-b63449be5723.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-ml.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro ML"
+        ],
+        "idsVariantesAsociadas": [
+          "0b060731-e06f-406f-ad1c-57e6409e3322"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c0daa119-3353-5ce3-bca4-c9cfea5a8cff.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-ml-19.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro ML"
+        ],
+        "idsVariantesAsociadas": [
+          "0b060731-e06f-406f-ad1c-57e6409e3322"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/6d15a198-a78d-5ae9-b828-d4adf7b8e76e.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro SM"
+        ],
+        "idsVariantesAsociadas": [
+          "f7284324-fd79-49ac-b415-b155fb68183f"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b26d8a16-2f5d-53c4-8c76-342ef0832ff6.jpeg",
+        "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-sm-21.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro SM"
+        ],
+        "idsVariantesAsociadas": [
+          "f7284324-fd79-49ac-b415-b155fb68183f"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+    "galeriaImagenes": [
+      "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-01-principal.jpeg",
+      "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-02.jpeg",
+      "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Celeste",
+        "Gris",
+        "Marfil",
+        "Moraleche",
+        "Negro"
+      ],
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [
+      {
+        "id": "celeste",
+        "nombre": "Celeste"
+      },
+      {
+        "id": "gris",
+        "nombre": "Gris"
+      },
+      {
+        "id": "marfil",
+        "nombre": "Marfil"
+      },
+      {
+        "id": "moraleche",
+        "nombre": "Moraleche"
+      },
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+
+    "ordenTreinta": {"newest": 6, "discount": 2},
+    "nombre": "Ava",
+    "slug": "ava",
+    "categoria": "Crop tops",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "Talla única",
+    "precio": 75000,
+    "moneda": "COP",
+    "stockCatalogo": 58,
+    "variantes": [
+      {
+        "id": "4ffd56cf-304d-45cc-9902-d7c46ae5f7ca",
+        "nombre": "Blanco",
+        "precio": 75000.0,
+        "stock": 11,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          }
+        ],
+        "imagenes": [
+          "imagenes/crop-tops/ava/crop-tops-ava-variante-blanco.jpeg",
+          "imagenes/crop-tops/ava/crop-tops-ava-variante-blanco-05.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Blanco"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "739ca097-b103-4a64-985a-2d9a1d9a2955",
+        "nombre": "Negro",
+        "precio": 75000.0,
+        "stock": 16,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          }
+        ],
+        "imagenes": [
+          "imagenes/crop-tops/ava/crop-tops-ava-variante-negro.jpeg",
+          "imagenes/crop-tops/ava/crop-tops-ava-variante-negro-07.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "d6ef9320-7988-4980-ae30-81fd00e5fee4",
+        "nombre": "Celeste",
+        "precio": 75000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "5997e6c2-aeee-5599-b25b-744c9a8c08e3",
+            "name": "Color",
+            "value": "Celeste"
+          }
+        ],
+        "imagenes": [
+          "imagenes/crop-tops/ava/crop-tops-ava-variante-celeste.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Celeste"
+        },
+        "color": "Celeste",
+        "colorId": "celeste",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "e567af3e-654b-4b0b-acd6-c08f4b74ffcf",
+        "nombre": "Chocolate",
+        "precio": 75000.0,
+        "stock": 16,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "6c14d947-aed1-59b9-a048-2a67a12532bd",
+            "name": "Color",
+            "value": "Chocolate"
+          }
+        ],
+        "imagenes": [
+          "imagenes/crop-tops/ava/crop-tops-ava-variante-chocolate.jpeg",
+          "imagenes/crop-tops/ava/crop-tops-ava-variante-chocolate-10.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Chocolate"
+        },
+        "color": "Chocolate",
+        "colorId": "chocolate",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "aa783a5b-9ba7-4642-9473-7eedba4056a8",
+        "nombre": "Rosado",
+        "precio": 75000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "ba3d7fd7-9179-5919-89c1-43ae71f9513a",
+            "name": "Color",
+            "value": "Rosado"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Rosado"
+        },
+        "color": "Rosado",
+        "colorId": "rosado",
+        "talla": null,
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3e15af6d-c93a-54a0-bc33-74fb04e371ae.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/6a2db69c-cbbd-546d-88c0-36ec1e213013.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/62d3ac82-5226-511b-8dae-c70393644146.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/97465275-5ed8-527a-b9c4-4940df19cc29.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-blanco.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco"
+        ],
+        "idsVariantesAsociadas": [
+          "4ffd56cf-304d-45cc-9902-d7c46ae5f7ca"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b9ccd395-eee0-59d6-9305-71f7f3109b99.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-blanco-05.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco"
+        ],
+        "idsVariantesAsociadas": [
+          "4ffd56cf-304d-45cc-9902-d7c46ae5f7ca"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c7fed9b4-8bce-531d-b8e0-60fde4099d5c.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-negro.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro"
+        ],
+        "idsVariantesAsociadas": [
+          "739ca097-b103-4a64-985a-2d9a1d9a2955"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b9452559-2bd4-52b6-a4c4-a00b82e63b9e.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-negro-07.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro"
+        ],
+        "idsVariantesAsociadas": [
+          "739ca097-b103-4a64-985a-2d9a1d9a2955"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/87ea5134-e7aa-581f-bdcc-6edb76e7c9ed.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-celeste.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Celeste"
+        ],
+        "idsVariantesAsociadas": [
+          "d6ef9320-7988-4980-ae30-81fd00e5fee4"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/571f3e8f-be0f-5141-a2ae-6d2904bd2af5.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-chocolate.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Chocolate"
+        ],
+        "idsVariantesAsociadas": [
+          "e567af3e-654b-4b0b-acd6-c08f4b74ffcf"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c4b58878-faed-5efc-b015-71e6e4bd2fab.jpeg",
+        "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-chocolate-10.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Chocolate"
+        ],
+        "idsVariantesAsociadas": [
+          "e567af3e-654b-4b0b-acd6-c08f4b74ffcf"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/crop-tops/ava/crop-tops-ava-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+    "galeriaImagenes": [
+      "imagenes/crop-tops/ava/crop-tops-ava-galeria-01-principal.jpeg",
+      "imagenes/crop-tops/ava/crop-tops-ava-galeria-02.jpeg",
+      "imagenes/crop-tops/ava/crop-tops-ava-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Blanco",
+        "Negro",
+        "Celeste",
+        "Chocolate",
+        "Rosado"
+      ]
+    },
+    "colores": [
+      {
+        "id": "blanco",
+        "nombre": "Blanco"
+      },
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "celeste",
+        "nombre": "Celeste"
+      },
+      {
+        "id": "chocolate",
+        "nombre": "Chocolate"
+      },
+      {
+        "id": "rosado",
+        "nombre": "Rosado"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "a75e54f3-524d-5b20-85f7-17dc51667573",
+
+    "ordenTreinta": {"newest": 16, "discount": 3},
+    "nombre": "Benedetta",
+    "slug": "benedetta",
+    "categoria": "Vestidos",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 140000,
+    "moneda": "COP",
+    "stockCatalogo": 41,
+    "variantes": [
+      {
+        "id": "f29c1f74-dfd2-5fa3-8a78-0843a5600f87",
+        "nombre": "Marfil SM",
+        "precio": 140000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/benedetta/vestidos-benedetta-variante-marfil-sm.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Marfil",
+          "Talla": "SM"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "1e263dff-09b2-5599-86ac-71d203139262",
+        "nombre": "Negro SM",
+        "precio": 140000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-sm.jpeg",
+          "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-sm-06.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "SM"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "c64c0bab-96a2-52e7-846f-16e05a39571e",
+        "nombre": "Lila SM",
+        "precio": 140000.0,
+        "stock": 11,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "7553a519-3563-51f9-949a-925709a34445",
+            "name": "Color",
+            "value": "Lila"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-sm.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Lila",
+          "Talla": "SM"
+        },
+        "color": "Lila",
+        "colorId": "lila",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "07eef708-edb4-51bc-9e56-0e657eeec9d3",
+        "nombre": "Marfil ML",
+        "precio": 140000.0,
+        "stock": 4,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Marfil",
+          "Talla": "ML"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "5daddbec-7caa-5a49-b296-bc1495cff8bf",
+        "nombre": "Negro ML",
+        "precio": 140000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-ml.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "ML"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "f2417431-fa23-56cd-9c87-7b73ca98303f",
+        "nombre": "Lila ML",
+        "precio": 140000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "7553a519-3563-51f9-949a-925709a34445",
+            "name": "Color",
+            "value": "Lila"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-ml.jpeg",
+          "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-ml-10.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Lila",
+          "Talla": "ML"
+        },
+        "color": "Lila",
+        "colorId": "lila",
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7a3bdc25-6ab0-577f-9f72-7d0889e652c6.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/e5a68230-c741-525b-9589-8c65d51991b5.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/044aefd1-590e-5a04-b592-5daa2952f555.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c8840c65-a684-5298-9ba7-d1bda8a62567.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-marfil-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Marfil SM"
+        ],
+        "idsVariantesAsociadas": [
+          "f29c1f74-dfd2-5fa3-8a78-0843a5600f87"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/eb810005-59a5-5adc-a3f3-a43f49785fc9.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro SM"
+        ],
+        "idsVariantesAsociadas": [
+          "1e263dff-09b2-5599-86ac-71d203139262"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b967dde4-496d-5267-9d2e-dbd5c7b3ff6d.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-sm-06.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro SM"
+        ],
+        "idsVariantesAsociadas": [
+          "1e263dff-09b2-5599-86ac-71d203139262"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f8e690ac-63bf-53e0-a996-f8aeae762942.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Lila SM"
+        ],
+        "idsVariantesAsociadas": [
+          "c64c0bab-96a2-52e7-846f-16e05a39571e"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7837cf98-3bf3-5a32-9139-a2146bff92bb.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-ml.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro ML"
+        ],
+        "idsVariantesAsociadas": [
+          "5daddbec-7caa-5a49-b296-bc1495cff8bf"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3da356e8-4963-55c2-8863-3c641a180bd3.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-ml.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Lila ML"
+        ],
+        "idsVariantesAsociadas": [
+          "f2417431-fa23-56cd-9c87-7b73ca98303f"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/ed288e17-c806-52a0-a316-ac02ee966411.jpeg",
+        "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-ml-10.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Lila ML"
+        ],
+        "idsVariantesAsociadas": [
+          "f2417431-fa23-56cd-9c87-7b73ca98303f"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/a75e54f3-524d-5b20-85f7-17dc51667573",
+    "galeriaImagenes": [
+      "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-01-principal.jpeg",
+      "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-02.jpeg",
+      "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Marfil",
+        "Negro",
+        "Lila"
+      ],
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [
+      {
+        "id": "marfil",
+        "nombre": "Marfil"
+      },
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "lila",
+        "nombre": "Lila"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "64c668ca-6f32-5488-ae9c-79d6d3d032b5",
+
+    "ordenTreinta": {"newest": 11, "discount": 4},
+    "nombre": "Donatella",
+    "slug": "donatella",
+    "categoria": "Sets",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "Set de falda y camisa.\nIncluye crop top interno",
+    "precio": 160000,
+    "moneda": "COP",
+    "stockCatalogo": 12,
+    "variantes": [
+      {
+        "id": "8249e1b3-4140-5b27-9143-701947038071",
+        "nombre": "SM",
+        "precio": 160000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Talla": "SM"
+        },
+        "color": null,
+        "colorId": null,
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "3abcd544-4524-5423-bdf8-e020ac561f15",
+        "nombre": "ML",
+        "precio": 160000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Talla": "ML"
+        },
+        "color": null,
+        "colorId": null,
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/d8138f75-4576-500d-a530-345436e241ae.jpeg",
+        "archivo": "imagenes/sets/donatella/sets-donatella-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/e4be3693-a0e4-5d1c-b9da-dfaad5423b8d.jpeg",
+        "archivo": "imagenes/sets/donatella/sets-donatella-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/43146703-93b4-5ab8-8411-01b3a7758eba.jpeg",
+        "archivo": "imagenes/sets/donatella/sets-donatella-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/sets/donatella/sets-donatella-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/64c668ca-6f32-5488-ae9c-79d6d3d032b5",
+    "galeriaImagenes": [
+      "imagenes/sets/donatella/sets-donatella-galeria-01-principal.jpeg",
+      "imagenes/sets/donatella/sets-donatella-galeria-02.jpeg",
+      "imagenes/sets/donatella/sets-donatella-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [],
+    "estadoColor": "sin_color_identificado_en_catalogo"
+  },
+  {
+    "id": "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+
+    "ordenTreinta": {"newest": 1, "discount": 5},
+    "nombre": "Emma",
+    "slug": "emma",
+    "categoria": "Crop tops",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 75000,
+    "moneda": "COP",
+    "stockCatalogo": 26,
+    "variantes": [
+      {
+        "id": "55cbbcda-a8ae-5a79-8450-b39d0d9e057e",
+        "nombre": "Negro",
+        "precio": 75000.0,
+        "stock": 2,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          }
+        ],
+        "imagenes": [
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-negro.jpeg",
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-negro-05.jpeg",
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-negro-06.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "65b72828-dc30-5756-b6de-396ee6b093ee",
+        "nombre": "Azul",
+        "precio": 75000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          }
+        ],
+        "imagenes": [
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-azul.jpeg",
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-azul-08.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Azul"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "a31cb6f0-eda0-5747-ac9d-7685aa264023",
+        "nombre": "Lila",
+        "precio": 75000.0,
+        "stock": 6,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "7553a519-3563-51f9-949a-925709a34445",
+            "name": "Color",
+            "value": "Lila"
+          }
+        ],
+        "imagenes": [
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-lila.jpeg",
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-lila-10.jpeg",
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-lila-11.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Lila"
+        },
+        "color": "Lila",
+        "colorId": "lila",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "04d52a17-2e6e-5df2-8270-440abc5e765c",
+        "nombre": "Blanco",
+        "precio": 75000.0,
+        "stock": 11,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          }
+        ],
+        "imagenes": [
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco.jpeg",
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco-13.jpeg",
+          "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco-14.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Blanco"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": null,
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/d62767b6-7c00-57a0-8e25-4457a0468f87.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/16ac25cd-855a-5827-a5aa-b7c9b41a58e9.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/df7e7bf5-71c6-5597-bdd1-7929307b9714.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3b609d91-0f4c-542d-9528-3a699ce723ed.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-negro.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro"
+        ],
+        "idsVariantesAsociadas": [
+          "55cbbcda-a8ae-5a79-8450-b39d0d9e057e"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/a41b2a5a-0cc4-5a48-ad3f-968ab715c832.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-negro-05.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro"
+        ],
+        "idsVariantesAsociadas": [
+          "55cbbcda-a8ae-5a79-8450-b39d0d9e057e"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2be8f749-7aef-5857-9151-7e3227654e1c.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-negro-06.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro"
+        ],
+        "idsVariantesAsociadas": [
+          "55cbbcda-a8ae-5a79-8450-b39d0d9e057e"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3e5f01b5-b15b-5309-a839-bebf76882108.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-azul.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Azul"
+        ],
+        "idsVariantesAsociadas": [
+          "65b72828-dc30-5756-b6de-396ee6b093ee"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7078cf6c-85bf-5a46-b19e-6e5c33114d38.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-azul-08.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Azul"
+        ],
+        "idsVariantesAsociadas": [
+          "65b72828-dc30-5756-b6de-396ee6b093ee"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/88ada23c-2cd5-5011-abfa-5ff23d159487.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-lila.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Lila"
+        ],
+        "idsVariantesAsociadas": [
+          "a31cb6f0-eda0-5747-ac9d-7685aa264023"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/213b0339-90ed-5a48-9b16-2055bd061db7.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-lila-10.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Lila"
+        ],
+        "idsVariantesAsociadas": [
+          "a31cb6f0-eda0-5747-ac9d-7685aa264023"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/38867550-efe6-5147-bc3a-b8645d8af2b8.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-lila-11.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Lila"
+        ],
+        "idsVariantesAsociadas": [
+          "a31cb6f0-eda0-5747-ac9d-7685aa264023"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/41ce1f8a-03e5-55ca-800b-c8d0c68fd288.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco"
+        ],
+        "idsVariantesAsociadas": [
+          "04d52a17-2e6e-5df2-8270-440abc5e765c"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c2a34f8c-df42-52da-b2d0-e4ff670ba866.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco-13.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco"
+        ],
+        "idsVariantesAsociadas": [
+          "04d52a17-2e6e-5df2-8270-440abc5e765c"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/5c3ad732-df43-5cca-b0c7-4943f63fd109.jpeg",
+        "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco-14.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco"
+        ],
+        "idsVariantesAsociadas": [
+          "04d52a17-2e6e-5df2-8270-440abc5e765c"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/crop-tops/emma/crop-tops-emma-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/e2b4307a-37b3-53b7-a810-e99089ed51a9",
+    "galeriaImagenes": [
+      "imagenes/crop-tops/emma/crop-tops-emma-galeria-01-principal.jpeg",
+      "imagenes/crop-tops/emma/crop-tops-emma-galeria-02.jpeg",
+      "imagenes/crop-tops/emma/crop-tops-emma-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Negro",
+        "Azul",
+        "Lila",
+        "Blanco"
+      ]
+    },
+    "colores": [
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "azul",
+        "nombre": "Azul"
+      },
+      {
+        "id": "lila",
+        "nombre": "Lila"
+      },
+      {
+        "id": "blanco",
+        "nombre": "Blanco"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "ab634bfa-8c05-5357-a783-3fd97ff296a6",
+
+    "ordenTreinta": {"newest": 0, "discount": 6},
+    "nombre": "Fiorella",
+    "slug": "fiorella",
+    "categoria": "Crop tops",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 75000,
+    "moneda": "COP",
+    "stockCatalogo": 11,
+    "variantes": [
+      {
+        "id": "4f6da20d-8046-56ee-81db-16ea15378df8",
+        "nombre": "SM",
+        "precio": 75000.0,
+        "stock": 11,
+        "atributos": [
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Talla": "SM"
+        },
+        "color": null,
+        "colorId": null,
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "461d5ec9-e0bc-5fc3-83c9-5cf240914f7d",
+        "nombre": "ML",
+        "precio": 75000.0,
+        "stock": 0,
+        "atributos": [
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Talla": "ML"
+        },
+        "color": null,
+        "colorId": null,
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/415518e5-e767-54d9-bb6e-2e607a81090f.jpeg",
+        "archivo": "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/38c6eebd-9bfb-5f08-b0c1-c6fd73f97d49.jpeg",
+        "archivo": "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/bba6e22f-134b-579e-8cb6-6ca4c2d8f6e4.jpeg",
+        "archivo": "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/ab634bfa-8c05-5357-a783-3fd97ff296a6",
+    "galeriaImagenes": [
+      "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-01-principal.jpeg",
+      "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-02.jpeg",
+      "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [],
+    "estadoColor": "sin_color_identificado_en_catalogo"
+  },
+  {
+    "id": "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+
+    "ordenTreinta": {"newest": 17, "discount": 7},
+    "nombre": "Freddo",
+    "slug": "freddo",
+    "categoria": "Buzos",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "Talla única.\nMarfil y azul disponible para pádel o tennis.",
+    "precio": 120000,
+    "moneda": "COP",
+    "stockCatalogo": 13,
+    "variantes": [
+      {
+        "id": "61594a7c-fe18-4d9a-ad64-5bb470468708",
+        "nombre": "Marfil Padel",
+        "precio": 120000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "c37cfa64-8c8d-5a79-928a-9c8c3247740e",
+            "attributeOptionId": "99728b7f-47cf-54e6-b97b-e1e92b8ed9a5",
+            "name": "Deporte",
+            "value": "Padel"
+          }
+        ],
+        "imagenes": [
+          "imagenes/buzos/freddo/buzos-freddo-variante-marfil-padel.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Marfil",
+          "Deporte": "Padel"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": null,
+        "deporte": "Padel"
+      },
+      {
+        "id": "61c60f43-5b1f-46ea-9f32-5451dae042d2",
+        "nombre": "Azul Padel",
+        "precio": 120000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "c37cfa64-8c8d-5a79-928a-9c8c3247740e",
+            "attributeOptionId": "99728b7f-47cf-54e6-b97b-e1e92b8ed9a5",
+            "name": "Deporte",
+            "value": "Padel"
+          }
+        ],
+        "imagenes": [
+          "imagenes/buzos/freddo/buzos-freddo-variante-azul-padel.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Azul",
+          "Deporte": "Padel"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": null,
+        "deporte": "Padel"
+      },
+      {
+        "id": "8c5983b2-1db5-4181-8d24-12d868d2b715",
+        "nombre": "Azul Tennis",
+        "precio": 120000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "c37cfa64-8c8d-5a79-928a-9c8c3247740e",
+            "attributeOptionId": "96b1a5b8-049d-512a-bf12-b400e7470531",
+            "name": "Deporte",
+            "value": "Tennis"
+          }
+        ],
+        "imagenes": [
+          "imagenes/buzos/freddo/buzos-freddo-variante-azul-tennis.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Azul",
+          "Deporte": "Tennis"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": null,
+        "deporte": "Tennis"
+      },
+      {
+        "id": "f11b9c5d-0ec7-4485-b9d9-823527788ec6",
+        "nombre": "Marfil Tennis",
+        "precio": 120000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "c37cfa64-8c8d-5a79-928a-9c8c3247740e",
+            "attributeOptionId": "96b1a5b8-049d-512a-bf12-b400e7470531",
+            "name": "Deporte",
+            "value": "Tennis"
+          }
+        ],
+        "imagenes": [
+          "imagenes/buzos/freddo/buzos-freddo-variante-marfil-tennis.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Marfil",
+          "Deporte": "Tennis"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": null,
+        "deporte": "Tennis"
+      },
+      {
+        "id": "04138db5-bebe-4815-a01a-0d49539ce876",
+        "nombre": "Caqui Padel",
+        "precio": 120000.0,
+        "stock": -1,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "39532d29-c9d1-570e-96bb-59758b4d3e67",
+            "name": "Color",
+            "value": "Caqui"
+          },
+          {
+            "attributeId": "c37cfa64-8c8d-5a79-928a-9c8c3247740e",
+            "attributeOptionId": "99728b7f-47cf-54e6-b97b-e1e92b8ed9a5",
+            "name": "Deporte",
+            "value": "Padel"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Caqui",
+          "Deporte": "Padel"
+        },
+        "color": "Caqui",
+        "colorId": "caqui",
+        "talla": null,
+        "deporte": "Padel"
+      },
+      {
+        "id": "3e3d6353-9c0d-455f-b641-1ecda958e062",
+        "nombre": "Caqui Tennis",
+        "precio": 120000.0,
+        "stock": 0,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "39532d29-c9d1-570e-96bb-59758b4d3e67",
+            "name": "Color",
+            "value": "Caqui"
+          },
+          {
+            "attributeId": "c37cfa64-8c8d-5a79-928a-9c8c3247740e",
+            "attributeOptionId": "96b1a5b8-049d-512a-bf12-b400e7470531",
+            "name": "Deporte",
+            "value": "Tennis"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Caqui",
+          "Deporte": "Tennis"
+        },
+        "color": "Caqui",
+        "colorId": "caqui",
+        "talla": null,
+        "deporte": "Tennis"
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f887e1fd-8c91-5aa2-bb77-eab419f41411.jpeg",
+        "archivo": "imagenes/buzos/freddo/buzos-freddo-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b8b9edd0-ee0d-5b68-a8e0-a262a5c3a6e5.jpeg",
+        "archivo": "imagenes/buzos/freddo/buzos-freddo-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/0895b191-c21b-54f1-a3d6-ffb18f2446ac.jpeg",
+        "archivo": "imagenes/buzos/freddo/buzos-freddo-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/656bbaa8-84f8-5679-b972-841432190b3b.jpeg",
+        "archivo": "imagenes/buzos/freddo/buzos-freddo-variante-marfil-padel.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Marfil Padel"
+        ],
+        "idsVariantesAsociadas": [
+          "61594a7c-fe18-4d9a-ad64-5bb470468708"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/93cee104-8f23-507c-87c6-436476648d67.jpeg",
+        "archivo": "imagenes/buzos/freddo/buzos-freddo-variante-azul-padel.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Azul Padel"
+        ],
+        "idsVariantesAsociadas": [
+          "61c60f43-5b1f-46ea-9f32-5451dae042d2"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/33794421-aa8a-5c36-bd94-22c3b013fa9a.jpeg",
+        "archivo": "imagenes/buzos/freddo/buzos-freddo-variante-azul-tennis.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Azul Tennis"
+        ],
+        "idsVariantesAsociadas": [
+          "8c5983b2-1db5-4181-8d24-12d868d2b715"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3d7a78e2-1f67-5db7-87cd-df40211b7b9f.jpeg",
+        "archivo": "imagenes/buzos/freddo/buzos-freddo-variante-marfil-tennis.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Marfil Tennis"
+        ],
+        "idsVariantesAsociadas": [
+          "f11b9c5d-0ec7-4485-b9d9-823527788ec6"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/buzos/freddo/buzos-freddo-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/1c56cd10-fa45-5983-a6ee-35bc90a08489",
+    "galeriaImagenes": [
+      "imagenes/buzos/freddo/buzos-freddo-galeria-01-principal.jpeg",
+      "imagenes/buzos/freddo/buzos-freddo-galeria-02.jpeg",
+      "imagenes/buzos/freddo/buzos-freddo-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Marfil",
+        "Azul",
+        "Caqui"
+      ],
+      "Deporte": [
+        "Padel",
+        "Tennis"
+      ]
+    },
+    "colores": [
+      {
+        "id": "marfil",
+        "nombre": "Marfil"
+      },
+      {
+        "id": "azul",
+        "nombre": "Azul"
+      },
+      {
+        "id": "caqui",
+        "nombre": "Caqui"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "a093e721-af0a-5cb6-81a7-45799a5ccf11",
+
+    "ordenTreinta": {"newest": 2, "discount": 8},
+    "nombre": "Giorgia",
+    "slug": "giorgia",
+    "categoria": "Sets",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 120000,
+    "moneda": "COP",
+    "stockCatalogo": 25,
+    "variantes": [
+      {
+        "id": "cdf2f76c-6ce9-594e-ad4e-f8cb761663c9",
+        "nombre": "Negro",
+        "precio": 120000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          }
+        ],
+        "imagenes": [
+          "imagenes/sets/giorgia/sets-giorgia-variante-negro.jpeg",
+          "imagenes/sets/giorgia/sets-giorgia-variante-negro-05.jpeg",
+          "imagenes/sets/giorgia/sets-giorgia-variante-negro-06.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "9c90e167-440f-59dc-bfc5-fcd57682d944",
+        "nombre": "Nude",
+        "precio": 120000.0,
+        "stock": 11,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "6eb64782-ba82-5fee-b2a2-f8ed4a105a0d",
+            "name": "Color",
+            "value": "Nude"
+          }
+        ],
+        "imagenes": [
+          "imagenes/sets/giorgia/sets-giorgia-variante-nude.jpeg",
+          "imagenes/sets/giorgia/sets-giorgia-variante-nude-08.jpeg",
+          "imagenes/sets/giorgia/sets-giorgia-variante-nude-09.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Nude"
+        },
+        "color": "Nude",
+        "colorId": "nude",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "514d2b5e-1007-5368-8d54-96bae60ed949",
+        "nombre": "Verde olivo",
+        "precio": 120000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "1b47e033-b0df-5f69-9994-e8978db1e929",
+            "name": "Color",
+            "value": "Verde olivo"
+          }
+        ],
+        "imagenes": [
+          "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo.jpeg",
+          "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo-11.jpeg",
+          "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo-12.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Verde olivo"
+        },
+        "color": "Verde olivo",
+        "colorId": "verde-olivo",
+        "talla": null,
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/161b01fb-554a-52ba-b6f7-b548f1414891.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/58ae9fd8-6b04-5df7-af09-9e47b0bc1011.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f6ac3160-8254-513d-937a-691acf415e27.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b1dba0d5-50e8-50b2-ad7f-0fbb75dc7695.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-negro.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro"
+        ],
+        "idsVariantesAsociadas": [
+          "cdf2f76c-6ce9-594e-ad4e-f8cb761663c9"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/85f727ad-95d0-545d-860f-4a7bcf9b4b6e.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-negro-05.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro"
+        ],
+        "idsVariantesAsociadas": [
+          "cdf2f76c-6ce9-594e-ad4e-f8cb761663c9"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/effb72a1-2579-57af-90e3-8f6e39b58258.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-negro-06.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro"
+        ],
+        "idsVariantesAsociadas": [
+          "cdf2f76c-6ce9-594e-ad4e-f8cb761663c9"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7bb500e6-5396-5994-8a64-179487dafca9.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-nude.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Nude"
+        ],
+        "idsVariantesAsociadas": [
+          "9c90e167-440f-59dc-bfc5-fcd57682d944"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/68707407-68c9-506b-a3e6-056f55d2fe59.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-nude-08.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Nude"
+        ],
+        "idsVariantesAsociadas": [
+          "9c90e167-440f-59dc-bfc5-fcd57682d944"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c5b327dd-ef5f-5023-b4c6-870cb696e8fa.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-nude-09.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Nude"
+        ],
+        "idsVariantesAsociadas": [
+          "9c90e167-440f-59dc-bfc5-fcd57682d944"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/aae17ae9-5f8e-555f-b370-8fac91a7ab90.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Verde olivo"
+        ],
+        "idsVariantesAsociadas": [
+          "514d2b5e-1007-5368-8d54-96bae60ed949"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/bd2b1e78-d148-5dc4-89e1-fe7306dcb372.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo-11.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Verde olivo"
+        ],
+        "idsVariantesAsociadas": [
+          "514d2b5e-1007-5368-8d54-96bae60ed949"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/832fbbb1-5b21-5120-bb41-e91078fbbbc7.jpeg",
+        "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo-12.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Verde olivo"
+        ],
+        "idsVariantesAsociadas": [
+          "514d2b5e-1007-5368-8d54-96bae60ed949"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/sets/giorgia/sets-giorgia-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/a093e721-af0a-5cb6-81a7-45799a5ccf11",
+    "galeriaImagenes": [
+      "imagenes/sets/giorgia/sets-giorgia-galeria-01-principal.jpeg",
+      "imagenes/sets/giorgia/sets-giorgia-galeria-02.jpeg",
+      "imagenes/sets/giorgia/sets-giorgia-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Negro",
+        "Nude",
+        "Verde olivo"
+      ]
+    },
+    "colores": [
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "nude",
+        "nombre": "Nude"
+      },
+      {
+        "id": "verde-olivo",
+        "nombre": "Verde olivo"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "61262751-d769-51b0-a1f0-181e064f9332",
+
+    "ordenTreinta": {"newest": 3, "discount": 9},
+    "nombre": "Giulia",
+    "slug": "giulia",
+    "categoria": "Vestidos",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 160000,
+    "moneda": "COP",
+    "stockCatalogo": 31,
+    "variantes": [
+      {
+        "id": "1f9a952d-6ef7-4662-8159-bc8f165ee903",
+        "nombre": "Azul ML",
+        "precio": 160000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Azul",
+          "Talla": "ML"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "45ee1601-a920-49b6-ba8e-333722802d50",
+        "nombre": "Azul SM",
+        "precio": 160000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Azul",
+          "Talla": "SM"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "5c07cecc-a3af-4d42-afae-1c91cce38c43",
+        "nombre": "Negro ML",
+        "precio": 160000.0,
+        "stock": 6,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "ML"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "99270f0f-6af1-4732-8c22-7df8abb9187c",
+        "nombre": "Moca SM",
+        "precio": 160000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "6ba8444e-6692-571c-a925-1f9e01c3d589",
+            "name": "Color",
+            "value": "Moca"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Moca",
+          "Talla": "SM"
+        },
+        "color": "Moca",
+        "colorId": "moca",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "dd38615c-b12c-4ac5-b182-9da693e6bcac",
+        "nombre": "Negro SM",
+        "precio": 160000.0,
+        "stock": 4,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "SM"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "f0769dee-2bba-4ee4-af29-ca1b91461fcf",
+        "nombre": "Moca ML",
+        "precio": 160000.0,
+        "stock": 4,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "6ba8444e-6692-571c-a925-1f9e01c3d589",
+            "name": "Color",
+            "value": "Moca"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Moca",
+          "Talla": "ML"
+        },
+        "color": "Moca",
+        "colorId": "moca",
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/64757280-1625-5baa-9b31-c783abb53a4d.jpeg",
+        "archivo": "imagenes/vestidos/giulia/vestidos-giulia-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/a5fb93d6-ee7c-545e-a26d-fcdcdca0aa43.jpeg",
+        "archivo": "imagenes/vestidos/giulia/vestidos-giulia-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/1857c247-4a15-59e4-85ca-2e3e0001295c.jpeg",
+        "archivo": "imagenes/vestidos/giulia/vestidos-giulia-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/vestidos/giulia/vestidos-giulia-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/61262751-d769-51b0-a1f0-181e064f9332",
+    "galeriaImagenes": [
+      "imagenes/vestidos/giulia/vestidos-giulia-galeria-01-principal.jpeg",
+      "imagenes/vestidos/giulia/vestidos-giulia-galeria-02.jpeg",
+      "imagenes/vestidos/giulia/vestidos-giulia-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Azul",
+        "Negro",
+        "Moca"
+      ],
+      "Talla": [
+        "ML",
+        "SM"
+      ]
+    },
+    "colores": [
+      {
+        "id": "azul",
+        "nombre": "Azul"
+      },
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "moca",
+        "nombre": "Moca"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "698c6809-496f-5543-9c5b-a87077e16aa0",
+
+    "ordenTreinta": {"newest": 15, "discount": 10},
+    "nombre": "Gretta",
+    "slug": "gretta",
+    "categoria": "Vestidos",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 160000,
+    "moneda": "COP",
+    "stockCatalogo": 68,
+    "variantes": [
+      {
+        "id": "8f664b59-d4ac-5b65-87ff-22bfaf338d66",
+        "nombre": "Negro SM",
+        "precio": 160000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/gretta/vestidos-gretta-variante-negro-sm.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "SM"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "f0eb64d2-b048-577f-a712-63fb365f0f4e",
+        "nombre": "Negro ML",
+        "precio": 160000.0,
+        "stock": 13,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "ML"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "1f4fa0a1-533c-55ef-bbc5-0a8753438fd0",
+        "nombre": "Azul SM",
+        "precio": 160000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/vestidos/gretta/vestidos-gretta-variante-azul-sm.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Azul",
+          "Talla": "SM"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "7aabdde7-f797-5e9e-8cc7-57ce6f4fe3c7",
+        "nombre": "Azul ML",
+        "precio": 160000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Azul",
+          "Talla": "ML"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "0b7ac652-7c87-5fe3-bbe8-582ed59bd9d7",
+        "nombre": "Blanco SM",
+        "precio": 160000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "SM"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "5f74ef4c-6ead-5af8-a11f-85b07486d2bc",
+        "nombre": "Blanco ML",
+        "precio": 160000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "ML"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "302ca42e-4373-5571-b681-0a33a0ee2d0c",
+        "nombre": "Nude SM",
+        "precio": 160000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "6eb64782-ba82-5fee-b2a2-f8ed4a105a0d",
+            "name": "Color",
+            "value": "Nude"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Nude",
+          "Talla": "SM"
+        },
+        "color": "Nude",
+        "colorId": "nude",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "661c5367-7e94-5ce9-9db8-a8f899950f37",
+        "nombre": "Nude ML",
+        "precio": 160000.0,
+        "stock": 11,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "6eb64782-ba82-5fee-b2a2-f8ed4a105a0d",
+            "name": "Color",
+            "value": "Nude"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Nude",
+          "Talla": "ML"
+        },
+        "color": "Nude",
+        "colorId": "nude",
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/68e2969f-d152-59bf-960f-66a7e3957d49.jpeg",
+        "archivo": "imagenes/vestidos/gretta/vestidos-gretta-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c1fafa3c-d00e-5583-9e34-d1344a3dd07f.jpeg",
+        "archivo": "imagenes/vestidos/gretta/vestidos-gretta-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/e3a91352-461d-5842-80e6-f9bc17eba7cb.jpeg",
+        "archivo": "imagenes/vestidos/gretta/vestidos-gretta-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/8253e952-a876-527e-b358-83a3b6627a8d.jpeg",
+        "archivo": "imagenes/vestidos/gretta/vestidos-gretta-variante-negro-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro SM"
+        ],
+        "idsVariantesAsociadas": [
+          "8f664b59-d4ac-5b65-87ff-22bfaf338d66"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/825622e9-42ed-5554-9055-2df2b75b6407.jpeg",
+        "archivo": "imagenes/vestidos/gretta/vestidos-gretta-variante-azul-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Azul SM"
+        ],
+        "idsVariantesAsociadas": [
+          "1f4fa0a1-533c-55ef-bbc5-0a8753438fd0"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/vestidos/gretta/vestidos-gretta-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/698c6809-496f-5543-9c5b-a87077e16aa0",
+    "galeriaImagenes": [
+      "imagenes/vestidos/gretta/vestidos-gretta-galeria-01-principal.jpeg",
+      "imagenes/vestidos/gretta/vestidos-gretta-galeria-02.jpeg",
+      "imagenes/vestidos/gretta/vestidos-gretta-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Negro",
+        "Azul",
+        "Blanco",
+        "Nude"
+      ],
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "azul",
+        "nombre": "Azul"
+      },
+      {
+        "id": "blanco",
+        "nombre": "Blanco"
+      },
+      {
+        "id": "nude",
+        "nombre": "Nude"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "814e222d-b898-53ef-907d-1dc47d3bcdd1",
+
+    "ordenTreinta": {"newest": 10, "discount": 11},
+    "nombre": "Luca",
+    "slug": "luca",
+    "categoria": "Hombre",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 130000,
+    "moneda": "COP",
+    "stockCatalogo": 37,
+    "variantes": [
+      {
+        "id": "e7c2af45-9bb7-58c2-8d60-a5ee221e56c0",
+        "nombre": "Azul M",
+        "precio": 130000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "63ee6a6c-a674-58ff-8f80-f9b0838fafb9",
+            "name": "Talla",
+            "value": "M"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Azul",
+          "Talla": "M"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": "M",
+        "deporte": null
+      },
+      {
+        "id": "6e0c674c-c82e-523a-a505-30f8e4a7b807",
+        "nombre": "Azul L",
+        "precio": 130000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "c57e3108-46dc-5e2c-a6aa-14c460ac81c0",
+            "name": "Talla",
+            "value": "L"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Azul",
+          "Talla": "L"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": "L",
+        "deporte": null
+      },
+      {
+        "id": "ccceb2e1-e653-5939-a0fe-8ee36164fcfa",
+        "nombre": "Azul Xl",
+        "precio": 130000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "859fbf21-9453-5658-a71a-8220d4561cb9",
+            "name": "Color",
+            "value": "Azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "ed779a81-8a8c-5e18-83fe-e95b9bbeb2ee",
+            "name": "Talla",
+            "value": "Xl"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Azul",
+          "Talla": "Xl"
+        },
+        "color": "Azul",
+        "colorId": "azul",
+        "talla": "Xl",
+        "deporte": null
+      },
+      {
+        "id": "cc771401-386b-53b2-ac3a-c0cfed71628f",
+        "nombre": "Verte M",
+        "precio": 130000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "f066f18f-8a38-5de8-890c-da5692aa75d4",
+            "name": "Color",
+            "value": "Verte"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "63ee6a6c-a674-58ff-8f80-f9b0838fafb9",
+            "name": "Talla",
+            "value": "M"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Verte",
+          "Talla": "M"
+        },
+        "color": "Verte",
+        "colorId": "verte",
+        "talla": "M",
+        "deporte": null
+      },
+      {
+        "id": "213c07fc-51be-5950-bbd5-99d34a8e4029",
+        "nombre": "Verte L",
+        "precio": 130000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "f066f18f-8a38-5de8-890c-da5692aa75d4",
+            "name": "Color",
+            "value": "Verte"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "c57e3108-46dc-5e2c-a6aa-14c460ac81c0",
+            "name": "Talla",
+            "value": "L"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Verte",
+          "Talla": "L"
+        },
+        "color": "Verte",
+        "colorId": "verte",
+        "talla": "L",
+        "deporte": null
+      },
+      {
+        "id": "15573902-0c07-5cda-8b43-b95f28a5fd16",
+        "nombre": "Verte Xl",
+        "precio": 130000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "f066f18f-8a38-5de8-890c-da5692aa75d4",
+            "name": "Color",
+            "value": "Verte"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "ed779a81-8a8c-5e18-83fe-e95b9bbeb2ee",
+            "name": "Talla",
+            "value": "Xl"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Verte",
+          "Talla": "Xl"
+        },
+        "color": "Verte",
+        "colorId": "verte",
+        "talla": "Xl",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/62859500-2868-5994-ae8a-84908345a020.jpeg",
+        "archivo": "imagenes/hombre/luca/hombre-luca-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/166ecd82-a455-572b-a109-aa405e9d3bd4.jpeg",
+        "archivo": "imagenes/hombre/luca/hombre-luca-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/ede70a5d-eb31-5263-a320-dac66401f5fc.jpeg",
+        "archivo": "imagenes/hombre/luca/hombre-luca-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/hombre/luca/hombre-luca-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/814e222d-b898-53ef-907d-1dc47d3bcdd1",
+    "galeriaImagenes": [
+      "imagenes/hombre/luca/hombre-luca-galeria-01-principal.jpeg",
+      "imagenes/hombre/luca/hombre-luca-galeria-02.jpeg",
+      "imagenes/hombre/luca/hombre-luca-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Azul",
+        "Verte"
+      ],
+      "Talla": [
+        "M",
+        "L",
+        "Xl"
+      ]
+    },
+    "colores": [
+      {
+        "id": "azul",
+        "nombre": "Azul"
+      },
+      {
+        "id": "verte",
+        "nombre": "Verte"
+      }
+    ],
+    "estadoColor": "confirmar_nombre_original"
+  },
+  {
+    "id": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+
+    "ordenTreinta": {"newest": 5, "discount": 12},
+    "nombre": "Mía",
+    "slug": "mia",
+    "categoria": "Faldas",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 95000,
+    "moneda": "COP",
+    "stockCatalogo": 108,
+    "variantes": [
+      {
+        "id": "63321a79-7139-5628-8f8a-b882b1f05106",
+        "nombre": "Marfil SM",
+        "precio": 95000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Marfil",
+          "Talla": "SM"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "a08b4da0-5c18-5a63-a305-3b678563c1c0",
+        "nombre": "Marfil ML",
+        "precio": 95000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Marfil",
+          "Talla": "ML"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "45bfaf18-068a-527f-bf77-f816508ce965",
+        "nombre": "Celeste SM",
+        "precio": 95000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "5997e6c2-aeee-5599-b25b-744c9a8c08e3",
+            "name": "Color",
+            "value": "Celeste"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Celeste",
+          "Talla": "SM"
+        },
+        "color": "Celeste",
+        "colorId": "celeste",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "b4a1bbe4-805e-5423-a118-b9be4b7b75fc",
+        "nombre": "Celeste ML",
+        "precio": 95000.0,
+        "stock": 12,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "5997e6c2-aeee-5599-b25b-744c9a8c08e3",
+            "name": "Color",
+            "value": "Celeste"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Celeste",
+          "Talla": "ML"
+        },
+        "color": "Celeste",
+        "colorId": "celeste",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "91b45df1-ae19-578c-92c1-02435c612eb3",
+        "nombre": "Negro SM",
+        "precio": 95000.0,
+        "stock": 15,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "SM"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "e1665997-22bb-5285-b295-8e2ff06fc824",
+        "nombre": "Negro ML",
+        "precio": 95000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "ML"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "101826a8-69cf-5da2-b759-0ca409f39a68",
+        "nombre": "Lila SM",
+        "precio": 95000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "7553a519-3563-51f9-949a-925709a34445",
+            "name": "Color",
+            "value": "Lila"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Lila",
+          "Talla": "SM"
+        },
+        "color": "Lila",
+        "colorId": "lila",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "16272cf6-575a-55ab-94ac-08e4093c6c3d",
+        "nombre": "Lila ML",
+        "precio": 95000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "7553a519-3563-51f9-949a-925709a34445",
+            "name": "Color",
+            "value": "Lila"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Lila",
+          "Talla": "ML"
+        },
+        "color": "Lila",
+        "colorId": "lila",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "dccf4dcf-cdbf-5a41-be78-cf788ac8b981",
+        "nombre": "Blanco SM",
+        "precio": 95000.0,
+        "stock": 1,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "SM"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "99ab6663-8c7a-52a9-9685-b868173d707d",
+        "nombre": "Blanco ML",
+        "precio": 95000.0,
+        "stock": 0,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "ML"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "52323ba0-ad2d-5974-8b37-564a7a5064ef",
+        "nombre": "Verde olivo SM",
+        "precio": 95000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "1b47e033-b0df-5f69-9994-e8978db1e929",
+            "name": "Color",
+            "value": "Verde olivo"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Verde olivo",
+          "Talla": "SM"
+        },
+        "color": "Verde olivo",
+        "colorId": "verde-olivo",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "ef591eb2-a3bb-5d33-9507-06419214a194",
+        "nombre": "Verde olivo ML",
+        "precio": 95000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "1b47e033-b0df-5f69-9994-e8978db1e929",
+            "name": "Color",
+            "value": "Verde olivo"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Verde olivo",
+          "Talla": "ML"
+        },
+        "color": "Verde olivo",
+        "colorId": "verde-olivo",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "e5ff0ef3-1630-5e77-a762-f962dd95cea0",
+        "nombre": "Menta SM",
+        "precio": 95000.0,
+        "stock": 2,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "caf9f494-c348-52da-934a-af9e37481fbe",
+            "name": "Color",
+            "value": "Menta"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Menta",
+          "Talla": "SM"
+        },
+        "color": "Menta",
+        "colorId": "menta",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "55b5e7cb-8c97-5c7a-bece-b0b9dfde0e39",
+        "nombre": "Menta ML",
+        "precio": 95000.0,
+        "stock": 6,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "caf9f494-c348-52da-934a-af9e37481fbe",
+            "name": "Color",
+            "value": "Menta"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Menta",
+          "Talla": "ML"
+        },
+        "color": "Menta",
+        "colorId": "menta",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "3ce56a82-a90e-5578-9ee2-ae3ec4768193",
+        "nombre": "Rosado Barbie SM",
+        "precio": 95000.0,
+        "stock": 1,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "41ecf3c4-1961-5a6d-8afd-4814eb5bbdf0",
+            "name": "Color",
+            "value": "Rosado Barbie"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Rosado Barbie",
+          "Talla": "SM"
+        },
+        "color": "Rosado Barbie",
+        "colorId": "rosado-barbie",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "922e838f-a529-5b7f-b0dc-941bab1833cf",
+        "nombre": "Rosado Barbie ML",
+        "precio": 95000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "41ecf3c4-1961-5a6d-8afd-4814eb5bbdf0",
+            "name": "Color",
+            "value": "Rosado Barbie"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Rosado Barbie",
+          "Talla": "ML"
+        },
+        "color": "Rosado Barbie",
+        "colorId": "rosado-barbie",
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/866df8e7-4b36-5461-90c6-c7d7810f9ae6.jpeg",
+        "archivo": "imagenes/faldas/mia/faldas-mia-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/0e410a05-5587-55b2-8cc4-f6e67de5efa8.jpeg",
+        "archivo": "imagenes/faldas/mia/faldas-mia-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/d559bf59-06a2-50f1-9477-84fc7c32b9a3.jpeg",
+        "archivo": "imagenes/faldas/mia/faldas-mia-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/faldas/mia/faldas-mia-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/61d5a341-efc7-559f-895c-ae6cbcd7d618",
+    "galeriaImagenes": [
+      "imagenes/faldas/mia/faldas-mia-galeria-01-principal.jpeg",
+      "imagenes/faldas/mia/faldas-mia-galeria-02.jpeg",
+      "imagenes/faldas/mia/faldas-mia-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Marfil",
+        "Celeste",
+        "Negro",
+        "Lila",
+        "Blanco",
+        "Verde olivo",
+        "Menta",
+        "Rosado Barbie"
+      ],
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [
+      {
+        "id": "marfil",
+        "nombre": "Marfil"
+      },
+      {
+        "id": "celeste",
+        "nombre": "Celeste"
+      },
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "lila",
+        "nombre": "Lila"
+      },
+      {
+        "id": "blanco",
+        "nombre": "Blanco"
+      },
+      {
+        "id": "verde-olivo",
+        "nombre": "Verde olivo"
+      },
+      {
+        "id": "menta",
+        "nombre": "Menta"
+      },
+      {
+        "id": "rosado-barbie",
+        "nombre": "Rosado Barbie"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+
+    "ordenTreinta": {"newest": 9, "discount": 13},
+    "nombre": "Monaco",
+    "slug": "monaco",
+    "categoria": "Vestidos",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 160000,
+    "moneda": "COP",
+    "stockCatalogo": 38,
+    "variantes": [
+      {
+        "id": "ab57d3ae-5a19-5f31-85e3-04a7b5b74f0b",
+        "nombre": "Negro SM",
+        "precio": 160000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "SM"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "ed796cff-9a2b-5b10-b6f4-f45d855e78d1",
+        "nombre": "Negro ML",
+        "precio": 160000.0,
+        "stock": 4,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "ML"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "876ad1cb-c845-5510-a71d-d0a13cb59778",
+        "nombre": "Blanco SM",
+        "precio": 160000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "SM"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "83c58f29-4ff8-5af2-906c-17e8800b5576",
+        "nombre": "Blanco ML",
+        "precio": 160000.0,
+        "stock": 12,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "ML"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "1c765d16-d14f-5217-aefa-bdc7c45464db",
+        "nombre": "Verde olivo SM",
+        "precio": 160000.0,
+        "stock": 1,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "1b47e033-b0df-5f69-9994-e8978db1e929",
+            "name": "Color",
+            "value": "Verde olivo"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Verde olivo",
+          "Talla": "SM"
+        },
+        "color": "Verde olivo",
+        "colorId": "verde-olivo",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "920fd0b6-b9c6-53e6-8926-42f454cbcd12",
+        "nombre": "Verde olivo ML",
+        "precio": 160000.0,
+        "stock": 3,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "1b47e033-b0df-5f69-9994-e8978db1e929",
+            "name": "Color",
+            "value": "Verde olivo"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Verde olivo",
+          "Talla": "ML"
+        },
+        "color": "Verde olivo",
+        "colorId": "verde-olivo",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "6efda002-e8bf-430d-9b7c-92b449b30a31",
+        "nombre": "Cocoa ML",
+        "precio": 160000.0,
+        "stock": 0,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "5cf5f3dc-94af-5839-8b9e-04fb92d88d8a",
+            "name": "Color",
+            "value": "Cocoa"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Cocoa",
+          "Talla": "ML"
+        },
+        "color": "Cocoa",
+        "colorId": "cocoa",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "7295125b-8c01-40f0-bf6d-cc5eaba546d4",
+        "nombre": "Cocoa SM",
+        "precio": 160000.0,
+        "stock": 1,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "5cf5f3dc-94af-5839-8b9e-04fb92d88d8a",
+            "name": "Color",
+            "value": "Cocoa"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Cocoa",
+          "Talla": "SM"
+        },
+        "color": "Cocoa",
+        "colorId": "cocoa",
+        "talla": "SM",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7b60f154-2cde-510c-a904-65177dc5599c.jpeg",
+        "archivo": "imagenes/vestidos/monaco/vestidos-monaco-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/40c2c9d4-de57-582e-9587-ab96bb8548ea.jpeg",
+        "archivo": "imagenes/vestidos/monaco/vestidos-monaco-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/9bd7663e-ccc8-5e98-a46b-0d32646287b5.jpeg",
+        "archivo": "imagenes/vestidos/monaco/vestidos-monaco-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/vestidos/monaco/vestidos-monaco-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+    "galeriaImagenes": [
+      "imagenes/vestidos/monaco/vestidos-monaco-galeria-01-principal.jpeg",
+      "imagenes/vestidos/monaco/vestidos-monaco-galeria-02.jpeg",
+      "imagenes/vestidos/monaco/vestidos-monaco-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Negro",
+        "Blanco",
+        "Verde olivo",
+        "Cocoa"
+      ],
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "blanco",
+        "nombre": "Blanco"
+      },
+      {
+        "id": "verde-olivo",
+        "nombre": "Verde olivo"
+      },
+      {
+        "id": "cocoa",
+        "nombre": "Cocoa"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+
+    "ordenTreinta": {"newest": 8, "discount": 14},
+    "nombre": "Pía",
+    "slug": "pia",
+    "categoria": "Vestidos",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 140000,
+    "moneda": "COP",
+    "stockCatalogo": 85,
+    "variantes": [
+      {
+        "id": "51c7e555-d916-566e-9b29-81024ffe6272",
+        "nombre": "Blanco/azul SM",
+        "precio": 140000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "753ae8dd-1d25-5de2-b1ec-d204860d161b",
+            "name": "Color",
+            "value": "Blanco/azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco/azul",
+          "Talla": "SM"
+        },
+        "color": "Blanco/azul",
+        "colorId": "blanco-azul",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "f147489d-174a-57cc-9310-1111a0dcb1a9",
+        "nombre": "Blanco/azul ML",
+        "precio": 140000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "753ae8dd-1d25-5de2-b1ec-d204860d161b",
+            "name": "Color",
+            "value": "Blanco/azul"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco/azul",
+          "Talla": "ML"
+        },
+        "color": "Blanco/azul",
+        "colorId": "blanco-azul",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "68ae72ed-0f5e-58fc-adfd-97ebe86c0923",
+        "nombre": "Olivo/marfíl SM",
+        "precio": 140000.0,
+        "stock": 11,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "378ecba1-79aa-56af-9ed9-444727a53f7d",
+            "name": "Color",
+            "value": "Olivo/marfíl"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Olivo/marfíl",
+          "Talla": "SM"
+        },
+        "color": "Olivo/marfíl",
+        "colorId": "olivo-marfil",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "2a3cb221-728f-5767-81de-70c11bdc1855",
+        "nombre": "Olivo/marfíl ML",
+        "precio": 140000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "378ecba1-79aa-56af-9ed9-444727a53f7d",
+            "name": "Color",
+            "value": "Olivo/marfíl"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Olivo/marfíl",
+          "Talla": "ML"
+        },
+        "color": "Olivo/marfíl",
+        "colorId": "olivo-marfil",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "56adefe1-b57b-588c-99be-014ce693bd87",
+        "nombre": "Lila/blanco SM",
+        "precio": 140000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "694fd003-b9ea-5d10-b6fa-ec3518bd64cf",
+            "name": "Color",
+            "value": "Lila/blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Lila/blanco",
+          "Talla": "SM"
+        },
+        "color": "Lila/blanco",
+        "colorId": "lila-blanco",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "c2d0e880-fc46-56fc-ac96-acbca76ce0d7",
+        "nombre": "Lila/blanco ML",
+        "precio": 140000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "694fd003-b9ea-5d10-b6fa-ec3518bd64cf",
+            "name": "Color",
+            "value": "Lila/blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Lila/blanco",
+          "Talla": "ML"
+        },
+        "color": "Lila/blanco",
+        "colorId": "lila-blanco",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "d1becc6a-f535-50de-9bd9-6a838a2a9536",
+        "nombre": "Chocolate/marfil SM",
+        "precio": 140000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "519fb729-36df-5aeb-9fde-3a153eb9aa99",
+            "name": "Color",
+            "value": "Chocolate/marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Chocolate/marfil",
+          "Talla": "SM"
+        },
+        "color": "Chocolate/marfil",
+        "colorId": "chocolate-marfil",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "821cbe13-3c45-5951-8978-ca4a14b60a10",
+        "nombre": "Chocolate/marfil ML",
+        "precio": 140000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "519fb729-36df-5aeb-9fde-3a153eb9aa99",
+            "name": "Color",
+            "value": "Chocolate/marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Chocolate/marfil",
+          "Talla": "ML"
+        },
+        "color": "Chocolate/marfil",
+        "colorId": "chocolate-marfil",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "843c3c74-e9d7-5ea4-a87c-309a82a5b1de",
+        "nombre": "Menta/blanco SM",
+        "precio": 140000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "c5ec8bdf-6c44-56c7-8758-f3a1bcbbad6c",
+            "name": "Color",
+            "value": "Menta/blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Menta/blanco",
+          "Talla": "SM"
+        },
+        "color": "Menta/blanco",
+        "colorId": "menta-blanco",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "5e405ad5-535c-54d6-8c74-f454628d2f7e",
+        "nombre": "Menta/blanco ML",
+        "precio": 140000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "c5ec8bdf-6c44-56c7-8758-f3a1bcbbad6c",
+            "name": "Color",
+            "value": "Menta/blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Menta/blanco",
+          "Talla": "ML"
+        },
+        "color": "Menta/blanco",
+        "colorId": "menta-blanco",
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/1451d495-f9e5-5bbd-a88b-a014cea32daa.jpeg",
+        "archivo": "imagenes/vestidos/pia/vestidos-pia-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/341ba7df-219e-58eb-b513-93fe5337fa8e.jpeg",
+        "archivo": "imagenes/vestidos/pia/vestidos-pia-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/d785b99a-b751-52d0-9b05-f0eb0d64a78a.jpeg",
+        "archivo": "imagenes/vestidos/pia/vestidos-pia-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/vestidos/pia/vestidos-pia-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+    "galeriaImagenes": [
+      "imagenes/vestidos/pia/vestidos-pia-galeria-01-principal.jpeg",
+      "imagenes/vestidos/pia/vestidos-pia-galeria-02.jpeg",
+      "imagenes/vestidos/pia/vestidos-pia-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Blanco/azul",
+        "Olivo/marfíl",
+        "Lila/blanco",
+        "Chocolate/marfil",
+        "Menta/blanco"
+      ],
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [
+      {
+        "id": "blanco-azul",
+        "nombre": "Blanco/azul"
+      },
+      {
+        "id": "olivo-marfil",
+        "nombre": "Olivo/marfíl"
+      },
+      {
+        "id": "lila-blanco",
+        "nombre": "Lila/blanco"
+      },
+      {
+        "id": "chocolate-marfil",
+        "nombre": "Chocolate/marfil"
+      },
+      {
+        "id": "menta-blanco",
+        "nombre": "Menta/blanco"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "28757717-d158-546f-a2d0-38cbb608732e",
+
+    "ordenTreinta": {"newest": 7, "discount": 15},
+    "nombre": "Regina croptop",
+    "slug": "regina-croptop",
+    "categoria": "Crop tops",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 90000,
+    "moneda": "COP",
+    "stockCatalogo": 59,
+    "variantes": [
+      {
+        "id": "7bb76a33-83c6-43ed-8ede-3ec1627fd873",
+        "nombre": "Celeste",
+        "precio": 90000.0,
+        "stock": 14,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "5997e6c2-aeee-5599-b25b-744c9a8c08e3",
+            "name": "Color",
+            "value": "Celeste"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Celeste"
+        },
+        "color": "Celeste",
+        "colorId": "celeste",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "a101983e-4f04-41f7-9ec6-2ee7b4253bf5",
+        "nombre": "Blanco",
+        "precio": 90000.0,
+        "stock": 17,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "d63d4917-bd09-44f4-b7b2-509e30ea17dd",
+        "nombre": "Negro",
+        "precio": 90000.0,
+        "stock": 15,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": null,
+        "deporte": null
+      },
+      {
+        "id": "e18e0950-253e-4508-9065-442ffa7783f5",
+        "nombre": "Chocolate",
+        "precio": 90000.0,
+        "stock": 13,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "6c14d947-aed1-59b9-a048-2a67a12532bd",
+            "name": "Color",
+            "value": "Chocolate"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Chocolate"
+        },
+        "color": "Chocolate",
+        "colorId": "chocolate",
+        "talla": null,
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/e75cdc19-ed37-5a8f-86ed-b78a49e2b64b.jpeg",
+        "archivo": "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/dc8100ab-381e-50d0-abeb-a2072728ebbb.jpeg",
+        "archivo": "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/feb34075-1e80-52df-afbf-4daed1634cb7.jpeg",
+        "archivo": "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/28757717-d158-546f-a2d0-38cbb608732e",
+    "galeriaImagenes": [
+      "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-01-principal.jpeg",
+      "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-02.jpeg",
+      "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Celeste",
+        "Blanco",
+        "Negro",
+        "Chocolate"
+      ]
+    },
+    "colores": [
+      {
+        "id": "celeste",
+        "nombre": "Celeste"
+      },
+      {
+        "id": "blanco",
+        "nombre": "Blanco"
+      },
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "chocolate",
+        "nombre": "Chocolate"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "c8725437-aeb0-5351-a724-d74fd4329662",
+
+    "ordenTreinta": {"newest": 4, "discount": 16},
+    "nombre": "Regina falda",
+    "slug": "regina-falda",
+    "categoria": "Faldas",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 110000,
+    "moneda": "COP",
+    "stockCatalogo": 24,
+    "variantes": [
+      {
+        "id": "dadc9f53-3e92-5024-aec5-c83be0fa9677",
+        "nombre": "Marfil SM",
+        "precio": 110000.0,
+        "stock": 7,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Marfil",
+          "Talla": "SM"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "57b11292-084b-59cc-b833-8378f1671dcb",
+        "nombre": "Marfil ML",
+        "precio": 110000.0,
+        "stock": 5,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "bf4fdd82-4433-50ba-b003-0304a28326e3",
+            "name": "Color",
+            "value": "Marfil"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Marfil",
+          "Talla": "ML"
+        },
+        "color": "Marfil",
+        "colorId": "marfil",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "59290419-828e-5b02-b96c-ffd3014959c8",
+        "nombre": "Negro SM",
+        "precio": 110000.0,
+        "stock": 1,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "SM"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "ee21714e-8078-53cd-9809-9b7674431417",
+        "nombre": "Negro ML",
+        "precio": 110000.0,
+        "stock": 4,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "ML"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "ML",
+        "deporte": null
+      },
+      {
+        "id": "6f0747e1-11e6-5831-a991-1616b4bd279f",
+        "nombre": "Rosado SM",
+        "precio": 110000.0,
+        "stock": 1,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "ba3d7fd7-9179-5919-89c1-43ae71f9513a",
+            "name": "Color",
+            "value": "Rosado"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Rosado",
+          "Talla": "SM"
+        },
+        "color": "Rosado",
+        "colorId": "rosado",
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "0b557af6-3543-538a-bf3a-3a68bb73c1e0",
+        "nombre": "Rosado ML",
+        "precio": 110000.0,
+        "stock": 6,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "ba3d7fd7-9179-5919-89c1-43ae71f9513a",
+            "name": "Color",
+            "value": "Rosado"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Rosado",
+          "Talla": "ML"
+        },
+        "color": "Rosado",
+        "colorId": "rosado",
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/345107cf-8325-5cd2-8f9d-ff2ab6f026ad.jpeg",
+        "archivo": "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/9cfc8f81-48cd-53ac-8ac2-c06fcce151bd.jpeg",
+        "archivo": "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2bb0fa88-6cd5-5ca1-92dc-3c11e2fbcdfb.jpeg",
+        "archivo": "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      }
+    ],
+    "imagenPrincipal": "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/c8725437-aeb0-5351-a724-d74fd4329662",
+    "galeriaImagenes": [
+      "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-01-principal.jpeg",
+      "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-02.jpeg",
+      "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Marfil",
+        "Negro",
+        "Rosado"
+      ],
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [
+      {
+        "id": "marfil",
+        "nombre": "Marfil"
+      },
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "rosado",
+        "nombre": "Rosado"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "98999bc8-25fe-5794-a706-7e099b53f1db",
+
+    "ordenTreinta": {"newest": 12, "discount": 17},
+    "nombre": "Salvatore",
+    "slug": "salvatore",
+    "categoria": "Hombre",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 150000,
+    "moneda": "COP",
+    "stockCatalogo": 40,
+    "variantes": [
+      {
+        "id": "70da4a50-48f1-56c9-adcc-fbc601d065ca",
+        "nombre": "Negro M",
+        "precio": 150000.0,
+        "stock": 6,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "63ee6a6c-a674-58ff-8f80-f9b0838fafb9",
+            "name": "Talla",
+            "value": "M"
+          }
+        ],
+        "imagenes": [
+          "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-m.jpeg",
+          "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-m-05.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "M"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "M",
+        "deporte": null
+      },
+      {
+        "id": "51f47f75-d249-5a4a-8e6f-b98113b8c67d",
+        "nombre": "Blanco M",
+        "precio": 150000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "63ee6a6c-a674-58ff-8f80-f9b0838fafb9",
+            "name": "Talla",
+            "value": "M"
+          }
+        ],
+        "imagenes": [
+          "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-m.jpeg",
+          "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-m-07.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "M"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "M",
+        "deporte": null
+      },
+      {
+        "id": "92658f3a-f093-5b30-ab1a-1f03059c3f62",
+        "nombre": "Negro L",
+        "precio": 150000.0,
+        "stock": 1,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "c57e3108-46dc-5e2c-a6aa-14c460ac81c0",
+            "name": "Talla",
+            "value": "L"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "L"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "L",
+        "deporte": null
+      },
+      {
+        "id": "ab76ba96-1608-51ae-a1f0-5acf20ee7ea6",
+        "nombre": "Blanco L",
+        "precio": 150000.0,
+        "stock": 6,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "c57e3108-46dc-5e2c-a6aa-14c460ac81c0",
+            "name": "Talla",
+            "value": "L"
+          }
+        ],
+        "imagenes": [
+          "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l.jpeg",
+          "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l-09.jpeg",
+          "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l-10.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "L"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "L",
+        "deporte": null
+      },
+      {
+        "id": "d866d029-c990-5cee-9398-26a22cd33f54",
+        "nombre": "Negro Xl",
+        "precio": 150000.0,
+        "stock": 10,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "53cbf84b-4a9c-56a7-9747-6ff7b9ab59ea",
+            "name": "Color",
+            "value": "Negro"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "ed779a81-8a8c-5e18-83fe-e95b9bbeb2ee",
+            "name": "Talla",
+            "value": "Xl"
+          }
+        ],
+        "imagenes": [
+          "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-xl.jpeg"
+        ],
+        "seleccion": {
+          "Color": "Negro",
+          "Talla": "Xl"
+        },
+        "color": "Negro",
+        "colorId": "negro",
+        "talla": "Xl",
+        "deporte": null
+      },
+      {
+        "id": "cbf18300-9bf3-5c33-b0b6-7f60966bf8c5",
+        "nombre": "Blanco Xl",
+        "precio": 150000.0,
+        "stock": 9,
+        "atributos": [
+          {
+            "attributeId": "c30df176-4592-531f-8b2e-0f4a95561198",
+            "attributeOptionId": "b6617e30-6439-5b91-8e6a-c7ad2d89c9a6",
+            "name": "Color",
+            "value": "Blanco"
+          },
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "ed779a81-8a8c-5e18-83fe-e95b9bbeb2ee",
+            "name": "Talla",
+            "value": "Xl"
+          }
+        ],
+        "imagenes": [],
+        "seleccion": {
+          "Color": "Blanco",
+          "Talla": "Xl"
+        },
+        "color": "Blanco",
+        "colorId": "blanco",
+        "talla": "Xl",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/fc065f3f-9b3c-5acf-b323-66948bad7270.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/05d3cc96-e858-5585-b6a7-fd577b1c16c5.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/5b5c3fcd-b42d-56c9-8979-397add1affdf.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/50535dbd-0ea8-506b-8fdd-2d4d98004f33.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-m.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro M"
+        ],
+        "idsVariantesAsociadas": [
+          "70da4a50-48f1-56c9-adcc-fbc601d065ca"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/cbe8b261-e072-5e71-bde0-91fb224588df.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-m-05.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro M"
+        ],
+        "idsVariantesAsociadas": [
+          "70da4a50-48f1-56c9-adcc-fbc601d065ca"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/00eaa54b-d36c-5445-afac-e455649231cb.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-m.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco M"
+        ],
+        "idsVariantesAsociadas": [
+          "51f47f75-d249-5a4a-8e6f-b98113b8c67d"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f8637c1d-b948-5d3d-830f-c2429f633402.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-m-07.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco M"
+        ],
+        "idsVariantesAsociadas": [
+          "51f47f75-d249-5a4a-8e6f-b98113b8c67d"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2980003f-c074-5350-a165-80267b18e46e.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco L"
+        ],
+        "idsVariantesAsociadas": [
+          "ab76ba96-1608-51ae-a1f0-5acf20ee7ea6"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/30601559-627c-5bd1-bb2f-e5ffd0a2eeb5.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l-09.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco L"
+        ],
+        "idsVariantesAsociadas": [
+          "ab76ba96-1608-51ae-a1f0-5acf20ee7ea6"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/1bfa933f-748f-5a67-ab50-fa02e84b89be.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l-10.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Blanco L"
+        ],
+        "idsVariantesAsociadas": [
+          "ab76ba96-1608-51ae-a1f0-5acf20ee7ea6"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/fd358448-5cee-5eec-a7d7-40f4fc921ac5.jpeg",
+        "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-xl.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "Negro Xl"
+        ],
+        "idsVariantesAsociadas": [
+          "d866d029-c990-5cee-9398-26a22cd33f54"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/hombre/salvatore/hombre-salvatore-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/98999bc8-25fe-5794-a706-7e099b53f1db",
+    "galeriaImagenes": [
+      "imagenes/hombre/salvatore/hombre-salvatore-galeria-01-principal.jpeg",
+      "imagenes/hombre/salvatore/hombre-salvatore-galeria-02.jpeg",
+      "imagenes/hombre/salvatore/hombre-salvatore-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Color": [
+        "Negro",
+        "Blanco"
+      ],
+      "Talla": [
+        "M",
+        "L",
+        "Xl"
+      ]
+    },
+    "colores": [
+      {
+        "id": "negro",
+        "nombre": "Negro"
+      },
+      {
+        "id": "blanco",
+        "nombre": "Blanco"
+      }
+    ],
+    "estadoColor": "disponible_en_catalogo"
+  },
+  {
+    "id": "18e2107b-8a55-509b-9626-3a7def01ede4",
+
+    "ordenTreinta": {"newest": 14, "discount": 18},
+    "nombre": "Serena",
+    "slug": "serena",
+    "categoria": "Sets",
+    "categoriaOrigen": "ficha del producto en Treinta",
+    "descripcion": "",
+    "precio": 160000,
+    "moneda": "COP",
+    "stockCatalogo": 14,
+    "variantes": [
+      {
+        "id": "c8beae01-4274-5bdd-9b72-5a7ac207dde0",
+        "nombre": "SM",
+        "precio": 160000.0,
+        "stock": 8,
+        "atributos": [
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "dde5e3a2-e6f8-5e30-a323-cae42e9c7004",
+            "name": "Talla",
+            "value": "SM"
+          }
+        ],
+        "imagenes": [
+          "imagenes/sets/serena/sets-serena-variante-sm.jpeg",
+          "imagenes/sets/serena/sets-serena-variante-sm-05.jpeg"
+        ],
+        "seleccion": {
+          "Talla": "SM"
+        },
+        "color": null,
+        "colorId": null,
+        "talla": "SM",
+        "deporte": null
+      },
+      {
+        "id": "0cf3bb69-85a9-582c-b99d-585fb4fdb863",
+        "nombre": "ML",
+        "precio": 160000.0,
+        "stock": 6,
+        "atributos": [
+          {
+            "attributeId": "062e6c45-85cf-517f-b726-16f58799f6c7",
+            "attributeOptionId": "e9b73cc2-3a39-55cd-a8e5-bc7155241d99",
+            "name": "Talla",
+            "value": "ML"
+          }
+        ],
+        "imagenes": [
+          "imagenes/sets/serena/sets-serena-variante-ml.jpeg",
+          "imagenes/sets/serena/sets-serena-variante-ml-07.jpeg"
+        ],
+        "seleccion": {
+          "Talla": "ML"
+        },
+        "color": null,
+        "colorId": null,
+        "talla": "ML",
+        "deporte": null
+      }
+    ],
+    "imagenes": [
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/a2e78988-7377-5f00-b28c-c9361c2cf859.jpeg",
+        "archivo": "imagenes/sets/serena/sets-serena-galeria-01-principal.jpeg",
+        "principal": true,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2f998664-852b-5257-9448-23474665b950.jpeg",
+        "archivo": "imagenes/sets/serena/sets-serena-galeria-02.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/50913f21-e5c0-5297-9898-7aac67a22e0a.jpeg",
+        "archivo": "imagenes/sets/serena/sets-serena-galeria-03.jpeg",
+        "principal": false,
+        "tipo": "galeria",
+        "variantesAsociadas": [],
+        "idsVariantesAsociadas": []
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/559ac313-8bbf-56e3-82b6-813bc506e5fd.jpeg",
+        "archivo": "imagenes/sets/serena/sets-serena-variante-sm.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "SM"
+        ],
+        "idsVariantesAsociadas": [
+          "c8beae01-4274-5bdd-9b72-5a7ac207dde0"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b9a197cb-dcff-5f53-9b73-0078503f02d4.jpeg",
+        "archivo": "imagenes/sets/serena/sets-serena-variante-sm-05.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "SM"
+        ],
+        "idsVariantesAsociadas": [
+          "c8beae01-4274-5bdd-9b72-5a7ac207dde0"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7dee4bbf-800e-51cf-a511-144363fa31b8.jpeg",
+        "archivo": "imagenes/sets/serena/sets-serena-variante-ml.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "ML"
+        ],
+        "idsVariantesAsociadas": [
+          "0cf3bb69-85a9-582c-b99d-585fb4fdb863"
+        ]
+      },
+      {
+        "urlOriginal": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/23497b05-7297-5c43-a16b-de3b56ab4f56.jpeg",
+        "archivo": "imagenes/sets/serena/sets-serena-variante-ml-07.jpeg",
+        "principal": false,
+        "tipo": "variante",
+        "variantesAsociadas": [
+          "ML"
+        ],
+        "idsVariantesAsociadas": [
+          "0cf3bb69-85a9-582c-b99d-585fb4fdb863"
+        ]
+      }
+    ],
+    "imagenPrincipal": "imagenes/sets/serena/sets-serena-galeria-01-principal.jpeg",
+    "urlProducto": "https://catalogo.treinta.co/444active-dde8a2/product/18e2107b-8a55-509b-9626-3a7def01ede4",
+    "galeriaImagenes": [
+      "imagenes/sets/serena/sets-serena-galeria-01-principal.jpeg",
+      "imagenes/sets/serena/sets-serena-galeria-02.jpeg",
+      "imagenes/sets/serena/sets-serena-galeria-03.jpeg"
+    ],
+    "opcionesVariantes": {
+      "Talla": [
+        "SM",
+        "ML"
+      ]
+    },
+    "colores": [],
+    "estadoColor": "sin_color_identificado_en_catalogo"
+  }
+]

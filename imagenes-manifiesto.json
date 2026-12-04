@@ -1,0 +1,1539 @@
+[
+  {
+    "archivo": "imagenes/vestidos/alma/vestidos-alma-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/fbcadfbb-9040-5924-91de-7c6e8a6e0139.jpeg",
+    "bytes": 92992,
+    "sha256": "67944e00b6e83b14dbce1373901180a5e6f281bfd638bc2a1719884faad228cb",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/alma/vestidos-alma-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/234c7bbe-69e2-5abe-9be1-a64fb9097020.jpeg",
+    "bytes": 90417,
+    "sha256": "1d7bc2f372b27c2ab09d771b149b5859723c0002eb1287ed28c65cc3827c03a3",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/alma/vestidos-alma-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b500643f-871d-58b1-81ec-900351ce81b9.jpeg",
+    "bytes": 96710,
+    "sha256": "9b5336fba0918a9c862560a11f0f6baf9ab79d3e31857aa4cd961d856a721c38",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f69f01ce-49af-53c6-8787-59efa89e8e4f.jpeg",
+    "bytes": 20749,
+    "sha256": "7376591e4d9cf0d4daa29ba92276be8ecd4631f0606a0441b67f2caae9962a0f",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/634c9b15-f6b1-5501-ae91-fc1ebd28ea11.jpeg",
+    "bytes": 92812,
+    "sha256": "54f69f656d9921f91f8390fe2dd8ce4bd632e5f34854d70d11a1f1e7e6c9ba3c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/59d0c15e-0da5-5e92-a419-195423db3445.jpeg",
+    "bytes": 28246,
+    "sha256": "4dd35eeb79f9947f2f1efe78e752ee299b635c3e9a68f7ee9ca2bd2854195dff",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/ca4e59ce-3e91-51d8-8974-55326eeee589.jpeg",
+    "bytes": 106646,
+    "sha256": "c6ec4d9f8544891a1462c15fe70f1a6ce9ec7cd9d9caaa2035df4235edf74f31",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Celeste SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-sm-05.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/74a5d552-6c30-5cd5-8c9d-884ba9dc01b3.jpeg",
+    "bytes": 368916,
+    "sha256": "962a3a95b5bafae94d2e23ce913ea3030a3c63e948637ce61affef65f5d818aa",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Celeste SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-ml.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/98e12cdb-3c88-53ea-b1c9-577e37af3354.jpeg",
+    "bytes": 106646,
+    "sha256": "c6ec4d9f8544891a1462c15fe70f1a6ce9ec7cd9d9caaa2035df4235edf74f31",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Celeste ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-ml-07.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/04dd80c6-6ef9-51b4-8430-e445801e7a0c.jpeg",
+    "bytes": 379940,
+    "sha256": "507ae19fcf65e9c24b0387901ea34c79f7cfdea2e2ae433ef0d5b6b9047fe08e",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Celeste ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7729f3ae-2732-5892-8fec-8228ed216fd6.jpeg",
+    "bytes": 25148,
+    "sha256": "32f6791a1467db264b071a4e239c76844804b2238571a1fc86d64e98d9e73279",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Gris SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-sm-09.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/46d9f312-914e-53ac-b5ad-cdeca1c4baca.jpeg",
+    "bytes": 23516,
+    "sha256": "795d9dee8a95fe545ef498b635f7aff0f77e082b197aef43372673e54b50d883",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Gris SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-ml.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/feb1a25a-5237-58c2-bb95-a2695c3aeab0.jpeg",
+    "bytes": 23516,
+    "sha256": "795d9dee8a95fe545ef498b635f7aff0f77e082b197aef43372673e54b50d883",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Gris ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/535131e0-f176-5e6b-814f-5857b3dc873f.jpeg",
+    "bytes": 111621,
+    "sha256": "fc88b4b07561e3f2d31a743a1710cade3b3732f8109eaf92015199b899db3ba5",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Marfil SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-sm-12.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2ff7c3c1-b013-59e6-9223-679b5310d9f9.jpeg",
+    "bytes": 74113,
+    "sha256": "0e1d7be7aad571d227abd30a50d8a8c5553e65facad0ee366edd550d36796e55",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Marfil SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/a0247b5c-6ad1-5f82-98b8-989b02135559.jpeg",
+    "bytes": 20559,
+    "sha256": "bd025c7826d3f45488e449c5951497e1eea6f06e91f54c725c1dba70773282ac",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Moraleche SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-sm-14.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/858b44ba-dbca-526a-9718-f78d0c3cf0bc.jpeg",
+    "bytes": 23766,
+    "sha256": "b347f4856bfecc18a493723e33859e9fe96621d7ed246eff9c52b086078e9466",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Moraleche SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-ml.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/980e95d7-57f7-55c6-954f-258240688dd8.jpeg",
+    "bytes": 111621,
+    "sha256": "fc88b4b07561e3f2d31a743a1710cade3b3732f8109eaf92015199b899db3ba5",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Marfil ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-ml-16.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b912ea8d-5bec-51cf-92d7-258d0014ce3d.jpeg",
+    "bytes": 90687,
+    "sha256": "dd633bc1445b9b6ead472856ed8ae5066552bc88dcdddc7a46365c0ad7eebee1",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Marfil ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-ml.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/1eac4523-1121-552e-9f1b-f4a7ae1ebf7f.jpeg",
+    "bytes": 28246,
+    "sha256": "4dd35eeb79f9947f2f1efe78e752ee299b635c3e9a68f7ee9ca2bd2854195dff",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Moraleche ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-ml.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/72cfd49e-f133-5e30-8bc9-b63449be5723.jpeg",
+    "bytes": 92812,
+    "sha256": "54f69f656d9921f91f8390fe2dd8ce4bd632e5f34854d70d11a1f1e7e6c9ba3c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-ml-19.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c0daa119-3353-5ce3-bca4-c9cfea5a8cff.jpeg",
+    "bytes": 360135,
+    "sha256": "80d830b8e57d20b70e6740da24f7eef1670410128f20533bc015070eb20550c9",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/6d15a198-a78d-5ae9-b828-d4adf7b8e76e.jpeg",
+    "bytes": 92812,
+    "sha256": "54f69f656d9921f91f8390fe2dd8ce4bd632e5f34854d70d11a1f1e7e6c9ba3c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-sm-21.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b26d8a16-2f5d-53c4-8c76-342ef0832ff6.jpeg",
+    "bytes": 360135,
+    "sha256": "80d830b8e57d20b70e6740da24f7eef1670410128f20533bc015070eb20550c9",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3e15af6d-c93a-54a0-bc33-74fb04e371ae.jpeg",
+    "bytes": 182711,
+    "sha256": "8c109c30c36373dcadda4a827ef09fbec537c3b8fb0bd01ff2d7f3e16ad0f2d9",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/6a2db69c-cbbd-546d-88c0-36ec1e213013.jpeg",
+    "bytes": 161328,
+    "sha256": "46027b23333efa2b4ea5c7b7746eb5824e361316b89f946a5a942e26727ab06d",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/62d3ac82-5226-511b-8dae-c70393644146.jpeg",
+    "bytes": 61982,
+    "sha256": "29d2cf84daee02273ad79e6b43c70b52dfe59a2f9435e3c3531a426c6818837c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-blanco.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/97465275-5ed8-527a-b9c4-4940df19cc29.jpeg",
+    "bytes": 122663,
+    "sha256": "1c97ff47e7a287610f54a6d350672e68972d663e117a4319c3c32f190596f0b6",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-blanco-05.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b9ccd395-eee0-59d6-9305-71f7f3109b99.jpeg",
+    "bytes": 104708,
+    "sha256": "dacf87569dbe1256a4a568a1114944c116432f8c70be46c32ef1b81de29b2147",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-negro.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c7fed9b4-8bce-531d-b8e0-60fde4099d5c.jpeg",
+    "bytes": 161328,
+    "sha256": "46027b23333efa2b4ea5c7b7746eb5824e361316b89f946a5a942e26727ab06d",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-negro-07.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b9452559-2bd4-52b6-a4c4-a00b82e63b9e.jpeg",
+    "bytes": 100128,
+    "sha256": "f6abe89fd9a8a099e9710cc7a70e0a10b8eca329c0dbd706153eecbe7b0c0b71",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-celeste.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/87ea5134-e7aa-581f-bdcc-6edb76e7c9ed.jpeg",
+    "bytes": 131221,
+    "sha256": "ebbe21458fb9be6b32da6f08832426b8d46da68fe23d8b040467898a14efe77a",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Celeste"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-chocolate.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/571f3e8f-be0f-5141-a2ae-6d2904bd2af5.jpeg",
+    "bytes": 148147,
+    "sha256": "681e75673e86fcd6212111c7ce8a144d2ded338d9d388c2366b918a9d2c733c8",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Chocolate"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/ava/crop-tops-ava-variante-chocolate-10.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c4b58878-faed-5efc-b015-71e6e4bd2fab.jpeg",
+    "bytes": 107576,
+    "sha256": "6fe4c6b60cf2618a66dfc963b66a14746eb0200048b5accc0c975775c3d1462a",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Chocolate"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7a3bdc25-6ab0-577f-9f72-7d0889e652c6.jpeg",
+    "bytes": 76806,
+    "sha256": "d0288c7e1f3149c8232f6c1c605e217b6ff988974373bb9646ee3aeeadfd0f09",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/e5a68230-c741-525b-9589-8c65d51991b5.jpeg",
+    "bytes": 90472,
+    "sha256": "43c900f69c9a8e0de6c0c9025dc8bcb5455c751c7e8ef744c825edadb1bb4ed0",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/044aefd1-590e-5a04-b592-5daa2952f555.jpeg",
+    "bytes": 96841,
+    "sha256": "69a436ac80339d14dea845e55cc478441962cb371f663be5b8678de25b03427a",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-marfil-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c8840c65-a684-5298-9ba7-d1bda8a62567.jpeg",
+    "bytes": 102721,
+    "sha256": "bd00fbca91678c3f2f16c6654c42a7c20cd81e17bc5d0c78460ba8e8e23c1fbf",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Marfil SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/eb810005-59a5-5adc-a3f3-a43f49785fc9.jpeg",
+    "bytes": 76806,
+    "sha256": "d0288c7e1f3149c8232f6c1c605e217b6ff988974373bb9646ee3aeeadfd0f09",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-sm-06.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b967dde4-496d-5267-9d2e-dbd5c7b3ff6d.jpeg",
+    "bytes": 66330,
+    "sha256": "fdf56a1b215a599bfbef2eb315bcc510c78a2a28a98814378cc658b3acbf0e10",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f8e690ac-63bf-53e0-a996-f8aeae762942.jpeg",
+    "bytes": 96841,
+    "sha256": "69a436ac80339d14dea845e55cc478441962cb371f663be5b8678de25b03427a",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Lila SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-ml.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7837cf98-3bf3-5a32-9139-a2146bff92bb.jpeg",
+    "bytes": 76806,
+    "sha256": "d0288c7e1f3149c8232f6c1c605e217b6ff988974373bb9646ee3aeeadfd0f09",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-ml.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3da356e8-4963-55c2-8863-3c641a180bd3.jpeg",
+    "bytes": 99111,
+    "sha256": "d66bb58db4ba51a17116efa650efb116f894c934d49729b10f0f1541b39d7823",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Lila ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-ml-10.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/ed288e17-c806-52a0-a316-ac02ee966411.jpeg",
+    "bytes": 102652,
+    "sha256": "92567d1264fdab863cb601385210c3beb1c5448982693d63e4ebe6359e4772c4",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Lila ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/donatella/sets-donatella-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/d8138f75-4576-500d-a530-345436e241ae.jpeg",
+    "bytes": 103221,
+    "sha256": "c1c3c034e335f0693cc243960d32dbee55ce25ee6a41e38f6b0e1da100a03990",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/sets/donatella/sets-donatella-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/e4be3693-a0e4-5d1c-b9da-dfaad5423b8d.jpeg",
+    "bytes": 110410,
+    "sha256": "12b13a7177a4a9b7e74ce32c38ab85c9b846f8c214746bbfd880bb138a5798a7",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/sets/donatella/sets-donatella-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/43146703-93b4-5ab8-8411-01b3a7758eba.jpeg",
+    "bytes": 97880,
+    "sha256": "d81c9f5870530ffdc8dfefe2df6af0b5306bd166c9288498fc03fd48d9fda623",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/d62767b6-7c00-57a0-8e25-4457a0468f87.jpeg",
+    "bytes": 157328,
+    "sha256": "f72bfddcc34ab2e9557eff03f077111f08d020772b9764f5148abc3bdeba99fd",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/16ac25cd-855a-5827-a5aa-b7c9b41a58e9.jpeg",
+    "bytes": 104803,
+    "sha256": "cfea03e7e073a5e342924b490da09c397177d1e1373e5173fde37aa3b840450b",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/df7e7bf5-71c6-5597-bdd1-7929307b9714.jpeg",
+    "bytes": 134616,
+    "sha256": "b2805f64f0fd0cbcf12f191481cd5d5da36c6ac0567a66e6ff6f602caeff70e6",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-negro.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3b609d91-0f4c-542d-9528-3a699ce723ed.jpeg",
+    "bytes": 132005,
+    "sha256": "6f101b93864ba811c7168de3d217f367514e84825d1aa3738088eb15fb2f2555",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-negro-05.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/a41b2a5a-0cc4-5a48-ad3f-968ab715c832.jpeg",
+    "bytes": 104803,
+    "sha256": "cfea03e7e073a5e342924b490da09c397177d1e1373e5173fde37aa3b840450b",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-negro-06.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2be8f749-7aef-5857-9151-7e3227654e1c.jpeg",
+    "bytes": 296499,
+    "sha256": "f03b44724a277dd75b798b986587a4f100f0fa599d9b0afb236133ab364bab6d",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-azul.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3e5f01b5-b15b-5309-a839-bebf76882108.jpeg",
+    "bytes": 108012,
+    "sha256": "4a71391c7f1c3d61975058dc17c61c3d4a0a1681a9ea323da5cc4e5cf2175af7",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Azul"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-azul-08.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7078cf6c-85bf-5a46-b19e-6e5c33114d38.jpeg",
+    "bytes": 134616,
+    "sha256": "b2805f64f0fd0cbcf12f191481cd5d5da36c6ac0567a66e6ff6f602caeff70e6",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Azul"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-lila.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/88ada23c-2cd5-5011-abfa-5ff23d159487.jpeg",
+    "bytes": 84065,
+    "sha256": "2cf2e4097e2aa4db132da304fd6c60f125c62ca656a07a0ebae79c98f0c41390",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Lila"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-lila-10.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/213b0339-90ed-5a48-9b16-2055bd061db7.jpeg",
+    "bytes": 104803,
+    "sha256": "cfea03e7e073a5e342924b490da09c397177d1e1373e5173fde37aa3b840450b",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Lila"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-lila-11.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/38867550-efe6-5147-bc3a-b8645d8af2b8.jpeg",
+    "bytes": 186836,
+    "sha256": "de77c5c59d7596f79e9b71786cf78d9b6639b82cef232deb5616bc4f5fb4c7fa",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Lila"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/41ce1f8a-03e5-55ca-800b-c8d0c68fd288.jpeg",
+    "bytes": 110884,
+    "sha256": "2d4578c87050eb4b17bb857e60458d059a1f73eae106e430f04e836b62b82155",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco-13.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c2a34f8c-df42-52da-b2d0-e4ff670ba866.jpeg",
+    "bytes": 157328,
+    "sha256": "f72bfddcc34ab2e9557eff03f077111f08d020772b9764f5148abc3bdeba99fd",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco-14.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/5c3ad732-df43-5cca-b0c7-4943f63fd109.jpeg",
+    "bytes": 136925,
+    "sha256": "9982ad2c4bc066d6c410f52304f8b8c0515baab8533021deea007129dcdf7df6",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco"
+    ]
+  },
+  {
+    "archivo": "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/415518e5-e767-54d9-bb6e-2e607a81090f.jpeg",
+    "bytes": 63612,
+    "sha256": "9e6c6c87637e090138f55e64de819016d5051740677909742b746392aa653f55",
+    "contentType": "image/jpeg",
+    "originalHEIC": "originales-heic/crop-tops-fiorella-galeria-01-principal.heic",
+    "conversion": "Versión compatible servida por imgproxy de Treinta",
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/38c6eebd-9bfb-5f08-b0c1-c6fd73f97d49.jpeg",
+    "bytes": 90522,
+    "sha256": "a3366bdab1f147bed9c8a9ce54c900a44490e99baf4ab28ae253f82bf75e201c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/fiorella/crop-tops-fiorella-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/bba6e22f-134b-579e-8cb6-6ca4c2d8f6e4.jpeg",
+    "bytes": 90030,
+    "sha256": "b11cf35ffb2e1cff7371e1f8033e6a54b8abe1f5aa668b904d5a6a2cc8d00a23",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/buzos/freddo/buzos-freddo-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f887e1fd-8c91-5aa2-bb77-eab419f41411.jpeg",
+    "bytes": 115492,
+    "sha256": "3fe25f461109cae81d8523b8f00988dc184c61b777bd3b29ba9641a5b9af487f",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/buzos/freddo/buzos-freddo-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b8b9edd0-ee0d-5b68-a8e0-a262a5c3a6e5.jpeg",
+    "bytes": 103868,
+    "sha256": "d34cf0cd498a471f8de226b10609399d05ed328113d4a9ba55507e3d04df9df0",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/buzos/freddo/buzos-freddo-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/0895b191-c21b-54f1-a3d6-ffb18f2446ac.jpeg",
+    "bytes": 85013,
+    "sha256": "40441cceeaa2058b4a303a82a10d1da7a2728771913a9f3b7adf5897fe01efae",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/buzos/freddo/buzos-freddo-variante-marfil-padel.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/656bbaa8-84f8-5679-b972-841432190b3b.jpeg",
+    "bytes": 103868,
+    "sha256": "d34cf0cd498a471f8de226b10609399d05ed328113d4a9ba55507e3d04df9df0",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Marfil Padel"
+    ]
+  },
+  {
+    "archivo": "imagenes/buzos/freddo/buzos-freddo-variante-azul-padel.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/93cee104-8f23-507c-87c6-436476648d67.jpeg",
+    "bytes": 115492,
+    "sha256": "3fe25f461109cae81d8523b8f00988dc184c61b777bd3b29ba9641a5b9af487f",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Azul Padel"
+    ]
+  },
+  {
+    "archivo": "imagenes/buzos/freddo/buzos-freddo-variante-azul-tennis.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/33794421-aa8a-5c36-bd94-22c3b013fa9a.jpeg",
+    "bytes": 116584,
+    "sha256": "ba31a0785a0b568a1b28ece5ec2a8aba00fbc0b86c519396460fb43a3c359610",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Azul Tennis"
+    ]
+  },
+  {
+    "archivo": "imagenes/buzos/freddo/buzos-freddo-variante-marfil-tennis.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/3d7a78e2-1f67-5db7-87cd-df40211b7b9f.jpeg",
+    "bytes": 99932,
+    "sha256": "217eb5c74b8600a445fc246007ec864800837503e5ff865c11afe1f002143fe5",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Marfil Tennis"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/161b01fb-554a-52ba-b6f7-b548f1414891.jpeg",
+    "bytes": 72588,
+    "sha256": "54a9c36b2d39169b585aab03454f025398e87cba9a1d84962144081c1302a7f2",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/58ae9fd8-6b04-5df7-af09-9e47b0bc1011.jpeg",
+    "bytes": 54253,
+    "sha256": "edf0eda46a6b77feb8dcc27054e6eef3d7154e7bfafcffe45547faeac1369ae3",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f6ac3160-8254-513d-937a-691acf415e27.jpeg",
+    "bytes": 93323,
+    "sha256": "2caebcf091a8e655e90d5f17577255b2c9fe58199ab7120718401764591e0bd9",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-negro.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b1dba0d5-50e8-50b2-ad7f-0fbb75dc7695.jpeg",
+    "bytes": 92142,
+    "sha256": "24a3d7ba2f33b1f36073c4a7ce3ff8a0dcb4461a829696bdc37a930e08838562",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-negro-05.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/85f727ad-95d0-545d-860f-4a7bcf9b4b6e.jpeg",
+    "bytes": 93323,
+    "sha256": "2caebcf091a8e655e90d5f17577255b2c9fe58199ab7120718401764591e0bd9",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-negro-06.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/effb72a1-2579-57af-90e3-8f6e39b58258.jpeg",
+    "bytes": 70025,
+    "sha256": "9f60fe00b985d1506e1b1a5eaebdb52f080e5b559873e89f88a38e532d612ec2",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-nude.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7bb500e6-5396-5994-8a64-179487dafca9.jpeg",
+    "bytes": 96663,
+    "sha256": "fb9612a4a9ab444af961760d6afbed5ea4b43120f7850a19f2312f1968fdb5f8",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Nude"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-nude-08.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/68707407-68c9-506b-a3e6-056f55d2fe59.jpeg",
+    "bytes": 74698,
+    "sha256": "9039934aa0b82df4ca0ce4142130b07b65434351ab3afe1fcb60a38068d7bfba",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Nude"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-nude-09.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c5b327dd-ef5f-5023-b4c6-870cb696e8fa.jpeg",
+    "bytes": 54253,
+    "sha256": "edf0eda46a6b77feb8dcc27054e6eef3d7154e7bfafcffe45547faeac1369ae3",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Nude"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/aae17ae9-5f8e-555f-b370-8fac91a7ab90.jpeg",
+    "bytes": 72588,
+    "sha256": "54a9c36b2d39169b585aab03454f025398e87cba9a1d84962144081c1302a7f2",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Verde olivo"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo-11.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/bd2b1e78-d148-5dc4-89e1-fe7306dcb372.jpeg",
+    "bytes": 108856,
+    "sha256": "b135a1d592127bb8825d817792b3fc02c3d8e535fe93b92788d01a91c23facd3",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Verde olivo"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo-12.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/832fbbb1-5b21-5120-bb41-e91078fbbbc7.jpeg",
+    "bytes": 62939,
+    "sha256": "ae9df8fa29f3983c0b17fcfa7a8de5e4b0d789bf2c23f0766a93fe25a4c7072a",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Verde olivo"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/giulia/vestidos-giulia-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/64757280-1625-5baa-9b31-c783abb53a4d.jpeg",
+    "bytes": 127120,
+    "sha256": "0a7f360bf0dfac16dd41831169bae5e2a842afd2fa6fdf1fb7bdfc97e1c5f3d9",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/giulia/vestidos-giulia-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/a5fb93d6-ee7c-545e-a26d-fcdcdca0aa43.jpeg",
+    "bytes": 105146,
+    "sha256": "c3276eae0ed0ed553e124cfcdc2d0326b23c987aa7a3f1afad8b95a76005886b",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/giulia/vestidos-giulia-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/1857c247-4a15-59e4-85ca-2e3e0001295c.jpeg",
+    "bytes": 90115,
+    "sha256": "b4643c8b8938283ec72f2634dcde33d0d1e118144f6704000fedd64ac7b829df",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/gretta/vestidos-gretta-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/68e2969f-d152-59bf-960f-66a7e3957d49.jpeg",
+    "bytes": 62858,
+    "sha256": "b1b2ddf95dbf4be766e46cb9c350a66d03f722b88d8b4df85d0836838faf9fa5",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/gretta/vestidos-gretta-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/c1fafa3c-d00e-5583-9e34-d1344a3dd07f.jpeg",
+    "bytes": 316898,
+    "sha256": "ae41292cc1a065d4167c67b7b5a2e4eeff9982d845af9969a7d75008fbd59a6c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/gretta/vestidos-gretta-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/e3a91352-461d-5842-80e6-f9bc17eba7cb.jpeg",
+    "bytes": 83476,
+    "sha256": "6929b2fa731fbe7eaed716375b71b762bd0212b7dd2859f55840c0f8250322c5",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/gretta/vestidos-gretta-variante-negro-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/8253e952-a876-527e-b358-83a3b6627a8d.jpeg",
+    "bytes": 83476,
+    "sha256": "6929b2fa731fbe7eaed716375b71b762bd0212b7dd2859f55840c0f8250322c5",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/vestidos/gretta/vestidos-gretta-variante-azul-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/825622e9-42ed-5554-9055-2df2b75b6407.jpeg",
+    "bytes": 62858,
+    "sha256": "b1b2ddf95dbf4be766e46cb9c350a66d03f722b88d8b4df85d0836838faf9fa5",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Azul SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/hombre/luca/hombre-luca-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/62859500-2868-5994-ae8a-84908345a020.jpeg",
+    "bytes": 85551,
+    "sha256": "79b8cb0d2e4f6d40a58ca3c7e665f542f7c7052ecc806c2052c013f4f8e8da8d",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/hombre/luca/hombre-luca-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/166ecd82-a455-572b-a109-aa405e9d3bd4.jpeg",
+    "bytes": 135573,
+    "sha256": "6ceb7ab285018e727025a0b6773fa4ddd937f4a3ae76cfd440e7dbaa9bdc4b62",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/hombre/luca/hombre-luca-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/ede70a5d-eb31-5263-a320-dac66401f5fc.jpeg",
+    "bytes": 112544,
+    "sha256": "2519bf0249b7581917f8aa68320f24604d881544a05dc2ef688aed15232f86e4",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/faldas/mia/faldas-mia-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/866df8e7-4b36-5461-90c6-c7d7810f9ae6.jpeg",
+    "bytes": 112176,
+    "sha256": "a7a2c8bb9f5b9b83b76039d5bc67355992059409555e6aa299c4021136575353",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/faldas/mia/faldas-mia-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/0e410a05-5587-55b2-8cc4-f6e67de5efa8.jpeg",
+    "bytes": 134616,
+    "sha256": "b2805f64f0fd0cbcf12f191481cd5d5da36c6ac0567a66e6ff6f602caeff70e6",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/faldas/mia/faldas-mia-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/d559bf59-06a2-50f1-9477-84fc7c32b9a3.jpeg",
+    "bytes": 104803,
+    "sha256": "cfea03e7e073a5e342924b490da09c397177d1e1373e5173fde37aa3b840450b",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/monaco/vestidos-monaco-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7b60f154-2cde-510c-a904-65177dc5599c.jpeg",
+    "bytes": 89848,
+    "sha256": "46a817d7b871f695c1c5ec330fc7c319c916306e401d5befafd81929b65e9473",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/monaco/vestidos-monaco-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/40c2c9d4-de57-582e-9587-ab96bb8548ea.jpeg",
+    "bytes": 93305,
+    "sha256": "b2beb1ad45c9100fbecc3a12f9712485daf04dbde3f4f9240cd42a7892c7e6f6",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/monaco/vestidos-monaco-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/9bd7663e-ccc8-5e98-a46b-0d32646287b5.jpeg",
+    "bytes": 89345,
+    "sha256": "630e23486559f7d36d2256ba061ea45760f033937043a8b803dcb28d1abb8656",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/pia/vestidos-pia-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/1451d495-f9e5-5bbd-a88b-a014cea32daa.jpeg",
+    "bytes": 107078,
+    "sha256": "e651b9f932ccf35e934528105a040d071fd00d8f70ea45eb974a52962f49125d",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/pia/vestidos-pia-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/341ba7df-219e-58eb-b513-93fe5337fa8e.jpeg",
+    "bytes": 56851,
+    "sha256": "7104bd8b603e2299a5005b4401fdaf09febbad84a188c70c85a3c9beda44daa2",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/vestidos/pia/vestidos-pia-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/d785b99a-b751-52d0-9b05-f0eb0d64a78a.jpeg",
+    "bytes": 91677,
+    "sha256": "2368a83a9d0fc4c969d11059ae8273b87e360eaeb23a8b18a63615c947e8ac80",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/e75cdc19-ed37-5a8f-86ed-b78a49e2b64b.jpeg",
+    "bytes": 96700,
+    "sha256": "f751933963990453f2219854f1ef1226af5e4635a62ac80a37599073592337b6",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/dc8100ab-381e-50d0-abeb-a2072728ebbb.jpeg",
+    "bytes": 190772,
+    "sha256": "f12bf510c88fa180b3771796b3861405b2cf548836cd25adfedf0bae3445eaee",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/crop-tops/regina-croptop/crop-tops-regina-croptop-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/feb34075-1e80-52df-afbf-4daed1634cb7.jpeg",
+    "bytes": 101137,
+    "sha256": "666592094504db2ba514a641c86c4f07045994df376b46000ce3845262ffb558",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/345107cf-8325-5cd2-8f9d-ff2ab6f026ad.jpeg",
+    "bytes": 142990,
+    "sha256": "d13ca8fa43277c6ef770ec068282ce1d036cb6d781906210e625eb16bf53103f",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/9cfc8f81-48cd-53ac-8ac2-c06fcce151bd.jpeg",
+    "bytes": 110884,
+    "sha256": "2d4578c87050eb4b17bb857e60458d059a1f73eae106e430f04e836b62b82155",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/faldas/regina-falda/faldas-regina-falda-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2bb0fa88-6cd5-5ca1-92dc-3c11e2fbcdfb.jpeg",
+    "bytes": 101137,
+    "sha256": "666592094504db2ba514a641c86c4f07045994df376b46000ce3845262ffb558",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/fc065f3f-9b3c-5acf-b323-66948bad7270.jpeg",
+    "bytes": 135638,
+    "sha256": "8dde6225619091b4ee9568c2888cba99dfc5b31b652fc53a4c5d6cbab8dc5e93",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/05d3cc96-e858-5585-b6a7-fd577b1c16c5.jpeg",
+    "bytes": 136864,
+    "sha256": "8c1ed54ad75d7ef1e598ebce1112a305fdf84247c86c21b5ded567017784906c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/5b5c3fcd-b42d-56c9-8979-397add1affdf.jpeg",
+    "bytes": 133814,
+    "sha256": "0c2d34433a29854cd800c24cef1269008cfce8c489365ecac6ab6e4a6d0f23a4",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-m.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/50535dbd-0ea8-506b-8fdd-2d4d98004f33.jpeg",
+    "bytes": 136864,
+    "sha256": "8c1ed54ad75d7ef1e598ebce1112a305fdf84247c86c21b5ded567017784906c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro M"
+    ]
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-m-05.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/cbe8b261-e072-5e71-bde0-91fb224588df.jpeg",
+    "bytes": 133814,
+    "sha256": "0c2d34433a29854cd800c24cef1269008cfce8c489365ecac6ab6e4a6d0f23a4",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro M"
+    ]
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-m.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/00eaa54b-d36c-5445-afac-e455649231cb.jpeg",
+    "bytes": 135638,
+    "sha256": "8dde6225619091b4ee9568c2888cba99dfc5b31b652fc53a4c5d6cbab8dc5e93",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco M"
+    ]
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-m-07.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/f8637c1d-b948-5d3d-830f-c2429f633402.jpeg",
+    "bytes": 115086,
+    "sha256": "f9e627aa775a81ee7d9398a5d6e4da881e09fff3dbb066598c8223a3da69f35c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco M"
+    ]
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2980003f-c074-5350-a165-80267b18e46e.jpeg",
+    "bytes": 139500,
+    "sha256": "a5e046fc84768e6c4fa06f1fab05c59d1063c671d61af09ab34fd4527980e522",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco L"
+    ]
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l-09.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/30601559-627c-5bd1-bb2f-e5ffd0a2eeb5.jpeg",
+    "bytes": 118822,
+    "sha256": "7947c6f3efdacc4c0b565ee6b4c18f67a5fb5036159169ba3d45752fd845c91a",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco L"
+    ]
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l-10.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/1bfa933f-748f-5a67-ab50-fa02e84b89be.jpeg",
+    "bytes": 120695,
+    "sha256": "5fdf6210a84e7a94d35a2ac9b38041556a22f2347e9ac886fba7902fa1854ee6",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Blanco L"
+    ]
+  },
+  {
+    "archivo": "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-xl.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/fd358448-5cee-5eec-a7d7-40f4fc921ac5.jpeg",
+    "bytes": 124575,
+    "sha256": "d167d40a439a300608047a7b7b5f235f6a4b52928a5333b35c01fd96085b143a",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "Negro Xl"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/serena/sets-serena-galeria-01-principal.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/a2e78988-7377-5f00-b28c-c9361c2cf859.jpeg",
+    "bytes": 97323,
+    "sha256": "5f9e847e5195e9b5bdffe652a6f61eae7d293d5026e727c2a4b68e1c713afa1e",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/sets/serena/sets-serena-galeria-02.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/2f998664-852b-5257-9448-23474665b950.jpeg",
+    "bytes": 124640,
+    "sha256": "59591466c6856493c5a96254fd8124ceb76f95adb28d104264adb82be82513f0",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/sets/serena/sets-serena-galeria-03.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/50913f21-e5c0-5297-9898-7aac67a22e0a.jpeg",
+    "bytes": 122487,
+    "sha256": "4023d8df569f82d4e76cbf0caf4a9bad20660af1d600040b8a64fe6601793956",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "galeria",
+    "variantesAsociadas": []
+  },
+  {
+    "archivo": "imagenes/sets/serena/sets-serena-variante-sm.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/559ac313-8bbf-56e3-82b6-813bc506e5fd.jpeg",
+    "bytes": 122487,
+    "sha256": "4023d8df569f82d4e76cbf0caf4a9bad20660af1d600040b8a64fe6601793956",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/serena/sets-serena-variante-sm-05.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/b9a197cb-dcff-5f53-9b73-0078503f02d4.jpeg",
+    "bytes": 94950,
+    "sha256": "1d89fef35f5390996eed0614933ba92af1bba595429d37660ee86d0363568345",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "SM"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/serena/sets-serena-variante-ml.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/7dee4bbf-800e-51cf-a511-144363fa31b8.jpeg",
+    "bytes": 124640,
+    "sha256": "59591466c6856493c5a96254fd8124ceb76f95adb28d104264adb82be82513f0",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "ML"
+    ]
+  },
+  {
+    "archivo": "imagenes/sets/serena/sets-serena-variante-ml-07.jpeg",
+    "url": "https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/23497b05-7297-5c43-a16b-de3b56ab4f56.jpeg",
+    "bytes": 118882,
+    "sha256": "3be4dbfbed4a51d70d6530eb2227a58e57ff3b889dde59e58c56228c40c47d6c",
+    "contentType": "application/octet-stream",
+    "originalHEIC": null,
+    "conversion": null,
+    "tipo": "variante",
+    "variantesAsociadas": [
+      "ML"
+    ]
+  }
+]

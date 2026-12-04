@@ -1,0 +1,19 @@
+$kind: http-request
+name: "Remove first line"
+order: 100
+method: POST
+url: "{{base_url}}/cart/remove-item"
+settings:
+  disableCookies: true
+headers:
+  Cart-Token: "{{cart_token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {"key":"{{first_key}}"}
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Removing a line preserves the other variant',()=>{pm.response.to.have.status(200);const cart=pm.response.json();pm.expect(cart.items).to.have.lengthOf(1);pm.expect(cart.items[0].id).to.eql(Number(pm.collectionVariables.get('second_id')));});

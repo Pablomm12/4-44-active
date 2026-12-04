@@ -1,0 +1,5 @@
+$kind: collection
+name: 4.44 owner catalog contract
+description: Read-only checks for the 1.1.0 catalog. Override site_url with the staging WordPress URL; no cart or payment mutations.
+variables:
+  site_url: 'http://localhost:8080'

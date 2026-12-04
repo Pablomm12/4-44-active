@@ -1,0 +1,19 @@
+$kind: http-request
+name: "Update quantity"
+order: 80
+method: POST
+url: "{{base_url}}/cart/update-item"
+settings:
+  disableCookies: true
+headers:
+  Cart-Token: "{{cart_token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {"key":"{{first_key}}","quantity":2}
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Quantity and total update on server',()=>{pm.response.to.have.status(200);const cart=pm.response.json();pm.expect(cart.items.reduce((n,i)=>n+i.quantity,0)).to.eql(3);pm.expect(Number(cart.totals.total_price)).to.eql((2*Number(pm.collectionVariables.get('first_price'))+Number(pm.collectionVariables.get('second_price')))*10**cart.totals.currency_minor_unit);});

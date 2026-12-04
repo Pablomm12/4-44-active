@@ -1,0 +1,16 @@
+$kind: http-request
+name: "Catalog mapping"
+order: 10
+method: GET
+url: "{{base_url}}/catalog"
+settings:
+  disableCookies: true
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test('Catalog has 19 real products',()=>{pm.response.to.have.status(200);pm.expect(pm.response.json()).to.have.lengthOf(19);});
+      const products=pm.response.json();
+      pm.test('Every product and variant is mapped to WooCommerce',()=>{products.forEach(p=>{pm.expect(p.wooId).to.be.above(0);p.variantes.forEach(v=>pm.expect(v.wooId).to.be.above(0));});});
+      const first=products[0].variantes.find(v=>v.stock>=3);const second=products[1].variantes.find(v=>v.stock>=1);
+      pm.collectionVariables.set('first_id',first.wooId);pm.collectionVariables.set('first_price',first.precio);pm.collectionVariables.set('second_id',second.wooId);pm.collectionVariables.set('second_price',second.precio);

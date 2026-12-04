@@ -1,0 +1,27 @@
+name: Guía, video o soporte
+description: Mejorar una explicación o preparar material para la dueña.
+labels: [documentation]
+body:
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Quién lo necesita
+      options:
+        - Dueña de la tienda
+        - Pablo y Daniel
+    validations:
+      required: true
+  - type: input
+    id: workflow
+    attributes:
+      label: Tarea que debe poder completar
+      placeholder: Cambiar la foto de un color y comprobarla
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Material y comprobación
+      placeholder: "Sección del manual, guion, capturas o video; cómo lo ensayaremos."
+    validations:
+      required: true

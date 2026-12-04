@@ -1,0 +1,43 @@
+name: Validar y empaquetar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validación local
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Descargar fuentes
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Mostrar herramientas
+        run: |
+          python3 --version
+          node --version
+          php --version
+      - name: Validar fuentes y adaptador
+        run: python3 tools/check_project.py
+      - name: Compilar tema
+        run: python3 tools/build_wordpress.py
+      - name: Validar plantillas y paquetes
+        run: python3 tools/check_project.py --artifacts-only
+      - name: Conservar paquetes para revisión
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: active444-${{ github.sha }}
+          path: |
+            dist/active444-*.zip
+            dist/active444-*.zip.sha256
+          if-no-files-found: error
+          retention-days: 14

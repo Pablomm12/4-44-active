@@ -1,0 +1,41 @@
+# Builds and transferable packages
+/dist/
+*.zip
+*.zip.sha256
+*.bin
+
+# Local state and credentials
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.sql
+*.sql.*
+*.sqlite*
+*.wpress
+/backups/
+/private/
+/artifacts/
+/wp-config.php
+/wp-content/
+/.postman/
+postman/environments/
+postman/.dependencies/
+
+# Historical downloaded pages, originals and personal session notes
+/fuente/
+/originales-heic/
+/marca/logo-origen.json
+/docs/SESION-*.md

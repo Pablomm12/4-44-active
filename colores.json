@@ -1,0 +1,1237 @@
+{
+  "origen": "Atributos Color originales de las variantes de Treinta",
+  "colores": [
+    {
+      "id": "azul",
+      "nombre": "Azul",
+      "nombreOriginal": "Azul",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+        "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+        "61262751-d769-51b0-a1f0-181e064f9332",
+        "698c6809-496f-5543-9c5b-a87077e16aa0",
+        "814e222d-b898-53ef-907d-1dc47d3bcdd1"
+      ],
+      "variantes": [
+        {
+          "productoId": "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+          "varianteId": "65b72828-dc30-5756-b6de-396ee6b093ee",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-azul.jpeg",
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-azul-08.jpeg"
+          ]
+        },
+        {
+          "productoId": "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+          "varianteId": "61c60f43-5b1f-46ea-9f32-5451dae042d2",
+          "talla": null,
+          "deporte": "Padel",
+          "imagenes": [
+            "imagenes/buzos/freddo/buzos-freddo-variante-azul-padel.jpeg"
+          ]
+        },
+        {
+          "productoId": "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+          "varianteId": "8c5983b2-1db5-4181-8d24-12d868d2b715",
+          "talla": null,
+          "deporte": "Tennis",
+          "imagenes": [
+            "imagenes/buzos/freddo/buzos-freddo-variante-azul-tennis.jpeg"
+          ]
+        },
+        {
+          "productoId": "61262751-d769-51b0-a1f0-181e064f9332",
+          "varianteId": "1f9a952d-6ef7-4662-8159-bc8f165ee903",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61262751-d769-51b0-a1f0-181e064f9332",
+          "varianteId": "45ee1601-a920-49b6-ba8e-333722802d50",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "698c6809-496f-5543-9c5b-a87077e16aa0",
+          "varianteId": "1f4fa0a1-533c-55ef-bbc5-0a8753438fd0",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/gretta/vestidos-gretta-variante-azul-sm.jpeg"
+          ]
+        },
+        {
+          "productoId": "698c6809-496f-5543-9c5b-a87077e16aa0",
+          "varianteId": "7aabdde7-f797-5e9e-8cc7-57ce6f4fe3c7",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "814e222d-b898-53ef-907d-1dc47d3bcdd1",
+          "varianteId": "e7c2af45-9bb7-58c2-8d60-a5ee221e56c0",
+          "talla": "M",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "814e222d-b898-53ef-907d-1dc47d3bcdd1",
+          "varianteId": "6e0c674c-c82e-523a-a505-30f8e4a7b807",
+          "talla": "L",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "814e222d-b898-53ef-907d-1dc47d3bcdd1",
+          "varianteId": "ccceb2e1-e653-5939-a0fe-8ee36164fcfa",
+          "talla": "Xl",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 5,
+      "cantidadVariantes": 10
+    },
+    {
+      "id": "blanco",
+      "nombre": "Blanco",
+      "nombreOriginal": "Blanco",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+        "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+        "698c6809-496f-5543-9c5b-a87077e16aa0",
+        "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+        "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+        "28757717-d158-546f-a2d0-38cbb608732e",
+        "98999bc8-25fe-5794-a706-7e099b53f1db"
+      ],
+      "variantes": [
+        {
+          "productoId": "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+          "varianteId": "4ffd56cf-304d-45cc-9902-d7c46ae5f7ca",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/crop-tops/ava/crop-tops-ava-variante-blanco.jpeg",
+            "imagenes/crop-tops/ava/crop-tops-ava-variante-blanco-05.jpeg"
+          ]
+        },
+        {
+          "productoId": "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+          "varianteId": "04d52a17-2e6e-5df2-8270-440abc5e765c",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco.jpeg",
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco-13.jpeg",
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-blanco-14.jpeg"
+          ]
+        },
+        {
+          "productoId": "698c6809-496f-5543-9c5b-a87077e16aa0",
+          "varianteId": "0b7ac652-7c87-5fe3-bbe8-582ed59bd9d7",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "698c6809-496f-5543-9c5b-a87077e16aa0",
+          "varianteId": "5f74ef4c-6ead-5af8-a11f-85b07486d2bc",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "dccf4dcf-cdbf-5a41-be78-cf788ac8b981",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "99ab6663-8c7a-52a9-9685-b868173d707d",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+          "varianteId": "876ad1cb-c845-5510-a71d-d0a13cb59778",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+          "varianteId": "83c58f29-4ff8-5af2-906c-17e8800b5576",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "28757717-d158-546f-a2d0-38cbb608732e",
+          "varianteId": "a101983e-4f04-41f7-9ec6-2ee7b4253bf5",
+          "talla": null,
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "98999bc8-25fe-5794-a706-7e099b53f1db",
+          "varianteId": "51f47f75-d249-5a4a-8e6f-b98113b8c67d",
+          "talla": "M",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-m.jpeg",
+            "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-m-07.jpeg"
+          ]
+        },
+        {
+          "productoId": "98999bc8-25fe-5794-a706-7e099b53f1db",
+          "varianteId": "ab76ba96-1608-51ae-a1f0-5acf20ee7ea6",
+          "talla": "L",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l.jpeg",
+            "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l-09.jpeg",
+            "imagenes/hombre/salvatore/hombre-salvatore-variante-blanco-l-10.jpeg"
+          ]
+        },
+        {
+          "productoId": "98999bc8-25fe-5794-a706-7e099b53f1db",
+          "varianteId": "cbf18300-9bf3-5c33-b0b6-7f60966bf8c5",
+          "talla": "Xl",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 7,
+      "cantidadVariantes": 12
+    },
+    {
+      "id": "blanco-azul",
+      "nombre": "Blanco/azul",
+      "nombreOriginal": "Blanco/azul",
+      "origen": "atributo Color del catálogo",
+      "combinado": true,
+      "requiereConfirmacion": false,
+      "productos": [
+        "66c2f69b-af43-56c6-b2fb-ada71da6e6e2"
+      ],
+      "variantes": [
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "51c7e555-d916-566e-9b29-81024ffe6272",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "f147489d-174a-57cc-9310-1111a0dcb1a9",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "caqui",
+      "nombre": "Caqui",
+      "nombreOriginal": "Caqui",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "1c56cd10-fa45-5983-a6ee-35bc90a08489"
+      ],
+      "variantes": [
+        {
+          "productoId": "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+          "varianteId": "04138db5-bebe-4815-a01a-0d49539ce876",
+          "talla": null,
+          "deporte": "Padel",
+          "imagenes": []
+        },
+        {
+          "productoId": "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+          "varianteId": "3e3d6353-9c0d-455f-b641-1ecda958e062",
+          "talla": null,
+          "deporte": "Tennis",
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "celeste",
+      "nombre": "Celeste",
+      "nombreOriginal": "Celeste",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+        "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+        "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+        "28757717-d158-546f-a2d0-38cbb608732e"
+      ],
+      "variantes": [
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "6bb24120-1b60-4366-b87a-c7cd6f615b37",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-sm.jpeg",
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-sm-05.jpeg"
+          ]
+        },
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "7fabd8d6-0094-4775-9630-9166f74a6b0f",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-ml.jpeg",
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-celeste-ml-07.jpeg"
+          ]
+        },
+        {
+          "productoId": "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+          "varianteId": "d6ef9320-7988-4980-ae30-81fd00e5fee4",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/crop-tops/ava/crop-tops-ava-variante-celeste.jpeg"
+          ]
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "45bfaf18-068a-527f-bf77-f816508ce965",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "b4a1bbe4-805e-5423-a118-b9be4b7b75fc",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "28757717-d158-546f-a2d0-38cbb608732e",
+          "varianteId": "7bb76a33-83c6-43ed-8ede-3ec1627fd873",
+          "talla": null,
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 4,
+      "cantidadVariantes": 6
+    },
+    {
+      "id": "chocolate",
+      "nombre": "Chocolate",
+      "nombreOriginal": "Chocolate",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+        "28757717-d158-546f-a2d0-38cbb608732e"
+      ],
+      "variantes": [
+        {
+          "productoId": "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+          "varianteId": "e567af3e-654b-4b0b-acd6-c08f4b74ffcf",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/crop-tops/ava/crop-tops-ava-variante-chocolate.jpeg",
+            "imagenes/crop-tops/ava/crop-tops-ava-variante-chocolate-10.jpeg"
+          ]
+        },
+        {
+          "productoId": "28757717-d158-546f-a2d0-38cbb608732e",
+          "varianteId": "e18e0950-253e-4508-9065-442ffa7783f5",
+          "talla": null,
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 2,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "chocolate-marfil",
+      "nombre": "Chocolate/marfil",
+      "nombreOriginal": "Chocolate/marfil",
+      "origen": "atributo Color del catálogo",
+      "combinado": true,
+      "requiereConfirmacion": false,
+      "productos": [
+        "66c2f69b-af43-56c6-b2fb-ada71da6e6e2"
+      ],
+      "variantes": [
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "d1becc6a-f535-50de-9bd9-6a838a2a9536",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "821cbe13-3c45-5951-8978-ca4a14b60a10",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "cocoa",
+      "nombre": "Cocoa",
+      "nombreOriginal": "Cocoa",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "9e8ba45e-2b8d-5f09-b898-0731640bbb00"
+      ],
+      "variantes": [
+        {
+          "productoId": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+          "varianteId": "6efda002-e8bf-430d-9b7c-92b449b30a31",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+          "varianteId": "7295125b-8c01-40f0-bf6d-cc5eaba546d4",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "gris",
+      "nombre": "Gris",
+      "nombreOriginal": "Gris",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "3ed0a9cf-23a8-54ef-ae10-13b851524a64"
+      ],
+      "variantes": [
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "fa2dc349-e373-4ce8-bbac-39337be22594",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-sm.jpeg",
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-sm-09.jpeg"
+          ]
+        },
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "07cc8907-1d8d-45cd-8339-5504d6de8a4e",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-gris-ml.jpeg"
+          ]
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "lila",
+      "nombre": "Lila",
+      "nombreOriginal": "Lila",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "a75e54f3-524d-5b20-85f7-17dc51667573",
+        "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+        "61d5a341-efc7-559f-895c-ae6cbcd7d618"
+      ],
+      "variantes": [
+        {
+          "productoId": "a75e54f3-524d-5b20-85f7-17dc51667573",
+          "varianteId": "c64c0bab-96a2-52e7-846f-16e05a39571e",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-sm.jpeg"
+          ]
+        },
+        {
+          "productoId": "a75e54f3-524d-5b20-85f7-17dc51667573",
+          "varianteId": "f2417431-fa23-56cd-9c87-7b73ca98303f",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-ml.jpeg",
+            "imagenes/vestidos/benedetta/vestidos-benedetta-variante-lila-ml-10.jpeg"
+          ]
+        },
+        {
+          "productoId": "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+          "varianteId": "a31cb6f0-eda0-5747-ac9d-7685aa264023",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-lila.jpeg",
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-lila-10.jpeg",
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-lila-11.jpeg"
+          ]
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "101826a8-69cf-5da2-b759-0ca409f39a68",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "16272cf6-575a-55ab-94ac-08e4093c6c3d",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 3,
+      "cantidadVariantes": 5
+    },
+    {
+      "id": "lila-blanco",
+      "nombre": "Lila/blanco",
+      "nombreOriginal": "Lila/blanco",
+      "origen": "atributo Color del catálogo",
+      "combinado": true,
+      "requiereConfirmacion": false,
+      "productos": [
+        "66c2f69b-af43-56c6-b2fb-ada71da6e6e2"
+      ],
+      "variantes": [
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "56adefe1-b57b-588c-99be-014ce693bd87",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "c2d0e880-fc46-56fc-ac96-acbca76ce0d7",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "marfil",
+      "nombre": "Marfil",
+      "nombreOriginal": "Marfil",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+        "a75e54f3-524d-5b20-85f7-17dc51667573",
+        "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+        "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+        "c8725437-aeb0-5351-a724-d74fd4329662"
+      ],
+      "variantes": [
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "17bb6c7e-43e4-4c86-9ab4-c4a4dcae212d",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-sm.jpeg",
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-sm-12.jpeg"
+          ]
+        },
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "8e89f233-3515-43bf-896f-96474e64ff64",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-ml.jpeg",
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-marfil-ml-16.jpeg"
+          ]
+        },
+        {
+          "productoId": "a75e54f3-524d-5b20-85f7-17dc51667573",
+          "varianteId": "f29c1f74-dfd2-5fa3-8a78-0843a5600f87",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/benedetta/vestidos-benedetta-variante-marfil-sm.jpeg"
+          ]
+        },
+        {
+          "productoId": "a75e54f3-524d-5b20-85f7-17dc51667573",
+          "varianteId": "07eef708-edb4-51bc-9e56-0e657eeec9d3",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+          "varianteId": "61594a7c-fe18-4d9a-ad64-5bb470468708",
+          "talla": null,
+          "deporte": "Padel",
+          "imagenes": [
+            "imagenes/buzos/freddo/buzos-freddo-variante-marfil-padel.jpeg"
+          ]
+        },
+        {
+          "productoId": "1c56cd10-fa45-5983-a6ee-35bc90a08489",
+          "varianteId": "f11b9c5d-0ec7-4485-b9d9-823527788ec6",
+          "talla": null,
+          "deporte": "Tennis",
+          "imagenes": [
+            "imagenes/buzos/freddo/buzos-freddo-variante-marfil-tennis.jpeg"
+          ]
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "63321a79-7139-5628-8f8a-b882b1f05106",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "a08b4da0-5c18-5a63-a305-3b678563c1c0",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "c8725437-aeb0-5351-a724-d74fd4329662",
+          "varianteId": "dadc9f53-3e92-5024-aec5-c83be0fa9677",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "c8725437-aeb0-5351-a724-d74fd4329662",
+          "varianteId": "57b11292-084b-59cc-b833-8378f1671dcb",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 5,
+      "cantidadVariantes": 10
+    },
+    {
+      "id": "menta",
+      "nombre": "Menta",
+      "nombreOriginal": "Menta",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "61d5a341-efc7-559f-895c-ae6cbcd7d618"
+      ],
+      "variantes": [
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "e5ff0ef3-1630-5e77-a762-f962dd95cea0",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "55b5e7cb-8c97-5c7a-bece-b0b9dfde0e39",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "menta-blanco",
+      "nombre": "Menta/blanco",
+      "nombreOriginal": "Menta/blanco",
+      "origen": "atributo Color del catálogo",
+      "combinado": true,
+      "requiereConfirmacion": false,
+      "productos": [
+        "66c2f69b-af43-56c6-b2fb-ada71da6e6e2"
+      ],
+      "variantes": [
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "843c3c74-e9d7-5ea4-a87c-309a82a5b1de",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "5e405ad5-535c-54d6-8c74-f454628d2f7e",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "moca",
+      "nombre": "Moca",
+      "nombreOriginal": "Moca",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "61262751-d769-51b0-a1f0-181e064f9332"
+      ],
+      "variantes": [
+        {
+          "productoId": "61262751-d769-51b0-a1f0-181e064f9332",
+          "varianteId": "99270f0f-6af1-4732-8c22-7df8abb9187c",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61262751-d769-51b0-a1f0-181e064f9332",
+          "varianteId": "f0769dee-2bba-4ee4-af29-ca1b91461fcf",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "moraleche",
+      "nombre": "Moraleche",
+      "nombreOriginal": "Moraleche",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "3ed0a9cf-23a8-54ef-ae10-13b851524a64"
+      ],
+      "variantes": [
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "482a8908-ab4f-49a4-8c9c-8b3264f7fcda",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-sm.jpeg",
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-sm-14.jpeg"
+          ]
+        },
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "9d935798-52f4-4e3b-828c-14217f37aed2",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-moraleche-ml.jpeg"
+          ]
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "negro",
+      "nombre": "Negro",
+      "nombreOriginal": "Negro",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+        "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+        "a75e54f3-524d-5b20-85f7-17dc51667573",
+        "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+        "a093e721-af0a-5cb6-81a7-45799a5ccf11",
+        "61262751-d769-51b0-a1f0-181e064f9332",
+        "698c6809-496f-5543-9c5b-a87077e16aa0",
+        "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+        "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+        "28757717-d158-546f-a2d0-38cbb608732e",
+        "c8725437-aeb0-5351-a724-d74fd4329662",
+        "98999bc8-25fe-5794-a706-7e099b53f1db"
+      ],
+      "variantes": [
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "0b060731-e06f-406f-ad1c-57e6409e3322",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-ml.jpeg",
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-ml-19.jpeg"
+          ]
+        },
+        {
+          "productoId": "3ed0a9cf-23a8-54ef-ae10-13b851524a64",
+          "varianteId": "f7284324-fd79-49ac-b415-b155fb68183f",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-sm.jpeg",
+            "imagenes/vestidos/amaranta/vestidos-amaranta-variante-negro-sm-21.jpeg"
+          ]
+        },
+        {
+          "productoId": "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+          "varianteId": "739ca097-b103-4a64-985a-2d9a1d9a2955",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/crop-tops/ava/crop-tops-ava-variante-negro.jpeg",
+            "imagenes/crop-tops/ava/crop-tops-ava-variante-negro-07.jpeg"
+          ]
+        },
+        {
+          "productoId": "a75e54f3-524d-5b20-85f7-17dc51667573",
+          "varianteId": "1e263dff-09b2-5599-86ac-71d203139262",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-sm.jpeg",
+            "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-sm-06.jpeg"
+          ]
+        },
+        {
+          "productoId": "a75e54f3-524d-5b20-85f7-17dc51667573",
+          "varianteId": "5daddbec-7caa-5a49-b296-bc1495cff8bf",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/benedetta/vestidos-benedetta-variante-negro-ml.jpeg"
+          ]
+        },
+        {
+          "productoId": "e2b4307a-37b3-53b7-a810-e99089ed51a9",
+          "varianteId": "55cbbcda-a8ae-5a79-8450-b39d0d9e057e",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-negro.jpeg",
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-negro-05.jpeg",
+            "imagenes/crop-tops/emma/crop-tops-emma-variante-negro-06.jpeg"
+          ]
+        },
+        {
+          "productoId": "a093e721-af0a-5cb6-81a7-45799a5ccf11",
+          "varianteId": "cdf2f76c-6ce9-594e-ad4e-f8cb761663c9",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/sets/giorgia/sets-giorgia-variante-negro.jpeg",
+            "imagenes/sets/giorgia/sets-giorgia-variante-negro-05.jpeg",
+            "imagenes/sets/giorgia/sets-giorgia-variante-negro-06.jpeg"
+          ]
+        },
+        {
+          "productoId": "61262751-d769-51b0-a1f0-181e064f9332",
+          "varianteId": "5c07cecc-a3af-4d42-afae-1c91cce38c43",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61262751-d769-51b0-a1f0-181e064f9332",
+          "varianteId": "dd38615c-b12c-4ac5-b182-9da693e6bcac",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "698c6809-496f-5543-9c5b-a87077e16aa0",
+          "varianteId": "8f664b59-d4ac-5b65-87ff-22bfaf338d66",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/vestidos/gretta/vestidos-gretta-variante-negro-sm.jpeg"
+          ]
+        },
+        {
+          "productoId": "698c6809-496f-5543-9c5b-a87077e16aa0",
+          "varianteId": "f0eb64d2-b048-577f-a712-63fb365f0f4e",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "91b45df1-ae19-578c-92c1-02435c612eb3",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "e1665997-22bb-5285-b295-8e2ff06fc824",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+          "varianteId": "ab57d3ae-5a19-5f31-85e3-04a7b5b74f0b",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+          "varianteId": "ed796cff-9a2b-5b10-b6f4-f45d855e78d1",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "28757717-d158-546f-a2d0-38cbb608732e",
+          "varianteId": "d63d4917-bd09-44f4-b7b2-509e30ea17dd",
+          "talla": null,
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "c8725437-aeb0-5351-a724-d74fd4329662",
+          "varianteId": "59290419-828e-5b02-b96c-ffd3014959c8",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "c8725437-aeb0-5351-a724-d74fd4329662",
+          "varianteId": "ee21714e-8078-53cd-9809-9b7674431417",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "98999bc8-25fe-5794-a706-7e099b53f1db",
+          "varianteId": "70da4a50-48f1-56c9-adcc-fbc601d065ca",
+          "talla": "M",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-m.jpeg",
+            "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-m-05.jpeg"
+          ]
+        },
+        {
+          "productoId": "98999bc8-25fe-5794-a706-7e099b53f1db",
+          "varianteId": "92658f3a-f093-5b30-ab1a-1f03059c3f62",
+          "talla": "L",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "98999bc8-25fe-5794-a706-7e099b53f1db",
+          "varianteId": "d866d029-c990-5cee-9398-26a22cd33f54",
+          "talla": "Xl",
+          "deporte": null,
+          "imagenes": [
+            "imagenes/hombre/salvatore/hombre-salvatore-variante-negro-xl.jpeg"
+          ]
+        }
+      ],
+      "cantidadProductos": 12,
+      "cantidadVariantes": 21
+    },
+    {
+      "id": "nude",
+      "nombre": "Nude",
+      "nombreOriginal": "Nude",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "a093e721-af0a-5cb6-81a7-45799a5ccf11",
+        "698c6809-496f-5543-9c5b-a87077e16aa0"
+      ],
+      "variantes": [
+        {
+          "productoId": "a093e721-af0a-5cb6-81a7-45799a5ccf11",
+          "varianteId": "9c90e167-440f-59dc-bfc5-fcd57682d944",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/sets/giorgia/sets-giorgia-variante-nude.jpeg",
+            "imagenes/sets/giorgia/sets-giorgia-variante-nude-08.jpeg",
+            "imagenes/sets/giorgia/sets-giorgia-variante-nude-09.jpeg"
+          ]
+        },
+        {
+          "productoId": "698c6809-496f-5543-9c5b-a87077e16aa0",
+          "varianteId": "302ca42e-4373-5571-b681-0a33a0ee2d0c",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "698c6809-496f-5543-9c5b-a87077e16aa0",
+          "varianteId": "661c5367-7e94-5ce9-9db8-a8f899950f37",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 2,
+      "cantidadVariantes": 3
+    },
+    {
+      "id": "olivo-marfil",
+      "nombre": "Olivo/marfíl",
+      "nombreOriginal": "Olivo/marfíl",
+      "origen": "atributo Color del catálogo",
+      "combinado": true,
+      "requiereConfirmacion": false,
+      "productos": [
+        "66c2f69b-af43-56c6-b2fb-ada71da6e6e2"
+      ],
+      "variantes": [
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "68ae72ed-0f5e-58fc-adfd-97ebe86c0923",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "66c2f69b-af43-56c6-b2fb-ada71da6e6e2",
+          "varianteId": "2a3cb221-728f-5767-81de-70c11bdc1855",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "rosado",
+      "nombre": "Rosado",
+      "nombreOriginal": "Rosado",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+        "c8725437-aeb0-5351-a724-d74fd4329662"
+      ],
+      "variantes": [
+        {
+          "productoId": "9fb5b156-c87b-5fa9-9af7-17849ab41fd8",
+          "varianteId": "aa783a5b-9ba7-4642-9473-7eedba4056a8",
+          "talla": null,
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "c8725437-aeb0-5351-a724-d74fd4329662",
+          "varianteId": "6f0747e1-11e6-5831-a991-1616b4bd279f",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "c8725437-aeb0-5351-a724-d74fd4329662",
+          "varianteId": "0b557af6-3543-538a-bf3a-3a68bb73c1e0",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 2,
+      "cantidadVariantes": 3
+    },
+    {
+      "id": "rosado-barbie",
+      "nombre": "Rosado Barbie",
+      "nombreOriginal": "Rosado Barbie",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "61d5a341-efc7-559f-895c-ae6cbcd7d618"
+      ],
+      "variantes": [
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "3ce56a82-a90e-5578-9ee2-ae3ec4768193",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "922e838f-a529-5b7f-b0dc-941bab1833cf",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 2
+    },
+    {
+      "id": "verde-olivo",
+      "nombre": "Verde olivo",
+      "nombreOriginal": "Verde olivo",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": false,
+      "productos": [
+        "a093e721-af0a-5cb6-81a7-45799a5ccf11",
+        "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+        "9e8ba45e-2b8d-5f09-b898-0731640bbb00"
+      ],
+      "variantes": [
+        {
+          "productoId": "a093e721-af0a-5cb6-81a7-45799a5ccf11",
+          "varianteId": "514d2b5e-1007-5368-8d54-96bae60ed949",
+          "talla": null,
+          "deporte": null,
+          "imagenes": [
+            "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo.jpeg",
+            "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo-11.jpeg",
+            "imagenes/sets/giorgia/sets-giorgia-variante-verde-olivo-12.jpeg"
+          ]
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "52323ba0-ad2d-5974-8b37-564a7a5064ef",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "61d5a341-efc7-559f-895c-ae6cbcd7d618",
+          "varianteId": "ef591eb2-a3bb-5d33-9507-06419214a194",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+          "varianteId": "1c765d16-d14f-5217-aefa-bdc7c45464db",
+          "talla": "SM",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "9e8ba45e-2b8d-5f09-b898-0731640bbb00",
+          "varianteId": "920fd0b6-b9c6-53e6-8926-42f454cbcd12",
+          "talla": "ML",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 3,
+      "cantidadVariantes": 5
+    },
+    {
+      "id": "verte",
+      "nombre": "Verte",
+      "nombreOriginal": "Verte",
+      "origen": "atributo Color del catálogo",
+      "combinado": false,
+      "requiereConfirmacion": true,
+      "productos": [
+        "814e222d-b898-53ef-907d-1dc47d3bcdd1"
+      ],
+      "variantes": [
+        {
+          "productoId": "814e222d-b898-53ef-907d-1dc47d3bcdd1",
+          "varianteId": "cc771401-386b-53b2-ac3a-c0cfed71628f",
+          "talla": "M",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "814e222d-b898-53ef-907d-1dc47d3bcdd1",
+          "varianteId": "213c07fc-51be-5950-bbd5-99d34a8e4029",
+          "talla": "L",
+          "deporte": null,
+          "imagenes": []
+        },
+        {
+          "productoId": "814e222d-b898-53ef-907d-1dc47d3bcdd1",
+          "varianteId": "15573902-0c07-5cda-8b43-b95f28a5fd16",
+          "talla": "Xl",
+          "deporte": null,
+          "imagenes": []
+        }
+      ],
+      "cantidadProductos": 1,
+      "cantidadVariantes": 3
+    }
+  ],
+  "productosSinColorIdentificado": [
+    {
+      "productoId": "95293f2d-ad61-5d1d-8c99-bc1beaa750d4",
+      "nombre": "Alma",
+      "motivo": "El catálogo solo identifica tallas; no se infiere el color a partir de las fotos."
+    },
+    {
+      "productoId": "64c668ca-6f32-5488-ae9c-79d6d3d032b5",
+      "nombre": "Donatella",
+      "motivo": "El catálogo solo identifica tallas; no se infiere el color a partir de las fotos."
+    },
+    {
+      "productoId": "ab634bfa-8c05-5357-a783-3fd97ff296a6",
+      "nombre": "Fiorella",
+      "motivo": "El catálogo solo identifica tallas; no se infiere el color a partir de las fotos."
+    },
+    {
+      "productoId": "18e2107b-8a55-509b-9626-3a7def01ede4",
+      "nombre": "Serena",
+      "motivo": "El catálogo solo identifica tallas; no se infiere el color a partir de las fotos."
+    }
+  ]
+}

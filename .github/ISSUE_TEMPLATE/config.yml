@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Seguridad y datos privados
+    url: https://github.com/Pablomm12/4-44-active/blob/main/SECURITY.md
+    about: Revisar antes de publicar información de clientes o vulnerabilidades.

@@ -1,0 +1,13 @@
+{
+  "orderId": 171,
+  "status": "cancelled",
+  "gateway": "crezcapay",
+  "paymentStatus": "success",
+  "redirectHost": "pay.pagos.crezcamos.com",
+  "amountMinorUnits": "160000",
+  "currency": "COP",
+  "paymentCompleted": false,
+  "linkFollowed": false,
+  "requiresCancellation": false,
+  "cancellationConfirmed": true
+}
