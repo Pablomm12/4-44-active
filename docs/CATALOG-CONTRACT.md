@@ -1,6 +1,6 @@
 # Catálogo público — contrato 1.1.0
 
-Cambio local, aún no desplegado. Consumidores conocidos: `preview.js`, `preview_server.py` y script inline de WordPress. No se pudo consultar contexto organizacional: CLI sin `status`; conservar esta limitación en la entrega.
+Cambio local, aún no desplegado. Consumidores conocidos: `web/js/store/catalog-data.js` y `product-detail.js`, `preview_server.py` y script inline de WordPress. No se pudo consultar contexto organizacional: CLI sin `status`; conservar esta limitación en la entrega.
 
 `GET /wp-admin/admin-ajax.php?action=active444_catalog` sigue devolviendo un array JSON sin autenticación. Solo datos comerciales públicos; nunca pedidos, clientes ni metadatos privados. WooCommerce ausente: HTTP 503. Sin prendas publicadas: `[]` (no volver al JSON antiguo).
 

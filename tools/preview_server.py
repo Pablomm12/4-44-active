@@ -24,7 +24,8 @@ class PreviewHandler(SimpleHTTPRequestHandler):
         if path.startswith('/store-api/'):
             self.proxy_store(path[len('/store-api/'):], send_body=send_body)
             return
-        allowed = path in ('/', '/index.html', '/preview.css', '/preview-ui.css', '/commerce.css', '/preview.js', '/commerce.js', '/productos.json', '/marca/logo-4-44-active-instagram.jpg', '/videos/hero/ai_generated_hero.mp4', '/videos/hero/poster.jpg') or path.startswith('/imagenes/')
+        public_files = ('/', '/index.html', '/productos.json', '/marca/logo-4-44-active-instagram.jpg', '/videos/hero/ai_generated_hero.mp4', '/videos/hero/poster.jpg')
+        allowed = path in public_files or path.startswith(('/css/', '/js/', '/imagenes/'))
         resolved = (ROOT / path.lstrip('/')).resolve()
         if not allowed or not resolved.is_relative_to(ROOT) or (resolved.is_dir() and path != '/'):
             self.send_error(404)

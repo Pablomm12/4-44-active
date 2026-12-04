@@ -20,7 +20,7 @@ El tema de referencia de Tienda 3 es **4.44 Active - Administrable 1.1.0**, carp
 
 1. Integrar los PR de la entrega en `main`, con CI verde y revisión de la otra persona.
 2. Revisar el alcance y los pendientes; actualizar `CHANGELOG.md`, manuales y evidencia cuando corresponda.
-3. Si cambia la versión del tema, actualizar las versiones del build `tools/build_wordpress.py` y de los assets de `wordpress/functions.php`. No reutilizar una etiqueta ya publicada.
+3. Si cambia la versión del tema, actualizar `VERSION` en `tools/build_wordpress.py` y `ACTIVE444_VERSION` en `wordpress/functions.php`. No reutilizar una etiqueta ya publicada.
 4. Desde una copia limpia de `main`, ejecutar:
 
 ```sh

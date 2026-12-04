@@ -96,15 +96,15 @@ if not args.artifacts_only:
     print('Formatos de credenciales conocidos: sin coincidencias. Esta revisión no garantiza ausencia de secretos.')
 
     require(shutil.which('node'), 'Instala Node 20+ para validar JavaScript.')
-    for name in ('preview.js', 'commerce.js'):
-        run(['node', '--check', f'web/{name}'])
-    for path in sorted((ROOT / 'wordpress').glob('*.php')):
+    for path in sorted((ROOT / 'web' / 'js').rglob('*.js')):
+        run(['node', '--check', path.relative_to(ROOT).as_posix()])
+    for path in sorted((ROOT / 'wordpress').rglob('*.php')):
         php(['-l', path.relative_to(ROOT).as_posix()])
     php(['tools/test_catalog.php'])
 else:
     style = (ROOT / 'dist/active444/style.css').read_text(encoding='utf-8')
     version = re.search(r'^Version:\s*(.+)$', style, re.M).group(1).strip()
-    for path in sorted((ROOT / 'dist/active444').glob('*.php')):
+    for path in sorted((ROOT / 'dist/active444').rglob('*.php')):
         php(['-l', path.relative_to(ROOT).as_posix()])
     for filename, prefix, small in (
         (f'active444-{version}.zip', 'active444/', False),
@@ -118,7 +118,12 @@ else:
             require(archive.testzip() is None, f'ZIP corrupto: {filename}')
             names = archive.namelist()
             require(all(name.startswith(prefix) and '..' not in Path(name).parts for name in names), 'Ruta inesperada en ZIP.')
-            for name in ('functions.php', 'catalog.php', 'owner.php', 'media-migration.php', 'index.php'):
+            expected = ['index.php']
+            expected += [p.relative_to(ROOT / 'wordpress').as_posix()
+                         for p in (ROOT / 'wordpress').rglob('*.php')]
+            expected += ['assets/' + p.relative_to(ROOT / 'web').as_posix()
+                         for p in (ROOT / 'web' / 'js').rglob('*.js')]
+            for name in expected:
                 require(prefix + name in names, f'Falta {name} en {filename}')
         path.with_suffix('.zip.sha256').write_text(hashlib.sha256(path.read_bytes()).hexdigest() + '  ' + filename + '\n')
     print('Plantillas y paquetes: válidos; SHA-256 generados.')
