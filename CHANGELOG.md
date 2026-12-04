@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+## 1.2.0 — 2026-12-04
+
+Pendiente de instalar en Tienda 3.
+
 - El título de portada recupera su salto de línea («Encuentra / tu ritmo.») y se puede cambiar desde **Mi tienda 4.44** con Enter.
 - Un intento de pago bloquea también las demás pestañas del mismo navegador; caduca a la hora. No cubre otros dispositivos.
 - La subida de medios recorta los archivos que quedaban con restos de una versión más larga.
