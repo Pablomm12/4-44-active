@@ -3,6 +3,11 @@ A444.catalog = (() => {
   const { escapeHTML, money, reducedMotion } = A444.utils;
   const { comparators, load } = A444.catalogData;
   const grid = document.querySelector('#products');
+  const preferredIds = JSON.parse(document.querySelector('#coleccion').dataset.featured || '[]');
+  const preferredRank = new Map(preferredIds.map((id, index) => [id, index]));
+  const preferredFirst = (a, b) =>
+    (preferredRank.get(a.wooId) ?? preferredIds.length) -
+    (preferredRank.get(b.wooId) ?? preferredIds.length);
   const categoryRail = document.querySelector('.catalog-tools .categories');
   const filterStart = document.querySelector('#catalogo-filtros');
   const searchInput = document.querySelector('#product-search');
@@ -52,7 +57,10 @@ A444.catalog = (() => {
         ];
         return normalize(terms.join(' ')).includes(query);
       })
-      .sort(comparators[sortSelect.value] ?? comparators.featured);
+      .sort((a, b) => {
+      const comparator = comparators[sortSelect.value] ?? comparators.featured;
+      return (sortSelect.value === 'featured' ? preferredFirst(a, b) : 0) || comparator(a, b);
+    });
   }
 
   function render(animate = false) {

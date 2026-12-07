@@ -1,6 +1,6 @@
 # Capacitación de la dueña — Pablo y Daniel
 
-Grabar en español sobre **staging**, con el usuario Gestor de tienda que usará la dueña y con datos ficticios. No mostrar contraseñas, clientes, llaves, enlaces de pago ni credenciales de hosting. Cada video resuelve una sola tarea y termina abriendo la tienda para comprobar el resultado. Duraciones sugeridas, no grabaciones ya realizadas.
+Grabar en español sobre **staging**, con el usuario Gestor de tienda que usará la dueña y con datos ficticios. No mostrar contraseñas, clientes, llaves, enlaces de pago ni credenciales de hosting. Cada video resuelve una sola tarea. Comprueba el resultado en la tienda o en el informe de WooCommerce, según el caso. La dueña hace todo desde su WordPress en el navegador. Duraciones sugeridas, no grabaciones ya realizadas.
 
 | Video | Duración | Guion y resultado visible |
 | --- | --- | --- |
@@ -9,11 +9,15 @@ Grabar en español sobre **staging**, con el usuario Gestor de tienda que usará
 | 3. Precio y oferta | 3 min | 160000 → oferta 140000 → guardar → seleccionar talla → carrito → retirar oferta y comprobar. |
 | 4. Publicar una prenda | 6 min | Duplicar ejemplo → nombre y SKU → fotos → categoría → checkbox 4.44 → revisar todas las variaciones y cantidades → publicar → carrito. |
 | 5. Fotos, descripción y categorías | 3 min | Cambiar principal → ordenar galería → foto por color → descripción corta → categoría nueva → comprobar filtro y detalle. |
-| 6. Cambiar portada y WhatsApp | 3 min | Copiar texto anterior → editar → guardar → abrir tienda y enlace → elegir logo → recuperar original. |
-| 7. Revisar pedido y entrega | 4 min | Pedido ficticio → notas y estado → evidencia de pago según procedimiento validado → preparación → nota privada → estado final. Explicar cuándo consultar antes de despachar. |
-| 8. Retirar una prenda y resolver errores | 3 min | Borrador → desaparece → volver a publicar → revisar caché → preparar reporte útil al soporte. |
+| 6. Editar la portada y revisar el resultado | 3 min | Mi tienda 4.44 → Editar portada → escribir título y seleccionar imagen → vista previa en pestaña nueva → guardar → verificar en tienda. |
+| 7. Recuperar una versión de la portada | 2 min | Ajustes junto a Guardar → Página → Revisiones → buscar por fecha → restaurar → comprobar. Mostrar qué hacer con un guardado automático. |
+| 8. Cambiar WhatsApp y logo | 2 min | Mi tienda 4.44 → Logo y contacto → editar y guardar → abrir enlace → recuperar el dato anterior. |
+| 9. Revisar pedido y entrega | 4 min | Pedido ficticio → notas y estado → evidencia de pago según procedimiento validado → preparación → nota privada → estado final. Explicar cuándo consultar antes de despachar. |
+| 10. Retirar una prenda y resolver errores | 3 min | Borrador → desaparece → volver a publicar → revisar caché → preparar reporte útil al soporte. |
+| 11. Destacar y ordenar prendas | 3 min | Colección → Elegir prendas destacadas → buscar dos prendas → ordenar con flechas → vista previa → guardar. |
+| 12. Ver ventas y descargar un informe | 4 min | Ventas y análisis → Resumen → cambiar fechas → Prendas más vendidas → interpretar pedidos y unidades → Descargar CSV → abrirlo en Excel o Sheets. |
 
-Para cada grabación: decir «Hoy vamos a…», mostrar situación inicial, ejecutar con calma, señalar qué botón guarda, enseñar el resultado como visitante y cómo deshacer. Añadir subtítulos, evitar jerga y no mover el cursor deprisa. Adjuntar debajo del video el enlace a la sección correspondiente del manual. Capturas y nombres exactos de botones deben tomarse de la versión desplegada; esta sesión no generó videos ni capturas de un WordPress actualizado.
+Para cada grabación: decir «Hoy vamos a…», mostrar situación inicial, ejecutar con calma, señalar qué botón guarda, enseñar el resultado como visitante y cómo deshacer. Añadir subtítulos, evitar jerga y no mover el cursor deprisa. Adjuntar debajo del video el enlace a la sección correspondiente del manual. Capturas y nombres exactos de botones deben tomarse de la versión desplegada; el equipo tomará las capturas del WordPress que usará la dueña.
 
 ## Ensayo de entrega (30–45 minutos)
 
@@ -25,6 +29,7 @@ La dueña conduce el mouse. El equipo observa sin anticipar cada clic. Usar una 
 - Cambiar un texto y un contacto; recuperar el valor anterior.
 - Retirar temporalmente una prenda y devolverla al catálogo.
 - Leer un pedido de prueba y explicar qué evidencia necesita antes de despachar.
+- Abrir **Ventas y análisis**, identificar la prenda más vendida en un período y descargar el CSV.
 - Explicar a quién llamar por caída o pago incierto y qué información compartir.
 
 Cerrar con el manual accesible, enlaces definitivos, responsable de soporte y calendario de mantenimiento. Retirar los productos de prueba y conservar solo el ejemplo borrador acordado. Registrar dudas con palabras de la dueña para mejorar el siguiente video.

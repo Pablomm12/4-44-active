@@ -1,10 +1,8 @@
 # Tu tienda 4.44 Active
 
-**Para la dueña de la marca · guía de la versión 1.1.0.** Esta versión está instalada en Tienda 3 como tema separado «4.44 Active - Administrable». Se migraron las fotos y se verificaron catálogo, edición de portada y carrito. Sigue pendiente el ensayo con la propietaria y su cuenta Gestor de tienda.
+**Para la dueña de la marca · versión 1.3.0.** Abre en tu navegador el enlace de WordPress que te entregue el equipo e inicia sesión con tu cuenta. Todo lo que necesitas para actualizar y revisar la tienda está ahí.
 
-Tu rutina tiene tres lugares: **Productos** para prendas, **Mi tienda 4.44** para portada y contacto, y **WooCommerce → Pedidos** para ventas. No necesitas abrir archivos ni escribir código.
-
-Entra en la dirección de administración que te entregue el equipo. En la instalación de pruebas es [wp-admin de Tienda 3](https://tienda3.tiendascrezcapay.com/wp-admin/). Guarda el enlace definitivo como favorito. Usa tu cuenta personal; el equipo te dará el acceso por separado.
+En **Mi tienda 4.44** puedes **Editar portada**, revisar **Ventas y análisis** o consultar la **Guía de edición**. Usa **Productos** para prendas y **WooCommerce → Pedidos** para preparar ventas. Guarda el enlace de tu WordPress como favorito.
 
 ## Antes de empezar
 
@@ -55,20 +53,31 @@ Usa fotos verticales con encuadre parecido, buena luz y fondo consistente. Como 
 ## Quiero organizar o retirar prendas
 
 - **Categoría:** selecciona la categoría en el producto. Puedes crear una en **Productos → Categorías** y asignarla. El filtro aparece cuando tenga una prenda publicada y marcada 4.44. Una prenda puede aparecer en varias categorías. Los accesos rápidos de cabecera siguen siendo los seleccionados por el equipo.
-- **Destacar:** en la lista de Productos, pulsa la estrella de la prenda. Los destacados aparecen primero con «Selección 4.44». Para cambiar su orden, usa **Productos → Ordenar** y arrastra las prendas; confirma el resultado en la tienda.
+- **Destacar:** ve a **Mi tienda 4.44 → Editar portada**. En **Colección**, pulsa **Elegir prendas destacadas**, busca y añade las que quieras. Las flechas cambian su orden y **Quitar** devuelve una prenda al orden normal. La selección va primero cuando el cliente usa **Selección 4.44**. Si la dejas vacía, se usa el orden de WooCommerce.
 - **Retirar temporalmente:** cambia el estado del producto a **Borrador** y guarda. Para devolverlo, publícalo otra vez. Desmarcar **Mostrar en 4.44 Active** lo retira de la portada, pero puede seguir existiendo su ficha nativa: usa Borrador si quieres retirarlo del sitio.
 - **Agotado:** cantidad 0 evita vender esa combinación. No borres el producto: conserva su historial.
 
-## Quiero cambiar portada, contacto, logo o video
+## Quiero cambiar el texto o el video de la portada
 
-1. Abre **Mi tienda 4.44** en el menú izquierdo.
-2. Cambia la franja superior, el título, la descripción, el texto del botón o la frase de marca. Mantén títulos breves para que se lean bien en celular. En el título, Enter decide dónde pasa a la siguiente línea.
-3. Para WhatsApp escribe país y número completo, por ejemplo `573165730995`. Para redes pega el enlace completo que empieza por `https://`.
-4. Para logo, video o imagen de portada pulsa **Elegir archivo**, selecciona uno de Medios o súbelo. El video debe ser MP4. Si supera el límite de subida, pide al equipo que lo suba. **Usar original** recupera el archivo original de la marca para ese campo.
-5. Pulsa **Guardar cambios de mi tienda**. Los cambios quedan públicos al guardar; esta pantalla no tiene vista previa privada ni historial de versiones. Copia los textos anteriores antes de reemplazarlos.
-6. Abre la tienda en celular y computador. Revisa legibilidad, logo, enlaces y video. La imagen de portada se muestra antes de que arranque el video.
+1. Abre **Mi tienda 4.44 → Editar portada**. También encuentras la página **Inicio · 4.44 Active** en **Páginas**.
+2. Escribe en la franja superior, el título, la descripción o el texto del botón. En el título puedes usar Enter para indicar un salto de línea.
+3. Para cambiar los medios, pulsa **Cambiar video** o **Cambiar imagen de portada**. Elige un archivo de Medios o súbelo. Usa un MP4 de hasta 2 MB en Tienda 3. Si pesa más, pide al equipo que lo optimice. **Usar original** recupera el archivo de la marca.
+4. Junto a **Guardar**, abre el menú **Ver** (icono de pantalla) y pulsa **Vista previa en una pestaña nueva**. La vista previa abre la tienda en otra pestaña de tu navegador con los cambios que estás preparando.
+5. Si te gusta el resultado, vuelve al editor y pulsa **Guardar**. Abre la tienda y comprueba el cambio.
 
-Esta pantalla mantiene el diseño. Para cambiar distribución, colores, tipografía, textos del pago o políticas, contacta al equipo.
+En **Nuestra marca**, el interruptor **Mostrar esta sección en la tienda** permite ocultarla sin perder el texto. También puedes añadir un párrafo o una imagen dentro de esa sección.
+
+### Recuperar un cambio de portada
+
+Si aún estás editando, usa **Deshacer** (flecha hacia la izquierda). Si ya guardaste, abre **Ajustes**, el icono del cuadrado con una columna a la derecha junto a **Guardar**, y elige la pestaña **Página → Revisiones**. Elige por fecha, revisa el texto y pulsa **Restaurar**. Revisa la tienda después.
+
+Si WordPress indica que hay un guardado automático más reciente, ábrelo para comparar antes de decidir si quieres recuperarlo. Si llegas a ver texto con comentarios `wp:active444/…`, abre el menú ⋮ de la esquina superior derecha y elige **Editor visual**.
+
+## Quiero cambiar WhatsApp, redes o logo
+
+1. En **Mi tienda 4.44**, baja a **Logo y contacto**. El número de WhatsApp lleva el indicativo de país y solo números. Los enlaces de Instagram y Facebook empiezan por `https://`.
+2. Para el logo pulsa **Elegir archivo**. Puedes volver al logo anterior eligiéndolo en Medios o pulsar **Usar original** para recuperar el de la marca.
+3. Pulsa **Guardar cambios de mi tienda** y comprueba los enlaces desde la tienda. Este formulario publica al guardar. Si quieres conservar un enlace anterior para recuperarlo, cópialo primero.
 
 ## Quiero revisar una venta y preparar su entrega
 
@@ -81,9 +90,29 @@ Un pedido pendiente aún espera pago; procesando suele indicar que ya puede prep
 
 **Envíos:** la versión heredada no cobra envío automáticamente para el catálogo 4.44. Coordina el costo y la cobertura con el equipo antes de comunicar condiciones al público. Cambiar una frase no cambia las reglas del checkout.
 
-## Quiero ver ventas e inventario
+## Quiero revisar qué vendí y qué debo reponer
 
-Abre **Análisis → Resumen**, elige el rango de fechas y consulta ingresos y pedidos. En **Productos / Variaciones** revisa qué combinaciones se venden más. Para inventario usa **Productos** y sus filtros de existencias o el informe de inventario disponible en tu instalación. Compara períodos con el mismo rango y los mismos estados. Los informes pueden tardar en actualizarse y no equivalen al saldo liquidado por la pasarela.
+En **Mi tienda 4.44 → Ventas y análisis** elige el informe según lo que necesitas.
+
+| Quiero saber | Abre |
+| --- | --- |
+| Cómo fue el mes | **Resumen de ventas**. Selecciona este mes y compara con el período anterior. |
+| Qué prendas se vendieron más | **Prendas más vendidas**. Ordena por **Unidades vendidas** y busca una prenda por nombre si quieres su detalle. |
+| Qué talla o color se mueve más | **Ventas por talla y color**. Filtra por el producto y compara las unidades por combinación. |
+| Qué queda disponible hoy | **Existencias actuales**. Revisa la cantidad y las prendas agotadas antes de reponer. |
+| Qué pedidos explican una cifra | **Pedidos del período**. Usa las mismas fechas del resumen y abre el pedido para comprobar su estado. |
+
+Las **ventas netas** descuentan cupones y devoluciones. **Pedidos** cuenta compras del período y **unidades vendidas** cuenta prendas. Un pedido con dos vestidos suma un pedido y dos unidades. Para saber cuánto dinero abonó la pasarela, consulta la liquidación de CrezcaPay.
+
+### Descargar el informe a Excel o Google Sheets
+
+Elige las fechas, aplica los filtros y pulsa **Descargar** sobre la tabla. Abre el CSV en Excel o impórtalo en Google Sheets. Si el informe tiene varias páginas, WooCommerce puede enviar el enlace al correo de tu cuenta cuando esté listo. El archivo refleja el informe elegido, con sus fechas y filtros.
+
+### Si faltan ventas anteriores
+
+Primero comprueba el período, los filtros y los estados de pedido que incluye Análisis. Si los pedidos ya están en WooCommerce, el equipo puede revisar **Análisis → Ajustes → Importar datos históricos** para incorporarlos al informe. Las ventas de Treinta u otro sistema requieren una migración de pedidos por separado. Los CSV de informes sirven para consultar o compartir cifras.
+
+Más información en la [guía oficial de Análisis de WooCommerce](https://woocommerce.com/document/woocommerce-analytics/).
 
 ## Si algo no sale como esperabas
 
@@ -94,7 +123,7 @@ Abre **Análisis → Resumen**, elige el rango de fechas y consulta ingresos y p
 | Aparece la foto equivocada | Imagen principal, galería y foto propia de esa variación. |
 | No veo mi cambio | Guarda, recarga, prueba una ventana privada y consulta al equipo por la caché. No repitas una importación. |
 | Me equivoqué de precio o cantidad | Vuelve a escribir el valor correcto, guarda y comprueba. Si ya hubo una venta, avisa al equipo antes de cambiar el pedido. |
-| Cambié un texto y quiero volver | Pega el texto anterior que copiaste y guarda. Para imágenes usa «Usar original». |
+| Cambié la portada y quiero volver | Abre **Página → Revisiones** en el editor. Para recuperar un medio original también puedes usar **Usar original**. |
 | Error al cobrar o pantalla caída | Envía al equipo hora, producto, acción, texto del error y número de pedido si existe. No envíes contraseñas ni datos de tarjetas. No repitas un pago incierto. |
 
 ## Rutina sencilla
