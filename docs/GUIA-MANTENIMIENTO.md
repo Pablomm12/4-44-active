@@ -18,7 +18,7 @@ Regla para cada cambio: **editar → guardar → abrir la tienda → comprobar**
 4. Pulsa **Guardar cambios** en las variaciones y **Actualizar** en el producto.
 5. Abre la tienda, entra en la prenda y elige esa combinación. Con 0 debe indicar agotado; las demás tallas conservan sus cantidades.
 
-Si no hay tallas ni colores (producto simple), la cantidad está en **Datos del producto → Inventario**. Una venta puede descontar existencias; revisa el valor actual antes de reponer. No uses cantidad 0 para retirar toda una colección: usa Borrador.
+Si no hay tallas ni colores (producto simple), la cantidad está en **Datos del producto → Inventario**. Una venta puede descontar existencias; revisa el valor actual antes de reponer. Para retirar temporalmente una prenda por completo, cambia su estado a **Borrador**. Si una prenda variable figura como agotada en el inventario general, la tienda marca toda la prenda como **Agotado**. Para reponer solo una talla, actualiza su variación y verifica que la prenda también figure disponible.
 
 ## Quiero cambiar un precio o hacer una oferta
 

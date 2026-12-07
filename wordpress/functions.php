@@ -5,7 +5,7 @@
 if (!defined('ABSPATH')) exit;
 
 // Versión de los CSS y JS. Cambiar junto con VERSION en tools/build_wordpress.py.
-define('ACTIVE444_VERSION', '1.3.0');
+define('ACTIVE444_VERSION', '1.3.1');
 
 add_action('after_setup_theme', function () {
     add_theme_support('title-tag');

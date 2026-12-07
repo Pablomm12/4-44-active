@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.3.1 — En revisión
+
+- Las prendas variables agotadas quedan bloqueadas en la colección y en el carrito aunque alguna variación conserve existencias.
+
 ## 1.3.0 — En revisión
 
 - Portada con edición visual, vista previa y revisiones desde Inicio. Los textos y medios previos se conservan al preparar la página.
