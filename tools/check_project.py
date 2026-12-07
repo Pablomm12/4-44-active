@@ -118,7 +118,9 @@ else:
             require(archive.testzip() is None, f'ZIP corrupto: {filename}')
             names = archive.namelist()
             require(all(name.startswith(prefix) and '..' not in Path(name).parts for name in names), 'Ruta inesperada en ZIP.')
-            expected = ['index.php']
+            expected = ['index.php', 'parts/hero.php', 'parts/coleccion.php', 'parts/marca.php']
+            expected += [p.relative_to(ROOT / 'wordpress').as_posix()
+                         for p in (ROOT / 'wordpress/editor').iterdir() if p.is_file()]
             expected += [p.relative_to(ROOT / 'wordpress').as_posix()
                          for p in (ROOT / 'wordpress').rglob('*.php')]
             expected += ['assets/' + p.relative_to(ROOT / 'web').as_posix()

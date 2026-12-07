@@ -39,6 +39,9 @@ A444.catalogData = (() => {
   }
 
   async function load() {
+    // WooCommerce desactivado: muestra el aviso de colección no disponible.
+    if (window.ACTIVE444?.available === false) throw new Error('Colección no disponible');
+
     // En WordPress el catálogo ya viene incluido en la página.
     if (Array.isArray(window.ACTIVE444_PRODUCTS)) return window.ACTIVE444_PRODUCTS;
 

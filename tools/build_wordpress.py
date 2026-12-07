@@ -67,7 +67,8 @@ def copy_sources():
         shutil.copy2(ROOT / 'wordpress' / name, DEST / name)
     for directory in ('inc', 'editor'):
         shutil.copytree(ROOT / 'wordpress' / directory, DEST / directory, ignore=shutil.ignore_patterns(*IGNORED))
-    (DEST / 'style.css').write_text(STYLE_HEADER, encoding='utf-8')
+    # Saltos LF también en Windows: write_theme_zip los necesita para renombrar el tema.
+    (DEST / 'style.css').write_text(STYLE_HEADER, encoding='utf-8', newline='\n')
 
 
 def build_templates():

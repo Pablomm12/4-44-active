@@ -1,5 +1,6 @@
 """Opt-in integration check: create one UNPAID test order, never follow or pay its link.
 
+Asks for confirmation first and saves each result in a new evidence file.
 After running, cancel the reported order from the authenticated WooCommerce admin.
 No tokens, customer keys, or payment links are written to disk or printed.
 """
@@ -7,6 +8,7 @@ import argparse
 import json
 import urllib.request
 import urllib.error
+from datetime import datetime
 from urllib.parse import urlsplit
 from pathlib import Path
 
@@ -15,6 +17,15 @@ parser.add_argument('--create-test-order',action='store_true')
 args=parser.parse_args()
 if not args.create_test_order:
     parser.error('Use --create-test-order explicitly; this creates an unpaid WooCommerce test order.')
+
+print('Se creará un pedido REAL sin pagar en la tienda conectada a la vista previa.')
+print('Después hay que cancelarlo en WooCommerce.')
+try:
+    answer = input('Escribe CREAR para continuar: ')
+except (EOFError, KeyboardInterrupt):
+    answer = ''
+if answer.strip() != 'CREAR':
+    raise SystemExit('Cancelado: no se creó ningún pedido.')
 
 base='http://localhost:4444/store-api/'
 token=''
@@ -47,7 +58,10 @@ payment=result.get('payment_result',{})
 host=urlsplit(payment.get('redirect_url','')).hostname
 evidence={'orderId':result.get('order_id'),'status':result.get('status'),'gateway':result.get('payment_method'),'paymentStatus':payment.get('payment_status'),'redirectHost':host,'amountMinorUnits':cart['totals']['total_price'],'currency':'COP','paymentCompleted':False,'linkFollowed':False,'requiresCancellation':True}
 print(json.dumps(evidence,ensure_ascii=False))
-path=Path(__file__).resolve().parents[1]/'docs'/'evidencias'/'gateway-verification.json'
-path.write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+'\n')
+# A new file per run: earlier evidence is never overwritten.
+path=Path(__file__).resolve().parents[1]/'docs'/'evidencias'/f'gateway-verification-{datetime.now():%Y%m%d-%H%M%S}.json'
+with path.open('x',encoding='utf-8') as evidence_file:
+    evidence_file.write(json.dumps(evidence,ensure_ascii=False,indent=2)+'\n')
+print(f'Evidencia: {path}')
 if host not in ('pay.pagos.crezcamos.com','pay.crezcapay.probamos.co'):
     raise RuntimeError('Unexpected payment destination; inspect the reported order without retrying.')

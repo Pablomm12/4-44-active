@@ -6,6 +6,10 @@
 - Selección y orden de prendas desde el bloque Colección. La marca puede ocultarse sin borrar sus textos.
 - Ventas y análisis desde Mi tienda 4.44, con accesos a los informes de WooCommerce y pasos para descargar CSV.
 - Guía de edición en WordPress y capacitación desde el navegador.
+- La portada ya no falla si WooCommerce está desactivado: muestra la colección como no disponible.
+- Los textos de la tienda se convierten a texto plano sin ejecutar código incrustado.
+- `verify_gateway.py` pide confirmación y no sobrescribe evidencias anteriores.
+- Preguntas para la dueña, pruebas de catálogo sin número fijo de productos y nombre correcto del tema al compilar en Windows.
 
 ## 1.2.0 — 2026-12-04
 
