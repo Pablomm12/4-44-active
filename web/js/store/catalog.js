@@ -30,14 +30,14 @@ A444.catalog = (() => {
       const colors = product.colores.length;
       const soldOut = product.variantes.every((variant) => variant.stock === 0);
       card.innerHTML = `
-      <button class="product-photo" data-id="${escapeHTML(product.id)}" aria-label="Ver ${escapeHTML(product.nombre)}">
+      <button class="product-photo" data-id="${escapeHTML(product.id)}" aria-label="Ver ${escapeHTML(product.nombre)}${soldOut ? ', agotado' : ''}">
         <img src="${escapeHTML(product.imagenPrincipal)}" alt="${escapeHTML(product.nombre)}" loading="lazy" width="600" height="900">
         ${secondPhoto ? `<img class="second" src="${escapeHTML(secondPhoto)}" alt="" loading="lazy" width="600" height="900">` : ''}
+        ${soldOut ? '<span class="product-stock-label">Agotado</span>' : ''}
         <span class="photo-arrow" aria-hidden="true">↗</span>
       </button>
       <div class="product-info"><div><h3>${escapeHTML(product.nombre)}</h3><p>${escapeHTML(product.categoria)}</p></div><span class="product-price">${money(product.precio)}</span></div>
-      ${soldOut ? '<div class="color-label">Agotado</div>' :
-        colors ? `<div class="color-label">${colors} ${colors === 1 ? 'color' : 'colores'}</div>` : ''}`;
+      ${colors ? `<div class="color-label">${colors} ${colors === 1 ? 'color' : 'colores'}</div>` : ''}`;
       productCards.set(product.id, card);
     }
     return productCards.get(product.id);
