@@ -75,7 +75,7 @@ Si WordPress indica que hay un guardado automático más reciente, ábrelo para 
 
 ## Quiero cambiar WhatsApp, redes o logo
 
-1. En **Mi tienda 4.44**, baja a **Logo y contacto**. El número de WhatsApp lleva el indicativo de país y solo números. Los enlaces de Instagram y Facebook empiezan por `https://`.
+1. En **Mi tienda 4.44**, baja a **Logo, contacto y envíos**. El número de WhatsApp lleva el indicativo de país y solo números. Los enlaces de Instagram y Facebook empiezan por `https://`.
 2. Para el logo pulsa **Elegir archivo**. Puedes volver al logo anterior eligiéndolo en Medios o pulsar **Usar original** para recuperar el de la marca.
 3. Pulsa **Guardar cambios de mi tienda** y comprueba los enlaces desde la tienda. Este formulario publica al guardar. Si quieres conservar un enlace anterior para recuperarlo, cópialo primero.
 
@@ -88,7 +88,12 @@ Si WordPress indica que hay un guardado automático más reciente, ábrelo para 
 
 Un pedido pendiente aún espera pago; procesando suele indicar que ya puede prepararse; completado indica finalización. El equipo debe validar estos estados con la pasarela antes de entregarte la operación. No marques pagado para «arreglar» un pedido. Para cancelaciones, devoluciones y reembolsos, sigue el procedimiento acordado; cambiar el estado no garantiza devolver el dinero por la pasarela.
 
-**Envíos:** la versión heredada no cobra envío automáticamente para el catálogo 4.44. Coordina el costo y la cobertura con el equipo antes de comunicar condiciones al público. Cambiar una frase no cambia las reglas del checkout.
+## Quiero actualizar la información de envíos
+
+1. En **Mi tienda 4.44 → Editar envíos**, escribe en **Información de envíos** los municipios, condiciones y plazos que ya estén confirmados.
+2. Pulsa **Guardar cambios de mi tienda** y abre **Envíos** en el menú de la tienda. Comprueba que el texto es correcto y que el enlace de WhatsApp abre el contacto actual.
+
+La tienda indica que se consulta el costo y la cobertura antes de pagar. El texto de Envíos es informativo. Para cobrar automáticamente o limitar destinos en el checkout, el equipo debe configurar las reglas de WooCommerce una vez confirmadas las condiciones.
 
 ## Quiero revisar qué vendí y qué debo reponer
 
