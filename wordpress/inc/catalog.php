@@ -9,6 +9,14 @@ function active444_is_catalog_product($product) {
     return $setting === 'yes' || ($setting !== 'no' && $product->get_meta('_active444_source'));
 }
 
+// Una prenda 4.44 agotada bloquea todas sus variaciones, incluso con inventario propio.
+function active444_variation_is_purchasable($purchasable, $variation) {
+    if (!$purchasable) return false;
+    $parent = wc_get_product($variation->get_parent_id());
+    return !$parent || $parent->is_in_stock() || !active444_is_catalog_product($parent);
+}
+add_filter('woocommerce_variation_is_purchasable', 'active444_variation_is_purchasable', 10, 2);
+
 function active444_catalog() {
     if (!function_exists('wc_get_products')) return array();
     $legacy = array_column(active444_source(), null, 'id');

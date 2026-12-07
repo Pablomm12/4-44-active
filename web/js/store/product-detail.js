@@ -43,6 +43,7 @@ A444.productDetail = (() => {
   }
 
   function variantMessage(complete, match) {
+    if (currentProduct.variantes.every((variant) => variant.stock === 0)) return 'Agotado.';
     if (!complete) return 'Selecciona tus opciones.';
     if (!match) return 'Esta combinación no está disponible.';
     if (!match.wooId) return 'Disponibilidad por confirmar.';

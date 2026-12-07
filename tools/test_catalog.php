@@ -2,6 +2,7 @@
 // Deterministic adapter checks; run with PHP 7.4+ without WordPress or network.
 define('ABSPATH', __DIR__);
 function add_action(...$args) {}
+function add_filter(...$args) {}
 function get_option($key) { return $GLOBALS['hide_stock'] ?? 'no'; }
 function active444_source() { return array(array('id'=>'legacy','galeriaImagenes'=>array('imagenes/old.jpg'))); }
 function wc_get_products($args) { return array_filter($GLOBALS['fixtures'], function($p){return in_array($p->get_type(),array('simple','variable'),true) && $p->get_status()==='publish';}); }
@@ -29,7 +30,7 @@ class ProductFixture {
     function get_meta($key){return $this->data['meta'][$key] ?? '';}
     function is_type($type){return $type===$this->data['type'];}
     function is_in_stock(){return $this->data['stock_quantity']!==0;}
-    function is_purchasable(){return true;}
+    function is_purchasable(){return !$this->is_type('variation') || active444_variation_is_purchasable(true, $this);}
     function backorders_allowed(){return false;}
     function is_on_sale(){return (float)$this->data['price']<(float)$this->data['regular_price'];}
 }
@@ -55,6 +56,14 @@ check($items[1]['variantes'][0]['stock']===0 && $items[1]['variantes'][0]['wooId
 check($items[1]['descuento']===25.0,'discount reflects live WooCommerce price');
 check($items[2]['imagenPrincipal']==='https://example.test/placeholder.jpg','removed migrated photos never revive legacy media');
 check(count($items[0]['categorias'])===2,'multiple product categories retained');
+$GLOBALS['fixtures'][7]->data['stock_quantity'] = 0;
+$GLOBALS['fixtures'][8]->data['parent_id'] = 7;
+$GLOBALS['fixtures'][8]->data['stock_quantity'] = 3;
+$items = active444_catalog();
+check($items[1]['variantes'][0]['stock'] === 0, 'sold-out parent blocks stocked variations in catalog');
+check(!$GLOBALS['fixtures'][8]->is_purchasable(), 'sold-out parent blocks purchase');
+$GLOBALS['fixtures'][7]->data['stock_quantity'] = 3;
+check($GLOBALS['fixtures'][8]->is_purchasable() && active444_catalog()[1]['variantes'][0]['stock'] === 3, 'restocking parent restores purchasable variations');
 $GLOBALS['fixtures']=array();
 check(active444_catalog()===array(),'empty WooCommerce catalog never falls back to historical products');
 echo "Catalog adapter checks complete. Run staging acceptance separately.\n";
