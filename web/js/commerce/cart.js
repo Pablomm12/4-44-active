@@ -92,18 +92,22 @@ A444.cart = (() => {
 
   const canAddSelection = () => !!selected?.variant?.wooId && selected.variant.stock >= 1;
 
-  function addButtonLabel(variant) {
+  function addButtonLabel(variant, soldOut) {
+    if (soldOut) return 'Agotado';
     if (!variant) return 'Selecciona tus opciones';
-    if (variant.stock < 1) return 'Agotado';
     return variant.wooId ? 'Añadir al carrito' : 'Producto aún no disponible';
   }
 
   document.addEventListener('active444:selection', (event) => {
     selected = event.detail;
-    const variant = selected.variant;
-    addButton.disabled = state.busy || !variant?.wooId || variant.stock < 1;
-    addButton.textContent = addButtonLabel(variant);
-    document.querySelector('#product-quantity').max = variant ? Math.min(99, variant.stock) : 99;
+    const { variant } = selected;
+    const soldOut = selected.soldOut || variant?.stock === 0;
+    addButton.disabled = state.busy || !canAddSelection();
+    addButton.textContent = addButtonLabel(variant, soldOut);
+    addButton.classList.toggle('is-sold-out', soldOut);
+    const quantityInput = document.querySelector('#product-quantity');
+    quantityInput.disabled = soldOut;
+    quantityInput.max = variant && !soldOut ? Math.min(99, variant.stock) : 99;
   });
 
   addButton.addEventListener('click', async () => {

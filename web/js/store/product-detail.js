@@ -42,8 +42,8 @@ A444.productDetail = (() => {
     loader.src = path;
   }
 
-  function variantMessage(complete, match) {
-    if (currentProduct.variantes.every((variant) => variant.stock === 0)) return 'Agotado.';
+  function variantMessage(complete, match, soldOut) {
+    if (soldOut) return 'Agotado.';
     if (!complete) return 'Selecciona tus opciones.';
     if (!match) return 'Esta combinación no está disponible.';
     if (!match.wooId) return 'Disponibilidad por confirmar.';
@@ -57,8 +57,9 @@ A444.productDetail = (() => {
     const complete =
       Object.keys(selection).length === Object.keys(currentProduct.opcionesVariantes).length;
     const match = variants[0];
+    const soldOut = currentProduct.variantes.every((variant) => variant.stock === 0);
 
-    document.querySelector('#variant-status').textContent = variantMessage(complete, match);
+    document.querySelector('#variant-status').textContent = variantMessage(complete, match, soldOut);
     document.querySelector('#detail-price').textContent = money(
       complete && match ? match.precio : currentProduct.precio,
     );
@@ -66,7 +67,7 @@ A444.productDetail = (() => {
 
     document.dispatchEvent(
       new CustomEvent('active444:selection', {
-        detail: { product: currentProduct, variant: complete ? match : null },
+        detail: { product: currentProduct, variant: complete ? match : null, soldOut },
       }),
     );
   }

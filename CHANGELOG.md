@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 1.3.2 — En revisión
+
+- Se centra la X del carrito y se usa el mismo negro del logo en la cabecera y el menú móvil.
+- Las prendas agotadas se identifican sobre la foto y en el botón del detalle.
+
 ## 1.3.1 — En revisión
 
 - Las prendas variables agotadas quedan bloqueadas en la colección y en el carrito aunque alguna variación conserve existencias.

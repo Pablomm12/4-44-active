@@ -100,7 +100,25 @@
     <div class="footer-bottom"><span>© 2026 4.44 Active</span><span>Bucaramanga, Colombia</span></div>
   </footer>
   <dialog id="detail" aria-labelledby="detail-title"><button class="close" aria-label="Cerrar detalle" autofocus>×</button><div class="detail-layout"><div class="detail-images"><div class="image-stage" aria-busy="false"><img id="detail-image" alt=""><p id="image-error" role="status" hidden>No pudimos cargar esta foto. Elige otra imagen.</p><div class="gallery-controls"><button id="photo-prev" aria-label="Foto anterior">←</button><span id="photo-count" aria-live="polite"></span><button id="photo-next" aria-label="Foto siguiente">→</button></div></div><div id="thumbnails" role="group" aria-label="Fotos del producto"></div></div><div class="detail-copy"><p class="eyebrow" id="detail-category"></p><h2 id="detail-title"></h2><p id="detail-price"></p><p class="detail-note">Encuentra tu próxima prenda favorita.</p><div id="variant-options"></div><p id="variant-status" role="status"></p><div class="purchase-row"><label>Cantidad<input id="product-quantity" type="number" min="1" max="99" value="1" inputmode="numeric"></label><button class="button" id="add-to-cart" disabled>Selecciona tus opciones</button></div><p id="add-status" class="commerce-status" role="status"></p><p class="preview-note">Pago en el checkout seguro de CrezcaPay. El precio y la disponibilidad se confirman al añadir al carrito.</p></div></div></dialog>
-  <dialog id="cart-dialog" aria-labelledby="cart-title"><div class="commerce-dialog-header"><div><p class="eyebrow">TUS PRÓXIMOS FAVORITOS</p><h2 id="cart-title">Tu carrito.</h2></div><button type="button" class="dialog-close" data-close="cart-dialog" aria-label="Cerrar carrito">×</button></div><div id="cart-items"></div><p id="cart-status" class="commerce-status" role="status"></p><div class="cart-bottom"><div class="total-row"><span>Total de prendas</span><strong id="cart-total">—</strong></div><a class="button" id="resume-payment" hidden>Continuar con el pago iniciado <span>↗</span></a><button class="button" id="checkout-open" disabled>Continuar al checkout <span>↗</span></button><button class="text-button" data-close="cart-dialog">Seguir explorando</button><p class="payment-note">Pago seguro con CrezcaPay</p></div></dialog>
+  <dialog id="cart-dialog" aria-labelledby="cart-title">
+    <div class="commerce-dialog-header">
+      <div><p class="eyebrow">TUS PRÓXIMOS FAVORITOS</p><h2 id="cart-title">Tu carrito.</h2></div>
+      <button type="button" class="dialog-close" data-close="cart-dialog" aria-label="Cerrar carrito">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M5 5l10 10M15 5L5 15"/>
+        </svg>
+      </button>
+    </div>
+    <div id="cart-items"></div>
+    <p id="cart-status" class="commerce-status" role="status"></p>
+    <div class="cart-bottom">
+      <div class="total-row"><span>Total de prendas</span><strong id="cart-total">—</strong></div>
+      <a class="button" id="resume-payment" hidden>Continuar con el pago iniciado <span>↗</span></a>
+      <button class="button" id="checkout-open" disabled>Continuar al checkout <span>↗</span></button>
+      <button class="text-button" data-close="cart-dialog">Seguir explorando</button>
+      <p class="payment-note">Pago seguro con CrezcaPay</p>
+    </div>
+  </dialog>
   <dialog id="checkout-dialog" aria-labelledby="checkout-title">
     <div class="commerce-dialog-header checkout-dialog-header">
       <p class="eyebrow">UN PASO MÁS, A TU RITMO</p>
