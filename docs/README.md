@@ -5,7 +5,7 @@ Esta es la entrada de documentación para el equipo y la dueña. El [README prin
 ## Operación de la dueña
 
 1. [Manual de mantenimiento](GUIA-MANTENIMIENTO.md): productos, fotos, stock, precios, portada y pedidos.
-2. [Plan de capacitación](PLAN-CAPACITACION.md): ocho videos cortos y ensayo práctico de entrega.
+2. [Plan de capacitación](PLAN-CAPACITACION.md): videos cortos y ensayo práctico de entrega.
 3. Para reportar una dificultad: reunir acción, resultado esperado y mensaje de error; contactar al equipo por el canal privado acordado si incluye un pedido o datos personales.
 
 ## Desarrollo y soporte técnico
@@ -14,7 +14,7 @@ Esta es la entrada de documentación para el equipo y la dueña. El [README prin
 2. [Guía de desarrolladores](GUIA-DESARROLLADORES.md): arquitectura, migración, aceptación y mantenimiento.
 3. [Despliegue](DESPLIEGUE.md): elegir el ZIP correcto, publicar una versión y recuperar.
 4. [Catálogo](CATALOG-CONTRACT.md) y [comercio](COMMERCE-CONTRACT.md): interfaces y garantías.
-5. [Validación 1.1.0](VALIDACION-1.1.0.md) y [evidencia resumida](evidencias/owner-release-verification.json): pruebas realizadas y pendientes.
+5. [Validación local 1.3.0](VALIDACION-1.3.0.md), [validación 1.1.0](VALIDACION-1.1.0.md) y [evidencia resumida](evidencias/owner-release-verification.json): pruebas realizadas y pendientes.
 
 ## Cómo mantener las guías
 

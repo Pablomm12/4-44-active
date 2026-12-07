@@ -5,7 +5,7 @@
 if (!defined('ABSPATH')) exit;
 
 // Versión de los CSS y JS. Cambiar junto con VERSION en tools/build_wordpress.py.
-define('ACTIVE444_VERSION', '1.2.0');
+define('ACTIVE444_VERSION', '1.3.0');
 
 add_action('after_setup_theme', function () {
     add_theme_support('title-tag');
@@ -20,6 +20,7 @@ function active444_source() {
 
 require_once __DIR__ . '/inc/catalog.php';
 require_once __DIR__ . '/inc/owner.php';
+require_once __DIR__ . '/inc/home-editor.php';
 require_once __DIR__ . '/inc/media-migration.php';
 require_once __DIR__ . '/inc/storefront.php';
 require_once __DIR__ . '/inc/shipping.php';

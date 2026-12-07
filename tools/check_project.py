@@ -96,7 +96,7 @@ if not args.artifacts_only:
     print('Formatos de credenciales conocidos: sin coincidencias. Esta revisión no garantiza ausencia de secretos.')
 
     require(shutil.which('node'), 'Instala Node 20+ para validar JavaScript.')
-    for path in sorted((ROOT / 'web' / 'js').rglob('*.js')):
+    for path in sorted([*(ROOT / 'web' / 'js').rglob('*.js'), *(ROOT / 'wordpress' / 'editor').glob('*.js')]):
         run(['node', '--check', path.relative_to(ROOT).as_posix()])
     for path in sorted((ROOT / 'wordpress').rglob('*.php')):
         php(['-l', path.relative_to(ROOT).as_posix()])

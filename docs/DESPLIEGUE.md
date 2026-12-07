@@ -48,3 +48,12 @@ Conservar tema y respaldo previos. Si falla el código, recuperar los archivos a
 La 1.0.3 usa el catálogo histórico y no muestra automáticamente prendas nuevas creadas después de la migración. Sirve como recuperación temporal del código; comprobar su catálogo si se vuelve a activar.
 
 La restauración con UpdraftPlus y los respaldos externos todavía requieren un ensayo documentado. Ante un fallo que impida acceder al administrador se necesita el responsable del hosting; mantener su contacto en el canal privado del equipo.
+
+
+## Activar la edición de portada de 1.3.0
+
+Con el tema instalado en el entorno de pruebas y un respaldo de base de datos y archivos, entra como administrador a **Mi tienda 4.44 → Preparar editor de portada**. La acción crea **Inicio · 4.44 Active** con los textos actuales, IDs de video y póster, y una revisión inicial. Conserva los valores anteriores en la opción del tema y no cambia la página de inicio de Ajustes → Lectura. Al volver al menú aparece **Editar portada**. Si repites la preparación, se abre la misma página.
+
+Con una cuenta Gestor de tienda, prueba vista previa, guardado, revisión, medios, orden y visibilidad. Después abre **Ventas y análisis**, elige fechas y descarga un CSV de datos de prueba. Para retirar el tema nuevo basta reactivar el anterior o restaurar sus archivos. La página creada y sus revisiones quedan en WordPress para retomar la edición después. Al volver a un tema anterior, la portada usa los valores anteriores del formulario.
+
+El ZIP administrable de 1.3.0 requiere las fotos de catálogo ya migradas a Medios, como el de 1.1.0.
