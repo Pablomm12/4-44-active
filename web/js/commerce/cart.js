@@ -9,6 +9,7 @@ A444.cart = (() => {
   // Estado compartido con checkout.js.
   const state = { cart: null, busy: false };
   let selected = null;
+  let pendingCartErrors = [];
 
   // Importes de la Store API: vienen en unidades menores de la moneda.
   const amount = (value, totals = state.cart?.totals) =>
@@ -79,13 +80,17 @@ A444.cart = (() => {
     checkoutButton.disabled = !items.length || state.busy || !!getPending();
 
     renderResumeLink();
-    if (cart?.errors?.length) {
-      setStatus('#cart-status', cart.errors.map((e) => plain(e.message)).join(' '), true);
-    }
+  }
+
+  function showCartStatus(message) {
+    const errors = [...pendingCartErrors, ...(state.cart?.errors || []).map((error) => plain(error.message))];
+    pendingCartErrors = [];
+    setStatus('#cart-status', [...new Set(errors)].join(' ') || message, errors.length > 0);
   }
 
   async function refresh() {
     state.cart = await request('cart');
+    pendingCartErrors.push(...(state.cart.errors || []).map((error) => plain(error.message)));
     render();
     return state.cart;
   }
@@ -126,7 +131,7 @@ A444.cart = (() => {
       if (!hasToken()) await refresh();
       state.cart = await request('cart/add-item', { id: variant.wooId, quantity });
       render();
-      setStatus('#cart-status', 'Añadido a tu carrito.');
+      showCartStatus('Añadido a tu carrito.');
       showDialog(cartDialog);
     } catch (error) {
       setStatus('#add-status', error.message, true);
@@ -143,8 +148,7 @@ A444.cart = (() => {
     setStatus('#cart-status', 'Actualizando tu carrito…');
     try {
       await refresh();
-      setStatus(
-        '#cart-status',
+      showCartStatus(
         getPending()
           ? 'Hay un intento de pago pendiente de confirmación. Evita iniciar otro pago.'
           : '',
@@ -166,7 +170,7 @@ A444.cart = (() => {
       state.cart = remove
         ? await request('cart/remove-item', { key })
         : await request('cart/update-item', { key, quantity });
-      setStatus('#cart-status', 'Carrito actualizado.');
+      showCartStatus('Carrito actualizado.');
     } catch (error) {
       setStatus('#cart-status', error.message, true);
     } finally {

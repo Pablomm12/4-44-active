@@ -3,6 +3,7 @@
 ## 1.3.3 — En revisión
 
 - Enlace Envíos en el menú principal, con información editable y contacto por WhatsApp antes de pagar.
+- La etiqueta Agotado gana tamaño y contraste tipográfico. El aviso de una prenda retirada se muestra una sola vez en el carrito.
 
 ## 1.3.2 — En revisión
 
