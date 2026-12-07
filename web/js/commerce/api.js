@@ -67,9 +67,12 @@ A444.api = (() => {
     }
   }
 
-  // Convierte el HTML que envía la tienda en texto. DOMParser no ejecuta código ni carga recursos.
-  const plain = (value) =>
-    new DOMParser().parseFromString(value || '', 'text/html').body.textContent;
+  // Lee solo el texto del fragmento inerte. El HTML recibido queda fuera de la página.
+  const plain = (value) => {
+    const template = document.createElement('template');
+    template.innerHTML = value || '';
+    return template.content.textContent;
+  };
 
   // «uncertain» marca los errores en los que no sabemos si la tienda procesó la solicitud.
   const uncertainError = (message) => {

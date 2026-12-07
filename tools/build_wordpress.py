@@ -65,7 +65,8 @@ def copy_sources():
                         ignore=shutil.ignore_patterns(*IGNORED))
     for name in ('functions.php', 'native.php', 'THIRD-PARTY-NOTICES.txt'):
         shutil.copy2(ROOT / 'wordpress' / name, DEST / name)
-    shutil.copytree(ROOT / 'wordpress' / 'inc', DEST / 'inc')
+    for directory in ('inc', 'editor'):
+        shutil.copytree(ROOT / 'wordpress' / directory, DEST / directory, ignore=shutil.ignore_patterns(*IGNORED))
     # Saltos LF también en Windows: write_theme_zip los necesita para renombrar el tema.
     (DEST / 'style.css').write_text(STYLE_HEADER, encoding='utf-8', newline='\n')
 
@@ -188,15 +189,8 @@ def write_theme_zip(filename, folder, exclude=(), theme_name=None):
     return archive
 
 
-def remove_old_packages():
-    # Solo deben quedar los ZIP de esta versión. Las subcarpetas de dist/ no se tocan.
-    for path in DIST.glob('active444*.zip*'):
-        path.unlink()
-
-
 def main():
     copy_sources()
-    remove_old_packages()
     build_templates()
     part_count = split_media()
     without_media = ('assets/imagenes/', 'assets/videos/')
