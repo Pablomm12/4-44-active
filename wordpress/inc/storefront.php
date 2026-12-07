@@ -33,7 +33,7 @@ add_action('wp_enqueue_scripts', function () {
     foreach (array('preview', 'preview-ui', 'commerce') as $name) {
         wp_enqueue_style('active444-' . $name, $base . 'css/' . $name . '.css', array(), ACTIVE444_VERSION);
     }
-    if (!is_front_page() && !is_home()) return;
+    if (!active444_is_storefront()) return;
 
     // El orden importa: cada script depende del anterior. Debe coincidir con web/index.html.
     $scripts = array(

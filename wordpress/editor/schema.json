@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "title": "Portada",
+    "icon": "cover-image",
+    "fields": ["announcement", "hero_title", "hero_copy", "hero_button", "video", "poster"]
+  },
+  "coleccion": {
+    "title": "Colección",
+    "icon": "store",
+    "fields": ["collection_title"],
+    "featured": true
+  },
+  "marca": {
+    "title": "Nuestra marca",
+    "icon": "heart",
+    "fields": ["manifesto_title", "manifesto_copy"],
+    "extraContent": true
+  }
+}

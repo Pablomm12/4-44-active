@@ -1,6 +1,11 @@
 # Historial de cambios
 
-## Sin publicar
+## 1.3.0 — En revisión
+
+- Portada con edición visual, vista previa y revisiones desde Inicio. Los textos y medios previos se conservan al preparar la página.
+- Selección y orden de prendas desde el bloque Colección. La marca puede ocultarse sin borrar sus textos.
+- Ventas y análisis desde Mi tienda 4.44, con accesos a los informes de WooCommerce y pasos para descargar CSV.
+- Guía de edición en WordPress y capacitación desde el navegador.
 
 ## 1.2.1 — en preparación
 

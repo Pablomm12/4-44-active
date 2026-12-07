@@ -1,3 +1,5 @@
+> **1.3.0 en revisión.** Tienda 3 sigue con 1.1.0. Consulta [la evidencia de pruebas locales](VALIDACION-1.3.0.md). Para ensayar la actualización sigue [Activar la edición de portada de 1.3.0](DESPLIEGUE.md#activar-la-edición-de-portada-de-130).
+
 > **Tema activo final:** `active444-editor` (4.44 Active - Administrable 1.1.0). `active444-pruebas` fue la etapa previa de carga y migración y se conserva como respaldo. El paquete `dist/active444-editor-1.1.0.zip` incluye video y código; requiere las fotos ya migradas en uploads. No sirve por sí solo para una instalación inicial.
 
 > **Actualización 2026-12-04:** 1.1.0 instalada y activada en Tienda 3, carpeta `active444-pruebas`; 1.0.3 conservada como tema separado. Medios completos y migrados. Ver evidencia actual al final de `VALIDACION-1.1.0.md`. Los apartados siguientes conservan el procedimiento para reinstalar o trasladar la entrega.
@@ -16,7 +18,8 @@ La barrera anterior era la doble fuente WooCommerce + `web/productos.json`. Ahor
 | --- | --- |
 | `wordpress/functions.php` | Solo cargador: versión de assets, soporte del tema y carga de `inc/`. |
 | `wordpress/inc/catalog.php` | Adaptador WooCommerce al contrato ya consumido por el frontend; checkbox de pertenencia al catálogo. |
-| `wordpress/inc/owner.php` | Menú y campos editoriales; Settings API con nonce, capacidad `manage_woocommerce`, saneamiento y selector de Medios. |
+| `wordpress/inc/owner.php` | Mi tienda 4.44, logo y contacto, guía y acceso a reportes. |
+| `wordpress/inc/home-editor.php`, `wordpress/editor/` | Migración de configuración a la página Inicio, bloques, vista previa, permisos y estilos del editor. |
 | `wordpress/inc/storefront.php` | Catálogo y configuración por AJAX; encola CSS y JS en orden. |
 | `wordpress/inc/shipping.php` | Omite el cálculo de envío en carritos solo de 4.44. |
 | `wordpress/inc/setup-page.php`, `importer.php`, `asset-uploader.php` | Pantalla de preparación, importador histórico y subida de medios por partes. |
@@ -94,3 +97,14 @@ La entrega se considera completada cuando la dueña hace sin ayuda: duplicar bor
 Para el límite de 2 MB se usó `active444-pruebas-1.1.0-installer.zip` (carpeta `active444-pruebas`) y se cargaron las 132 partes de `dist/asset-parts` desde **Apariencia → Preparar 4.44 Active**, sin volver a importar productos. El tema original `active444` sigue instalado. No reemplazar ahora el tema de pruebas usando el instalador ligero: borraría sus medios. Para actualizar archivos individuales usar un despliegue que conserve medios, o una transferencia completa controlada.
 
 La casilla «Mostrar en 4.44 Active» está en **Datos del producto → Inventario**: WooCommerce oculta General para variables sin impuestos. Corrección aplicada y conservada en fuentes. El producto de capacitación ID 177 quedó como borrador (precio normal 160000, rebajado 140000, cantidad 3). La colección `4.44-owner-workflows` requiere publicarlo en staging con esos valores antes de correrla; acepta `demo_id` como variable. Volver a borrador al terminar. No ejecutarla contra productos de negocio elegidos al azar.
+
+
+## Edición híbrida y estadísticas
+
+`wordpress/editor/schema.json` define qué campos pertenecen a cada bloque. Los valores por defecto salen de `active444_owner_fields()`. El build extrae las tres secciones de `web/index.html` y las usa como plantillas PHP. El catálogo, la cabecera, el pie y los diálogos conservan sus selectores y clases. La página guarda atributos de bloques y revisiones nativas. La tienda usa la versión publicada y la vista previa autenticada usa el guardado automático del editor.
+
+La migración conserva una copia en `active444_owner`. Si aún no se ha preparado Inicio, la tienda usa esos campos y el formulario continúa disponible. El ID de la página está en `active444_home_page_id`. Si la página se deja de publicar o se protege con contraseña, el tema vuelve a los valores anteriores. Preparar la página requiere permisos de administrador, editarla usa capacidades nativas de páginas. Los tres bloques mantienen sus posiciones. Los párrafos e imágenes adicionales se gestionan dentro de Nuestra marca.
+
+**Ventas y análisis** agrupa enlaces a reportes nativos con `view_woocommerce_reports`. WooCommerce calcula las cifras y genera el CSV. La tienda comparte instalación con datos históricos y de ensayo. Si hay pedidos de prueba o productos ajenos en los informes, revisar el período y filtrar por prenda o categoría antes de sacar conclusiones. Confirmar con el negocio de dónde vendrían pedidos externos y acordar una migración separada. Para informes largos o importación de pedidos ya registrados, verificar las tareas programadas y el correo de WordPress.
+
+Para la dueña todo sucede en el WordPress alojado. El servidor local se usa para que Pablo y Daniel validen código y permisos antes de instalar una versión.

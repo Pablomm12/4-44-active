@@ -6,7 +6,7 @@ import hashlib
 import json
 
 # Versión del tema. Cambiar junto con ACTIVE444_VERSION en wordpress/functions.php.
-VERSION = '1.2.1'
+VERSION = '1.3.0'
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'web'
@@ -29,7 +29,7 @@ STYLE_HEADER = (
     '*/\n'
 )
 
-# Texto de web/index.html -> campo editable en «Mi tienda 4.44».
+# Texto de web/index.html -> campo editorial editable en WordPress.
 EDITORIAL_SLOTS = {
     'ROPA DEPORTIVA DE BUCARAMANGA': 'announcement',
     'ENCUENTRA TU RITMO': 'tagline',
@@ -92,22 +92,51 @@ def build_templates():
     ):
         html = html.replace(original, replacement)
 
-    # Bind only named editorial slots; the static preview remains a design reference.
+    schema = json.loads((ROOT / 'wordpress/editor/schema.json').read_text(encoding='utf-8'))
+    page_fields = {field for section in schema.values() for field in section['fields']}
     for original, key in EDITORIAL_SLOTS.items():
         assert original in html, f'Editorial slot missing: {key}'
-        html = html.replace(original, f"<?php active444_owner_text('{key}'); ?>")
+        render = (f"active444_home_text($attrs, '{key}')" if key in page_fields
+                  else f"active444_owner_text('{key}')")
+        if key == 'announcement':
+            render = "active444_home_text($blocks['hero']['attrs'], 'announcement')"
+        html = html.replace(original, f"<?php {render}; ?>")
     for original, key in SOCIAL_LINKS:
         html = html.replace(f'href="{original}"',
-                            f'href="<?php echo esc_url(active444_owner_value(\'{key}\')); ?>"')
+                            f"href=\"<?php echo esc_url(active444_owner_value('{key}')); ?>\"")
     html = html.replace(
         'href="https://api.whatsapp.com/send?phone=573165730995"',
-        'href="<?php echo esc_url(\'https://api.whatsapp.com/send?phone=\'.active444_owner_value(\'whatsapp\')); ?>"')
+        "href=\"<?php echo esc_url('https://api.whatsapp.com/send?phone='.active444_owner_value('whatsapp')); ?>\"")
     for key, path in EDITABLE_MEDIA:
-        html = html.replace(THEME_URI + path,
-                            f"<?php echo esc_url(active444_owner_media('{key}','{path}')); ?>")
+        render = (f"active444_home_media($attrs['{key}'], '{key}')" if key in page_fields
+                  else f"active444_owner_media('{key}', '{path}')")
+        html = html.replace(THEME_URI + path, f"<?php echo esc_url({render}); ?>")
 
-    guard = ("<?php if (!defined('ABSPATH')) exit; if (!is_front_page() && !is_home()) "
-             "{require __DIR__.'/native.php'; return;} ?>\n")
+    # The existing storefront markup is the source of all three rendered blocks.
+    markers = {
+        'hero': '<section class="hero"',
+        'coleccion': '<section id="coleccion"',
+        'marca': '<section class="manifesto"',
+    }
+    starts = {section: html.index(marker) for section, marker in markers.items()}
+    ends = [*list(starts.values())[1:], html.index('</main>')]
+    parts = DEST / 'parts'
+    parts.mkdir()
+    for (section, start), end in zip(starts.items(), ends):
+        markup = html[start:end].rstrip()
+        if section == 'coleccion':
+            markup = markup.replace('id="coleccion"',
+                'id="coleccion" data-featured="<?php echo esc_attr(wp_json_encode(active444_featured_ids($attrs))); ?>"')
+        if section == 'marca':
+            markup = markup.replace('<a href="#footer-contact-title">', '<?php echo wp_kses_post($content); ?><a href="#footer-contact-title">')
+        (parts / f'{section}.php').write_text("<?php if (!defined('ABSPATH')) exit; ?>\n" + markup + '\n', encoding='utf-8')
+    html = html[:starts['hero']] + "<?php foreach ($blocks as $block) echo render_block($block); ?>\n  " + html[ends[-1]:]
+    link = '<a href="#filosofia">Nuestro ritmo</a>'
+    assert link in html
+    html = html.replace(link, "<?php if (empty($blocks['marca']['attrs']['hidden'])): ?>" + link + "<?php endif; ?>")
+
+    guard = ("<?php if (!defined('ABSPATH')) exit; if (!active444_is_storefront()) "
+             "{require __DIR__.'/native.php'; return;} $blocks = active444_home_blocks(); ?>\n")
     (DEST / 'index.php').write_text(guard + html, encoding='utf-8')
     (DEST / 'woocommerce.php').write_text("<?php require __DIR__.'/native.php';\n", encoding='utf-8')
 
