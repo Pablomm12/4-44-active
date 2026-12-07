@@ -17,6 +17,7 @@ function active444_owner_fields() {
         'location'=>array('Ubicación','Bucaramanga, Colombia','text'),
         'instagram'=>array('Enlace de Instagram','https://www.instagram.com/4.44active/','url'),
         'facebook'=>array('Enlace de Facebook','https://www.facebook.com/4.44active','url'),
+        'shipping_copy'=>array('Información de envíos','Estamos en Bucaramanga, Santander. Antes de pagar, escríbenos con tu municipio para confirmar la cobertura, el costo y el tiempo de entrega.','textarea'),
         'whatsapp'=>array('WhatsApp con país, solo números','573165730995','tel'),
         'logo'=>array('Logo',0,'image'), 'poster'=>array('Imagen de portada del video',0,'image'),
         'video'=>array('Video de portada (MP4)',0,'video'),
@@ -30,6 +31,10 @@ function active444_owner_value($key) {
 }
 function active444_owner_text($key) {
     $value = active444_owner_value($key);
+    if ($key === 'shipping_copy') {
+        echo nl2br(esc_html($value));
+        return;
+    }
     if ($key !== 'hero_title') {
         echo esc_html($value);
         return;
@@ -129,7 +134,7 @@ function active444_owner_page() {
     if ($home && current_user_can('edit_post', $home->ID)) {
         echo '<a class="button button-primary" href="'.esc_url(get_edit_post_link($home->ID, 'raw')).'">Editar portada</a>';
     }
-    echo '</p>';
+    echo '<a class="button" href="#active444-shipping_copy">Editar envíos</a></p>';
     if (!$home && current_user_can('manage_options') && current_user_can('publish_pages')) {
         echo '<form method="post" action="'.esc_url(admin_url('admin-post.php')).'">';
         echo '<input type="hidden" name="action" value="active444_prepare_home">';
@@ -140,7 +145,7 @@ function active444_owner_page() {
     echo '<details><summary><strong>Ayuda rápida: publicar una prenda</strong></summary><ol><li>Crea o duplica un producto parecido. Revisa nombre, descripción, categoría y fotos.</li><li>En Datos del producto → Inventario activa «Mostrar en 4.44 Active».</li><li>Revisa cada talla y color: precio, cantidad total disponible y foto. Usa combinaciones exactas.</li><li>Guarda las variaciones y pulsa Publicar o Actualizar.</li><li>Abre la tienda y comprueba la foto, el precio y una compra en el carrito. No necesitas pagar.</li></ol><p>Para retirar una prenda, cambia su estado a Borrador. Para una talla agotada escribe cantidad 0. No borres productos con pedidos.</p></details>';
 
     settings_errors('active444_owner');
-    echo $home ? '<h2>Logo y contacto</h2>' : '<h2>Editar portada y contacto</h2>';
+    echo $home ? '<h2>Logo, contacto y envíos</h2>' : '<h2>Editar portada, contacto y envíos</h2>';
     echo '<p>Los cambios de este formulario aparecen en la tienda al guardar.</p><form method="post" action="'.esc_url(admin_url('options.php')).'">';
     settings_fields('active444_owner');
     echo '<table class="form-table" role="presentation">';

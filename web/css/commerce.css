@@ -52,6 +52,32 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+.shipping-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px 32px;
+  padding: clamp(36px, 6vw, 80px) 5%;
+  border-top: 1px solid #d9dbce;
+}
+.shipping-info h2 {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 400;
+}
+.shipping-info div {
+  max-width: 540px;
+}
+.shipping-info p {
+  margin: 0 0 16px;
+  line-height: 1.65;
+}
+.shipping-info a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 #search-panel {
   position: static;
   box-shadow: none;

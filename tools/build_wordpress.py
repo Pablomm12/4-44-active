@@ -6,7 +6,7 @@ import hashlib
 import json
 
 # Versión del tema. Cambiar junto con ACTIVE444_VERSION en wordpress/functions.php.
-VERSION = '1.3.2'
+VERSION = '1.3.3'
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'web'
@@ -41,6 +41,7 @@ EDITORIAL_SLOTS = {
     'Desde Bucaramanga, vestimos tus días de cancha y de entrenamiento.': 'manifesto_copy',
     'Tu energía. Tu momento. Tu ritmo.': 'footer_copy',
     'Bucaramanga, Colombia': 'location',
+    'Estamos en Bucaramanga, Santander. Antes de pagar, escríbenos con tu municipio para confirmar la cobertura, el costo y el tiempo de entrega.': 'shipping_copy',
 }
 SOCIAL_LINKS = (
     ('https://www.instagram.com/4.44active/', 'instagram'),
@@ -120,7 +121,7 @@ def build_templates():
         'marca': '<section class="manifesto"',
     }
     starts = {section: html.index(marker) for section, marker in markers.items()}
-    ends = [*list(starts.values())[1:], html.index('</main>')]
+    ends = [*list(starts.values())[1:], html.index('<section id="envios"')]
     parts = DEST / 'parts'
     parts.mkdir()
     for (section, start), end in zip(starts.items(), ends):

@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.3.3 — En revisión
+
+- Enlace Envíos en el menú principal, con información editable y contacto por WhatsApp antes de pagar.
+
 ## 1.3.2 — En revisión
 
 - Se centra la X del carrito y se usa el mismo negro del logo en la cabecera y el menú móvil.
