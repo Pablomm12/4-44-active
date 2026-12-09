@@ -10,7 +10,7 @@ import urllib.error
 ROOT = Path(__file__).resolve().parents[1] / 'web'
 STORE = 'https://tienda3.tiendascrezcapay.com'
 STORE_GET = {'cart', 'catalog', 'config'}
-STORE_POST = {'cart/add-item', 'cart/update-item', 'cart/remove-item', 'cart/update-customer', 'checkout'}
+STORE_POST = {'cart/add-item', 'cart/update-item', 'cart/remove-item', 'cart/update-customer', 'cart/select-shipping-rate', 'checkout'}
 
 class PreviewHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):

@@ -92,12 +92,27 @@ Si WordPress indica que hay un guardado automático más reciente, ábrelo para 
 
 Un pedido pendiente aún espera pago; procesando suele indicar que ya puede prepararse; completado indica finalización. El equipo debe validar estos estados con la pasarela antes de entregarte la operación. No marques pagado para «arreglar» un pedido. Para cancelaciones, devoluciones y reembolsos, sigue el procedimiento acordado; cambiar el estado no garantiza devolver el dinero por la pasarela.
 
+Si CrezcaPay no está disponible, puedes abrir el checkout para revisar tus datos, pero el botón de pago estará deshabilitado y aparecerá un aviso. No se crea un pedido al abrirlo. Cuando el equipo restablezca la pasarela, vuelve al carrito y abre el checkout otra vez para consultar su disponibilidad.
+
 ## Quiero actualizar la información de envíos
 
 1. En **Mi tienda 4.44 → Editar envíos**, escribe en **Información de envíos** los municipios, condiciones y plazos que ya estén confirmados.
 2. Pulsa **Guardar cambios de mi tienda** y abre **Envíos** en el menú de la tienda. Comprueba que el texto es correcto y que el enlace de WhatsApp abre el contacto actual.
 
-La tienda indica que se consulta el costo y la cobertura antes de pagar. El texto de Envíos es informativo. Para cobrar automáticamente o limitar destinos en el checkout, el equipo debe configurar las reglas de WooCommerce una vez confirmadas las condiciones.
+El texto de Envíos es informativo: cambiarlo no modifica tarifas. Si ya tenías guardado el texto anterior sobre consultar el costo por WhatsApp, actualízalo al activar el cálculo de envíos.
+
+En la versión de envíos en pruebas locales (1.3.5):
+
+1. Abre **WooCommerce → Ajustes → Envío → Zonas de envío** y edita una zona.
+2. Define país o departamento y, solo si lo necesitas, limita por códigos postales. El nombre de la zona no reconoce municipios; por eso el envío gratis en Bucaramanga y Floridablanca lo aplica el tema por ciudad (no aparece en estas pantallas) y para cambiarlo hay que pedir un cambio de código.
+3. Añade o edita **Precio fijo / Flat rate**: escribe el costo sin separadores (por ejemplo, `18000`). Puedes incluir el plazo aprobado en el nombre del método. Guarda los cambios.
+4. Ordena las zonas de la más específica a la más general. Configura envío gratuito y sus condiciones solo cuando estén aprobados. Para la prueba local acordada de compras mayores de $500.000 COP (sin decimales), añade **Envío gratuito** a cada zona colombiana: requisito **Importe mínimo del pedido**, mínimo **500001** y deja desmarcada **Aplicar regla de pedido mínimo antes del descuento del cupón**. Para incluir exactamente $500.000, usa `500000`. El carrito solo anuncia gratuidad antes del destino si todas las zonas que pueden cubrir Colombia ofrecen el método gratuito para ese carrito.
+5. En el checkout elige el departamento y luego la ciudad de la lista; la lista cambia con el departamento y trae todos los municipios de Colombia. El envío se calcula automáticamente; también puedes pulsar **Calcular envío**. Si la zona depende del código postal, debes completarlo para que coincida.
+6. Comprueba las opciones y las líneas **Prendas**, **Envío** y **Total**. Cambiar la dirección recalcula; sin tarifa disponible el pago queda bloqueado. Es posible consultar tarifas sin CrezcaPay disponible.
+
+Desde 1.3.7, antes de indicar el destino el carrito muestra el importe de las prendas y **+ envío** al lado. Si la tarifa confirmada cuesta cero aparece **Envío sin costo**. Aunque WooCommerce estime una tarifa con el país por defecto o una dirección de otra visita, solo se muestra como envío confirmado después de cotizar el destino actual. Al volver al carrito desde un checkout con envío confirmado, verás el desglose y el total completo.
+
+Para pruebas usa WordPress local y datos ficticios. No pulses el botón de pago para validar tarifas. Antes de instalar en Tienda 3 se requieren condiciones aprobadas, respaldo y autorización.
 
 ## Quiero revisar qué vendí y qué debo reponer
 

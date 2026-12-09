@@ -1,5 +1,41 @@
 # Historial de cambios
 
+## 1.3.11 — En revisión local
+
+- Envío gratis en Bucaramanga y Floridablanca (misma área de entrega): el tema lo resuelve solo por ciudad (sin distinguir mayúsculas, tildes ni espacios); el departamento no se comprueba. Son las únicas reglas por municipio; la lista se puede ampliar con el filtro `active444_free_shipping_cities`.
+- El checkout pide primero el departamento y luego elige la ciudad de una lista con los municipios de ese departamento (DIVIPOLA, DANE; `tools/build_municipios.py`). Ya no se puede escribir una ciudad que no existe o que no pertenece al departamento. Las opciones de envío se muestran como tarjetas en la columna del formulario, sin el título «Shipment» de WooCommerce, y el resumen queda solo con importes.
+- Las compras mayores de $500.000 COP tienen envío gratis en toda Colombia con el método nativo «Envío gratuito» de cada zona. Santander (11.000) y el resto de Colombia (18.000) siguen con tarifa plana.
+
+## 1.3.10 — En revisión local
+
+- Se retira la anotación de envío junto al precio de cada prenda. «+ envío» y «Envío sin costo» se muestran solo en el resumen inferior del carrito y checkout.
+
+## 1.3.9 — En revisión local
+
+- El carrito anuncia «Envío sin costo» antes de elegir destino cuando las reglas nativas de envío gratuito se cumplen en todas las zonas que cubren Colombia. El umbral se administra en WooCommerce, sin duplicarlo en JavaScript.
+- Para carritos de 4.44, una opción gratuita nativa disponible sustituye las opciones de pago. Se conserva la cobertura: no se crea envío gratis para destinos sin método.
+
+## 1.3.8 — En revisión local
+
+- «+ envío» y «Envío sin costo» conservan la tipografía y el color del precio junto al que aparecen.
+
+## 1.3.7 — En revisión local
+
+- Los importes de prendas y el subtotal muestran «+ envío» antes de cotizar. Una tarifa gratuita confirmada muestra «Envío sin costo»; no se inventa un precio anterior para tacharlo.
+
+## 1.3.6 — En revisión local
+
+- El carrito separa prendas y envío. Hasta cotizar el destino actual muestra el subtotal y «Envío por calcular», aunque WooCommerce devuelva una tarifa estimada por defecto o de una visita anterior.
+
+## 1.3.5 — En revisión local
+
+- El checkout consulta las tarifas nativas al cambiar el destino, permite elegir método y muestra prendas, envío y total, incluso sin pasarela. Sin cobertura o durante el cálculo, el pago queda bloqueado.
+- Se retira la exclusión de envío del catálogo 4.44. Las tarifas y condiciones se mantienen en WooCommerce; no se crean zonas ni precios desde el tema.
+
+## 1.3.4 — En revisión
+
+- El formulario de checkout puede abrirse sin CrezcaPay disponible para revisar los datos. El botón de pago permanece deshabilitado y no se envían pedidos en ese estado.
+
 ## 1.3.3 — En revisión
 
 - Enlace Envíos en el menú principal, con información editable y contacto por WhatsApp antes de pagar.

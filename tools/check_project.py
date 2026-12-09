@@ -98,9 +98,14 @@ if not args.artifacts_only:
     require(shutil.which('node'), 'Instala Node 20+ para validar JavaScript.')
     for path in sorted([*(ROOT / 'web' / 'js').rglob('*.js'), *(ROOT / 'wordpress' / 'editor').glob('*.js')]):
         run(['node', '--check', path.relative_to(ROOT).as_posix()])
+    run(['node', 'tools/test_checkout.js'])
+    run(['node', 'tools/test_municipios.js'])
+    run(['node', 'tools/test_shipping.js'])
+    run(['node', 'tools/test_cart.js'])
     for path in sorted((ROOT / 'wordpress').rglob('*.php')):
         php(['-l', path.relative_to(ROOT).as_posix()])
     php(['tools/test_catalog.php'])
+    php(['tools/test_shipping.php'])
 else:
     style = (ROOT / 'dist/active444/style.css').read_text(encoding='utf-8')
     version = re.search(r'^Version:\s*(.+)$', style, re.M).group(1).strip()

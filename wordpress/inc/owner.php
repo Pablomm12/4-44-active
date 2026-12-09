@@ -17,7 +17,7 @@ function active444_owner_fields() {
         'location'=>array('Ubicación','Bucaramanga, Colombia','text'),
         'instagram'=>array('Enlace de Instagram','https://www.instagram.com/4.44active/','url'),
         'facebook'=>array('Enlace de Facebook','https://www.facebook.com/4.44active','url'),
-        'shipping_copy'=>array('Información de envíos','Estamos en Bucaramanga, Santander. Antes de pagar, escríbenos con tu municipio para confirmar la cobertura, el costo y el tiempo de entrega.','textarea'),
+        'shipping_copy'=>array('Información de envíos','Indica tu destino en el checkout para consultar los envíos disponibles y su costo antes de pagar. Si necesitas ayuda con la cobertura o el tiempo de entrega, escríbenos por WhatsApp.','textarea'),
         'whatsapp'=>array('WhatsApp con país, solo números','573165730995','tel'),
         'logo'=>array('Logo',0,'image'), 'poster'=>array('Imagen de portada del video',0,'image'),
         'video'=>array('Video de portada (MP4)',0,'video'),

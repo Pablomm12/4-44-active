@@ -59,11 +59,62 @@ A444.cart = (() => {
     checkoutButton.hidden = !!url;
   }
 
+  function renderTotals(shippingConfirmed = false) {
+    const cart = state.cart;
+    const totals = cart?.totals;
+    const merchandise =
+      Number(totals?.total_items || 0) +
+      Number(totals?.total_items_tax || 0) -
+      Number(totals?.total_discount || 0) -
+      Number(totals?.total_discount_tax || 0);
+    const fees = Number(totals?.total_fees || 0) + Number(totals?.total_fees_tax || 0);
+    const shipping = Number(totals?.total_shipping || 0) + Number(totals?.total_shipping_tax || 0);
+    const pendingShipping = !!cart?.needs_shipping && !shippingConfirmed;
+    const freeBeforeDestination =
+      pendingShipping && cart?.extensions?.active444?.free_shipping_in_colombia === true;
+    const delivery = !cart?.needs_shipping
+      ? 'No aplica'
+      : pendingShipping
+        ? '+ envío'
+        : shipping === 0
+          ? 'Sin costo'
+          : amount(shipping);
+
+    for (const prefix of ['cart', 'checkout']) {
+      document.querySelector(`#${prefix}-subtotal`).textContent = cart ? amount(merchandise) : '—';
+      document.querySelector(`#${prefix}-shipping`).textContent = delivery;
+      document.querySelector(`#${prefix}-shipping-row`).hidden = pendingShipping;
+      document.querySelector(`#${prefix}-fees-row`).hidden = !fees;
+      document.querySelector(`#${prefix}-fees`).textContent = amount(fees);
+    }
+    // WooCommerce puede estimar con el país por defecto o un destino de otra visita.
+    // Hasta cotizar el destino actual, mostrar solo el subtotal y no presentar ese envío como confirmado.
+    document.querySelector('#cart-total').textContent = cart
+      ? amount(pendingShipping ? merchandise + fees : totals.total_price)
+      : '—';
+    for (const prefix of ['cart', 'checkout']) {
+      document.querySelector(`#${prefix}-total-label`).textContent = pendingShipping
+        ? 'Subtotal'
+        : 'Total';
+    }
+    document.querySelector('#cart-shipping-note').hidden = !pendingShipping;
+    for (const prefix of ['cart', 'checkout']) {
+      document.querySelector(`#${prefix}-price-shipping`).textContent = pendingShipping
+        ? freeBeforeDestination
+          ? 'Envío sin costo'
+          : '+ envío'
+        : '';
+      document.querySelector(`#${prefix}-price-shipping`).hidden = !pendingShipping;
+    }
+    document.querySelector('#checkout-total').textContent = cart
+      ? amount(pendingShipping ? merchandise + fees : totals.total_price)
+      : '—';
+  }
+
   function render() {
     const cart = state.cart;
     const items = cart?.items || [];
     const units = items.reduce((total, item) => total + item.quantity, 0);
-    const total = cart ? amount(cart.totals.total_price) : '—';
 
     document.querySelector('#cart-count').textContent = units;
     document
@@ -75,15 +126,18 @@ A444.cart = (() => {
     document.querySelector('#checkout-items').innerHTML = items
       .map((item) => itemMarkup(item, false))
       .join('');
-    document.querySelector('#cart-total').textContent = total;
-    document.querySelector('#checkout-total').textContent = total;
+    renderTotals(A444.shipping?.ready() || false);
+    A444.shipping?.render();
     checkoutButton.disabled = !items.length || state.busy || !!getPending();
 
     renderResumeLink();
   }
 
   function showCartStatus(message) {
-    const errors = [...pendingCartErrors, ...(state.cart?.errors || []).map((error) => plain(error.message))];
+    const errors = [
+      ...pendingCartErrors,
+      ...(state.cart?.errors || []).map((error) => plain(error.message)),
+    ];
     pendingCartErrors = [];
     setStatus('#cart-status', [...new Set(errors)].join(' ') || message, errors.length > 0);
   }
@@ -192,5 +246,5 @@ A444.cart = (() => {
     ),
   );
 
-  return { state, refresh, render, dialog: cartDialog, checkoutButton };
+  return { state, refresh, render, renderTotals, amount, dialog: cartDialog, checkoutButton };
 })();

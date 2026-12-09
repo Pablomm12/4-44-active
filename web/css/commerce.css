@@ -52,6 +52,125 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+.summary-rows {
+  margin-top: 20px;
+  padding-top: 8px;
+  border-top: 1px solid #d3d8c8;
+}
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin: 12px 0;
+  font-size: 12px;
+  color: #5b6550;
+}
+.summary-row strong {
+  font-size: 13px;
+  font-weight: 500;
+  color: #30362c;
+}
+.summary-row[hidden] {
+  display: none;
+}
+.price-shipping-note {
+  display: inline-block;
+  margin-inline-start: 6px;
+  font-size: 12px;
+  color: #6e7761;
+  white-space: nowrap;
+}
+.price-with-shipping {
+  text-align: end;
+  font-size: 19px;
+  font-weight: 400;
+}
+.order-summary .total-row {
+  margin: 18px 0 20px;
+  padding-top: 18px;
+  border-top: 1px solid #b9c0ac;
+  font-size: 13px;
+}
+.order-summary .total-row strong,
+.order-summary .price-with-shipping {
+  font-size: 22px;
+}
+.checkout-shipping {
+  margin: 30px 0 4px;
+}
+.checkout-shipping .commerce-status:empty {
+  display: none;
+}
+.text-button[hidden] {
+  display: none;
+}
+.checkout-shipping .text-button {
+  margin: 14px 0 0;
+}
+#shipping-help {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 10px;
+  color: #6e7761;
+}
+.shipping-package {
+  margin: 14px 0 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.shipping-package legend {
+  padding: 0;
+  margin-bottom: 8px;
+  font-size: 10px;
+  color: #6e7761;
+}
+.shipping-rate {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 10px;
+  padding: 14px 16px;
+  border: 1px solid #c6ccbc;
+  cursor: pointer;
+  font-size: 12px;
+  color: #30362c;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.shipping-rate:hover {
+  border-color: #8d977f;
+}
+.shipping-rate:has(input:checked) {
+  border-color: #414b35;
+  background: #f0f1e7;
+}
+.shipping-rate:has(input:focus-visible) {
+  outline: 2px solid #6e7a5f;
+  outline-offset: 2px;
+}
+.shipping-rate input {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #414b35;
+}
+.shipping-rate span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.shipping-rate small {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  color: #6e7761;
+}
+.shipping-rate strong {
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
 .shipping-info {
   display: flex;
   flex-wrap: wrap;
