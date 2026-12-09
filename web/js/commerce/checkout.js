@@ -8,6 +8,11 @@
   const payButton = document.querySelector('#pay-button');
   let submitting = false;
 
+  const canPay = () => !!state.cart?.payment_methods?.includes('crezcapay');
+  function updatePayButton() {
+    payButton.disabled = submitting || !!getPending() || !canPay() || !A444.shipping.ready();
+  }
+
   async function openCheckout() {
     if (state.busy || getPending()) return;
     state.busy = true;
@@ -15,10 +20,16 @@
     try {
       await refresh();
       if (!state.cart.items.length) throw Error('Tu carrito está vacío.');
-      if (!state.cart.payment_methods?.includes('crezcapay'))
-        throw Error('CrezcaPay no está disponible en este momento.');
       showDialog(checkoutDialog);
-      setStatus('#checkout-status', '');
+      await A444.shipping.recalculate();
+      updatePayButton();
+      setStatus(
+        '#checkout-status',
+        canPay()
+          ? ''
+          : 'Puedes revisar tus datos. CrezcaPay no está disponible; el pago está deshabilitado.',
+        !canPay(),
+      );
     } catch (error) {
       setStatus('#cart-status', error.message, true);
     } finally {
@@ -39,8 +50,19 @@
       return;
     }
     if (!event.target.reportValidity()) return;
+    if (!A444.shipping.ready()) {
+      setStatus('#checkout-status', 'Calcula y confirma un envío disponible antes de pagar.', true);
+      return;
+    }
+    if (!canPay()) {
+      updatePayButton();
+      setStatus('#checkout-status', 'CrezcaPay no está disponible para este pedido.', true);
+      return;
+    }
 
     submitting = true;
+    state.busy = true;
+    event.target.inert = true;
     payButton.disabled = true;
     payButton.textContent = 'Confirmando tu pedido…';
     const fields = Object.fromEntries(new FormData(event.target));
@@ -67,6 +89,10 @@
       }
       if (!state.cart.payment_methods?.includes('crezcapay'))
         throw Error('CrezcaPay no está disponible para este pedido.');
+      if (!A444.shipping.ready())
+        throw Error(
+          'No hay un envío confirmado para este destino. Revisa la dirección y calcula de nuevo.',
+        );
 
       // Otra pestaña pudo iniciar un pago mientras se actualizaban los datos.
       if (getPending()) {
@@ -109,7 +135,9 @@
       }
     } finally {
       submitting = false;
-      payButton.disabled = !!getPending();
+      state.busy = false;
+      event.target.inert = false;
+      updatePayButton();
       payButton.textContent = 'Continuar a CrezcaPay ↗';
       render();
     }
@@ -141,11 +169,12 @@
   }
 
   setupDialog(checkoutDialog);
+  document.addEventListener('active444:shipping', updatePayButton);
   checkoutButton.addEventListener('click', openCheckout);
   document.querySelector('#back-to-cart').addEventListener('click', () => showDialog(cartDialog));
   document.querySelector('#checkout-form').addEventListener('submit', submitOrder);
   onPendingChange(() => {
-    payButton.disabled = submitting || !!getPending();
+    updatePayButton();
     render();
   });
   loadStates();

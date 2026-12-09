@@ -80,6 +80,9 @@ add_action('wp_enqueue_scripts', function () {
         'store/navigation',
         'commerce/api',
         'commerce/cart',
+        'commerce/municipios',
+        'commerce/ciudad',
+        'commerce/shipping',
         'commerce/checkout',
     );
     $previous = array();

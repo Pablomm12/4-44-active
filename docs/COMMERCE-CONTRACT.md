@@ -2,11 +2,18 @@
 
 Se reutiliza la Store API de WooCommerce, sin modificar el plugin CrezcaPay.
 
+La información del envío se muestra en el resumen de importes, no junto al precio de cada prenda del carrito o checkout.
+
+El carrito separa prendas, envío y otros cargos. Hasta cotizar el destino actual en checkout, muestra el subtotal sin envío con «+ envío» al lado del importe. No presenta como confirmado un envío estimado por WooCommerce con la ubicación por defecto o una dirección guardada en sesión. Tras cotizar, muestra el envío y el total nativo completo. Cuando el envío confirmado cuesta cero, se muestra «Envío sin costo». Desde 1.3.9, `extensions.active444.free_shipping_in_colombia` en la respuesta del carrito indica si todos los métodos gratuitos de las zonas que podrían cubrir Colombia admiten el carrito actual y existe una zona nacional sin límite postal. Antes de conocer el destino, solo ese indicador permite mostrar «Envío sin costo». No se duplica el mínimo en JavaScript y se delega el efecto de cupones e impuestos a la disponibilidad nativa. La cobertura y selección de tarifa siguen siendo obligatorias antes de pagar. No se modifican los totales del servidor para ocultar estimaciones.
+
+El formulario de checkout puede abrirse con prendas aunque CrezcaPay no esté disponible. Se muestra un aviso y se deshabilita el botón de pago; también se rechaza el envío del formulario antes de actualizar el cliente o crear un pedido. Al confirmar un pago disponible, se comprueba de nuevo la disponibilidad después de actualizar el cliente. Abrir el formulario no simula una pasarela. La cotización de envío funciona aunque no haya pasarela.
+
 - `GET /wc/store/v1/cart`: carrito y token anónimo de sesión.
 - `POST /wc/store/v1/cart/add-item`: `{id: ID de variante WooCommerce, quantity}`. No se envían precios.
 - `POST /wc/store/v1/cart/update-item`: `{key, quantity}`.
 - `POST /wc/store/v1/cart/remove-item`: `{key}`.
-- `POST /wc/store/v1/cart/update-customer`: dirección para validación y totales nativos.
+- `POST /wc/store/v1/cart/update-customer`: dirección para validación, tarifas y totales nativos. La cotización envía solo la dirección de envío; no necesita nombre, correo o teléfono.
+- `POST /wc/store/v1/cart/select-shipping-rate`: `{package_id, rate_id}` para seleccionar un método disponible.
 - `POST /wc/store/v1/checkout`: direcciones, `payment_method: crezcapay`, `payment_data: []`, `expected_total` igual al total confirmado del carrito. WooCommerce llama al gateway instalado.
 - Todos los POST llevan `Cart-Token`. Se impide el envío simultáneo y no se reintenta automáticamente una creación de pago con respuesta incierta. Los tokens no se registran en evidencias.
 
@@ -14,7 +21,7 @@ El servidor de vista previa únicamente retransmite estas rutas nativas a Tienda
 
 Los productos y sus variantes se importan una sola vez por SKU de origen. Los reintentos no reinician existencias. Solo se administra el catálogo de 4.44; se conservan los productos de demostración y el tema anterior. El importador exige sesión administrativa, capacidad `manage_woocommerce` y nonce.
 
-El propietario indicó excluir el cobro del envío. No se crean tarifas ni zonas. Para carritos compuestos exclusivamente por productos de 4.44 se omite el cálculo de envío; los productos siguen siendo físicos y el checkout recoge la dirección. No se altera el cálculo de otros catálogos.
+Desde la rama de envíos (1.3.5, validación local), los productos físicos usan las zonas y métodos nativos de WooCommerce. El tema no crea zonas, precios ni umbrales de gratuidad. La única regla propia es el envío gratis por ciudad en Bucaramanga y Floridablanca (desde 1.3.11; solo se compara la ciudad normalizada, no el departamento), porque las zonas de WooCommerce no distinguen municipios; si esa ciudad está en la lista, la tarifa gratuita sustituye a las de pago. La tarifa se consulta al cambiar la dirección, incluso sin pasarela. Se exige una opción seleccionada por paquete antes de pagar; un destino sin opciones no se interpreta como envío gratis. El total confirmado incluye envío, descuentos, impuestos y cargos calculados por el servidor. Las reglas de WooCommerce para otros catálogos se conservan. Antes de instalar fuera de local deben aprobarse las condiciones comerciales y probarse la pasarela. La política anterior excluía el envío para carritos exclusivos de 4.44.
 
 Fuente primaria: https://developer.woocommerce.com/docs/apis/store-api/resources-endpoints/cart/ y https://developer.woocommerce.com/docs/apis/store-api/resources-endpoints/checkout/.
 

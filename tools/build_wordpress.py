@@ -6,7 +6,7 @@ import hashlib
 import json
 
 # Versión del tema. Cambiar junto con ACTIVE444_VERSION en wordpress/functions.php.
-VERSION = '1.3.3'
+VERSION = '1.3.11'
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'web'
@@ -41,7 +41,7 @@ EDITORIAL_SLOTS = {
     'Desde Bucaramanga, vestimos tus días de cancha y de entrenamiento.': 'manifesto_copy',
     'Tu energía. Tu momento. Tu ritmo.': 'footer_copy',
     'Bucaramanga, Colombia': 'location',
-    'Estamos en Bucaramanga, Santander. Antes de pagar, escríbenos con tu municipio para confirmar la cobertura, el costo y el tiempo de entrega.': 'shipping_copy',
+    'Indica tu destino en el checkout para consultar los envíos disponibles y su costo antes de pagar. Si necesitas ayuda con la cobertura o el tiempo de entrega, escríbenos por WhatsApp.': 'shipping_copy',
 }
 SOCIAL_LINKS = (
     ('https://www.instagram.com/4.44active/', 'instagram'),
