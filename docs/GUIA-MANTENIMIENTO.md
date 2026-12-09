@@ -1,6 +1,6 @@
 # Tu tienda 4.44 Active
 
-**Para la dueña de la marca · versión 1.3.0.** Abre en tu navegador el enlace de WordPress que te entregue el equipo e inicia sesión con tu cuenta. Todo lo que necesitas para actualizar y revisar la tienda está ahí.
+**Para la dueña de la marca · versión 1.3.3.** Abre en tu navegador el enlace de WordPress que te entregue el equipo e inicia sesión con tu cuenta. Todo lo que necesitas para actualizar y revisar la tienda está ahí.
 
 En **Mi tienda 4.44** puedes **Editar portada**, revisar **Ventas y análisis** o consultar la **Guía de edición**. Usa **Productos** para prendas y **WooCommerce → Pedidos** para preparar ventas. Guarda el enlace de tu WordPress como favorito.
 
@@ -46,7 +46,11 @@ Para una prenda sin opciones, elige **Producto simple** y completa precio e inve
 
 ## Quiero cambiar fotos, nombre o descripción
 
-Entra en el producto y cambia el título, la descripción corta, la imagen principal o la galería. Guarda con **Actualizar** y comprueba la tienda. La descripción admite texto; en la portada se presenta como texto sencillo, sin maquetación especial.
+1. Abre **Productos → Todos los productos → Editar** en la prenda. Cambia el título arriba o el texto en **Descripción corta del producto**. El detalle de la tienda muestra ese texto con formato sencillo.
+2. Para la foto de la tarjeta, abre **Imagen del producto**. Quita la asignación anterior si hace falta y selecciona la nueva desde **Biblioteca de medios** o **Subir archivos**.
+3. En **Galería del producto**, añade fotos, quita las que deban salir y arrastra para ordenar. Revisa la segunda imagen de la tarjeta pasando el cursor en computador.
+4. Si la foto depende de la opción elegida, abre **Datos del producto → Variaciones → color y talla** y usa su selector de imagen. Si varias tallas comparten color, revisa cada combinación que debe usar la nueva foto. Guarda los cambios de las variaciones.
+5. Pulsa **Actualizar**. Abre la tienda y comprueba tarjeta, galería y la combinación exacta. Para volver a la foto anterior, selecciónala de nuevo desde Medios.
 
 Usa fotos verticales con encuadre parecido, buena luz y fondo consistente. Como punto de partida, exporta JPG de unos 1200 px de ancho, procurando un peso menor a 400 KB; conserva los originales aparte. El límite real lo indica la pantalla de Medios. Escribe texto alternativo que describa la prenda, por ejemplo «Vestido Amaranta negro, vista frontal». No borres archivos de Medios que aún use otra prenda. Cambiar una foto de la galería no cambia automáticamente la foto específica de cada color.
 

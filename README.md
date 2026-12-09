@@ -8,7 +8,7 @@ Tienda de ropa deportiva administrable con **WordPress + WooCommerce**. Reposito
 
 | Soy… | Empiezo aquí |
 | --- | --- |
-| Daniel y voy a desarrollar | [Colaboración con Git](CONTRIBUTING.md) y [guía técnica](docs/GUIA-DESARROLLADORES.md) |
+| Daniel y voy a desarrollar | [Handoff de entrega](docs/HANDOFF-DUENA.md), [colaboración con Git](CONTRIBUTING.md) y [guía técnica](docs/GUIA-DESARROLLADORES.md) |
 | La dueña y quiero editar la tienda | [Manual de mantenimiento](docs/GUIA-MANTENIMIENTO.md) |
 | Voy a explicar cómo usarla | [Plan de capacitación](docs/PLAN-CAPACITACION.md) |
 | Voy a instalar o actualizar el tema | [Despliegue y recuperación](docs/DESPLIEGUE.md) |
@@ -16,11 +16,11 @@ Tienda de ropa deportiva administrable con **WordPress + WooCommerce**. Reposito
 
 ## Estado de referencia
 
-Versión **1.1.0**, validada el **4 de diciembre de 2026** en Tienda 3 de desarrollo. Tema instalado: **4.44 Active - Administrable**, carpeta `active444-editor`. Las 19 prendas y 112 variantes originales se conservan; las fotos se migraron a la biblioteca de WordPress.
+Versión **1.3.3**, instalada el **9 de diciembre de 2026** en Tienda 3. Tema **4.44 Active - Administrable**, carpeta `active444-editor`.
 
-WooCommerce es la fuente de productos, precios, existencias, categorías y fotos. **Mi tienda 4.44** controla portada y contacto. La dueña no edita código ni JSON.
+WooCommerce administra productos, precios, existencias, categorías y fotos. Desde **Mi tienda 4.44**, la dueña abre el editor visual de portada, edita logo, contacto y envío informativo y accede a ventas y análisis. Opera desde el WordPress alojado con su cuenta Gestor de tienda.
 
-La validación registrada incluye 9 pruebas PHP y 27 aserciones de API/carrito. Falta ensayar con la cuenta Gestor de tienda y la propietaria, completar pagos sandbox/webhooks, acordar envíos y comprobar restauración de respaldos. [Evidencia y límites](docs/VALIDACION-1.1.0.md).
+El despliegue se comprobó con la respuesta pública y los estilos de 1.3.3. El ensayo con la cuenta de la dueña y la grabación quedan en el [handoff](docs/HANDOFF-DUENA.md). Las pruebas locales de edición y CSV se registraron en la [validación 1.3.0](docs/VALIDACION-1.3.0.md).
 
 ## Trabajar en tu computador
 
