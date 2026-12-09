@@ -11,6 +11,8 @@ Esta es la entrada de documentación para el equipo y la dueña. El [README prin
 
 ## Desarrollo y soporte técnico
 
+Para retomar la entrega con Daniel, abre el [handoff y los casos de aceptación](HANDOFF-DUENA.md).
+
 1. [Colaboración con GitHub](../CONTRIBUTING.md): cómo trabajar Pablo y Daniel.
 2. [Guía de desarrolladores](GUIA-DESARROLLADORES.md): arquitectura, migración, aceptación y mantenimiento.
 3. [Despliegue](DESPLIEGUE.md): elegir el ZIP correcto, publicar una versión y recuperar.
